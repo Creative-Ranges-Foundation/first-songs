@@ -6,8 +6,15 @@ const { DIRECTUS_ADMIN_TOKEN: TOKEN, DIRECTUS_URL } = process.env;
 if (!TOKEN) { console.error('DIRECTUS_ADMIN_TOKEN is missing'); process.exit(1); }
 const BASE = (DIRECTUS_URL || 'https://admin.creativeranges.org').replace(/\/$/, '');
 const mode = process.argv.includes('--apply') ? 'apply' : process.argv.includes('--check') ? 'check' : 'plan';
+// --only=44,45 limits --apply to those sort numbers and skips the series.
+const filters = process.argv.slice(2).filter((a) => a.startsWith('--only'));
+if (filters.length && (filters.length !== 1 || !/^--only=\d+(,\d+)*$/.test(filters[0]))) {
+  throw new Error('Use --only=44 or --only=44,45');
+}
+const only = filters[0]?.slice(7).split(',').map(Number);
 const LEDGER = 'docs/background-load.json', FOLDER = 'c0d0ea4d-2501-409f-bd55-406e2c9674b0', TRAD_US = '9545fdd2-97f7-42e6-8674-a6097d3c9bc6';
 const songs = JSON.parse(readFileSync('docs/background.json'));
+if (only?.some((n) => !songs.some((s) => s.sort === n))) throw new Error('Unknown song number in --only');
 
 const WORDS = {
   3: 'Sarah Josepha Hale (1830)', 6: "Franz Wiedemann (the German song 'Hänschen klein')", 9: 'Jane Taylor (1806)', 24: 'Friedrich Schiller (1785)',
@@ -88,14 +95,15 @@ console.log({ songs: songs.length, withHero: [...live.values()].filter((r) => r.
 if (mode === 'plan') { for (const n of [9, 39, 96]) console.log(html(songs[n - 1]), '\n'); process.exit(0); }
 if (long.length) throw new Error('short_description too long');
 
-for (const t of Object.values(TUNE)) {
+for (const [sort, t] of Object.entries(TUNE)) {
+  if (only && !only.includes(Number(sort))) continue;
   const [full_name, first_name, last_name] = t.add;
   if (composers.has(full_name)) continue;
   const c = await api('POST', '/items/composer', { full_name, first_name, last_name, slug: slugify(full_name), status: 'published' });
   composers.set(full_name, c); ledger.composersCreated[full_name] = c.id; save();
 }
 const uploaded = new Map((await api('GET', `/files?limit=-1&fields=id,description&filter[description][_contains]=first-songs-hero:`)).map((f) => [f.description.match(/first-songs-hero:\S+/)[0], f.id]));
-await pool(songs, 4, async (s) => {
+await pool(only ? songs.filter((s) => only.includes(s.sort)) : songs, 4, async (s) => {
   const r = live.get(s.songId);
   const e = ledger.songs[s.sort] ??= { id: s.songId, title: s.title, previous: { status: r.status, hero_image: r.hero_image, short_description: r.short_description, description: r.description, composers: r.composers.map((c) => ({ link: c.id, composer: c.composer_id?.id, name: c.composer_id?.full_name })) } };
   save();
@@ -121,6 +129,7 @@ await pool(songs, 4, async (s) => {
   await api('PATCH', `/items/Song/${s.songId}`, patch);
   e.done = new Date().toISOString(); save();
 });
+if (only) { const bad = verify(await readSongs()); console.log('written', only, 'mismatches', bad.length, bad); process.exit(bad.length ? 1 : 0); }
 const before = await api('GET', `/items/series/${SERIES.id}?fields=id,status,title,cover_image,short_description,description`);
 const sl = ledger.series ??= { id: SERIES.id, previous: before };
 if (!sl.file) {

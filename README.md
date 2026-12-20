@@ -86,5 +86,5 @@ Run `node order.test.mjs` with the development server running to test sorting, p
 
 - **Code:** [MIT](LICENSE).
 - **Song histories** (`docs/background.json` and `docs/background.md`): [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit Creative Ranges Foundation and the sources listed with each song. Parts are adapted from Wikipedia.
-- **Scores** (`musicxml/` and the matching melody data): 88 of the 101 are [CC0 1.0](LICENSES/CC0-1.0.txt), free to use without credit. The other 13 have no licence yet. [SCORE-LICENCES.md](SCORE-LICENCES.md) lists both groups, and [sources.md](sources.md) lists the editions used for reference.
-- **Images and test scores** (`heroes/` and `test-scores/`): not licensed yet.
+- **Scores and images** (`musicxml/`, `heroes/` and the matching melody data): 93 of the 101 scores, 92 song images and the series cover are [CC0 1.0](LICENSES/CC0-1.0.txt), free to use without credit. The other 8 scores and their images have no licence yet. [LICENCES.md](LICENCES.md) lists both groups, and [sources.md](sources.md) lists the editions used for reference.
+- **Test scores** (`test-scores/`): not licensed yet.

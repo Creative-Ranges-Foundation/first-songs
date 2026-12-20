@@ -1615,18 +1615,18 @@
   "songId": "d3e4ca93-8775-4f3d-9a0f-97852dd351f2",
   "title": "Scarborough Fair",
   "hero": "heroes/044-scarborough-fair-opening.png",
-  "short_description": "An English ballad about impossible tasks, set in the Yorkshire seaside town of Scarborough. Frank Kidson printed the tune in 1891 and said he heard it in Whitby.",
+  "short_description": "An English ballad about impossible tasks, set at the fair in the Yorkshire town of Scarborough. The tune most people sing was collected in County Durham in 1947.",
   "description": [
    "'Scarborough Fair' is a traditional ballad from the north of England. A singer asks a former love to carry out a list of impossible tasks before they can be together again. The line about parsley, sage, rosemary and thyme is its best-known refrain.",
    "The song grew out of a much older Scottish ballad called 'The Elfin Knight', which scholars have traced back to about 1670. Versions set at Scarborough and at other fairs were sung in Yorkshire and Northumbria.",
-   "The version most people sing was printed by the collector Frank Kidson in 1891, in 'Traditional Tunes'. He said he collected it in Whitby. In 1966 Simon and Garfunkel made a recording that took the song around the world."
+   "Frank Kidson printed a version in 1891, in 'Traditional Tunes', and said he collected it in Whitby. The tune most people sing today is a different one. The folk singer Ewan MacColl learned it in 1947 from Mark Anderson, a retired lead miner in Middleton-in-Teesdale, County Durham. In 1966 Simon and Garfunkel made a recording that took the song around the world."
   ],
   "origin": {
-   "place": "Yorkshire, England",
-   "date": "Ballad traced to c. 1670; Kidson's tune printed 1891"
+   "place": "Northern England (Yorkshire and County Durham)",
+   "date": "Ballad traced to c. 1670; Kidson's version printed 1891; familiar tune collected 1947"
   },
   "attribution": {
-   "music": "Traditional (version printed by Frank Kidson, 1891)",
+   "music": "Traditional (familiar tune sung by Mark Anderson, collected by Ewan MacColl, 1947)",
    "words": "Traditional",
    "confidence": "traditional"
   },
@@ -1634,6 +1634,10 @@
   "claims": [
    {
     "claim": "Scarborough Fair is a traditional Northern English ballad descended from The Elfin Knight (Child Ballad 2), traced to 1670; Kidson published a version in Traditional Tunes (1891) and said he collected it in Whitby.",
+    "url": "https://en.wikipedia.org/wiki/Scarborough_Fair_(ballad)"
+   },
+   {
+    "claim": "The melody best known today was collected from Mark Anderson (1874-1953), a retired lead miner from Middleton-in-Teesdale, County Durham, by Ewan MacColl in 1947.",
     "url": "https://en.wikipedia.org/wiki/Scarborough_Fair_(ballad)"
    },
    {

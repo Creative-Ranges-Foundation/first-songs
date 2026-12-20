@@ -741,17 +741,17 @@ Many English-speaking countries sing it at midnight on New Year's Eve. It is als
 
 ![Scarborough Fair](../heroes/044-scarborough-fair-opening.png)
 
-*An English ballad about impossible tasks, set in the Yorkshire seaside town of Scarborough. Frank Kidson printed the tune in 1891 and said he heard it in Whitby.*
+*An English ballad about impossible tasks, set at the fair in the Yorkshire town of Scarborough. The tune most people sing was collected in County Durham in 1947.*
 
 'Scarborough Fair' is a traditional ballad from the north of England. A singer asks a former love to carry out a list of impossible tasks before they can be together again. The line about parsley, sage, rosemary and thyme is its best-known refrain.
 
 The song grew out of a much older Scottish ballad called 'The Elfin Knight', which scholars have traced back to about 1670. Versions set at Scarborough and at other fairs were sung in Yorkshire and Northumbria.
 
-The version most people sing was printed by the collector Frank Kidson in 1891, in 'Traditional Tunes'. He said he collected it in Whitby. In 1966 Simon and Garfunkel made a recording that took the song around the world.
+Frank Kidson printed a version in 1891, in 'Traditional Tunes', and said he collected it in Whitby. The tune most people sing today is a different one. The folk singer Ewan MacColl learned it in 1947 from Mark Anderson, a retired lead miner in Middleton-in-Teesdale, County Durham. In 1966 Simon and Garfunkel made a recording that took the song around the world.
 
-- **Music:** Traditional (version printed by Frank Kidson, 1891)
+- **Music:** Traditional (familiar tune sung by Mark Anderson, collected by Ewan MacColl, 1947)
 - **Words:** Traditional
-- **Origin:** Yorkshire, England; Ballad traced to c. 1670; Kidson's tune printed 1891
+- **Origin:** Northern England (Yorkshire and County Durham); Ballad traced to c. 1670; Kidson's version printed 1891; familiar tune collected 1947
 - **Sources:** <https://en.wikipedia.org/wiki/Scarborough_Fair_(ballad)>, <https://dn720202.ca.archive.org/0/items/traditionaltunes00rugg/traditionaltunes00rugg_hocr.html>
 
 ## 45. My Bonnie Lies Over the Ocean
