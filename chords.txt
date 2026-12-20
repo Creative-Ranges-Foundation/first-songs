@@ -1,0 +1,103 @@
+# One entry per measure, starting at bar 1 after any pickup. A dash holds the previous chord.
+# C,G7 changes halfway through a full bar. C,G7@2 changes after two eighth notes.
+# Slash chords specify the bass. 003 uses the original 6/8 bars for both editions.
+001 C C C,G7 C
+002 C - G7 C C - G7 C
+003 C,G7 C C,G7 C C,G7 C C,G7 C C,G7 C C,G7 C C,G7 C,G7 C,G7 C
+004 C C,G7 C,G7 C C C,G7 C,G7 C Dm - D7 G7 C C,G7 C,G7 C
+005 C - - - C - G7 C
+006 C G7 C - C G7 C - G7 - C - C G7 C -
+007 C - - - F F,C D7 G7 C - - - F F,C G7 C
+008 C - G7 C C - G7 C
+009 C F,C F,C G7,C C,G7 C,G7 C,G7 C,G7 C F,C F,C G7,C
+010 D - D - D - D,A7@2,D@4 D,A7@2,D@4
+011 D A7 D D,A7 D A7 D A7,D A7 A7 A7,Bbdim@2,Bm@4,A@6 D,A7 D A7 D A7,D
+012 F - - -
+013 C - - - C - G7 C
+014 G C,G G,D7 G G C,G G,D7 G G - - - G C,G G,D7 G
+015 C - F G7 C - G7 C
+016 C C,G7@6 C,F G7,C
+017 C - - G7 C - G7 C
+018 F - F - F Bb,F F,C7 F
+019 F C7 - F F7 Bb F/C,C7@4 F
+020 C - C - C - - G7 G7 C C7 F Fm6 C/G F/G,G7 C
+021 D - Em A7 D - A7 D
+022 G C,G G,D7 G G C D7 G Em Am D7 G
+023 C - G7 - C - G7 C
+024 F - F - F Bb F/C,C F
+025 D - - - D - A7 - D - - - D A7 D - G - - - D - - D,A7 D - G - D/A A7 D
+026 G - G D7 G C G/D,D7 G
+027 F Bb,F C7 F F Bb C/F,F F
+028 G,D G G,D G G,D G C,D7 G
+029 C - C,F G7 C - C,F C Dm - Dm F G7 - C -
+030 F - C7 - F - C7 F
+031 G - G - D7 - - G
+032 C - G7 C C - G7 C
+033 F - C7 F F - C7 F F - C7 F F - C7 F
+034 C - F - C - G7 C
+035 F C Bb,C7 F F C Bb,C7 F
+036 Eb - Eb,Ab@5 Bb Bb7 - Bb7 Eb
+037 G - C G G - D - G - C G G G,D7@4 G -
+038 F C7 F Bb F C7 Bb,C7 F F C7 F Bb F C7 Bb,C7 F
+039 F Bb F - F Dm C - F Bb F - Bb C7 F -
+040 F - Bb - F G7 C7 - F - Bb - F C7 F
+041 G - D7 - G - D7 G G - C D7 G - D7 G
+042 F - F C7 Bb F C7 F
+043 G C G D7 G,G7 C G/D,D7 G
+044 G D7 C - G - D7 - G D7 C - G D7 G - G C G - G C G D7 G D7 C - G D7 G -
+045 F,F7 Bb F C,C7 F,F7 Bb,Bdim F/C,C7 F,C7 F,Bb,C7@6 F,C7 Dm,Bb C,C7 F,Bb F,Dm,Bb@6 F/C,Bb,C7@6 F
+046 Dm - C Dm F Dm G Dm - - F - C Dm C - Dm -
+047 Em D Em,C B7 Em D Em,B7 Em G D Em,C B7 G D Em,B7 Em
+048 Dm - - - C - - - Dm - Dm G C - Dm -
+049 F Gm F,C7 F F,D7 Gm F/C,C7 F F A7 Dm,Bb A F Bb F,C7 F
+050 G - D7 G G C D - G - D7 G G C G -
+051 G C G D G C D G
+052 D D,G A7 - D G A7 - D D,A7 D D,G A7 - D -
+053 D - G,D D G - D - G - Bm Gm D - - Bm G A7,D -
+054 Em Am Em - D Em Am Em D G Am Em G Em Am Em - D Em
+055 D - G,A7 A7 D - G,A7 A7
+056 G - D7 - G - D7 G
+057 C -,F C - C F G7 - C -,F C -,F C,G7 C -
+058 F - F,C@6 F@6 - - F,C7@4,F@6 -
+059 C - C,F -,C C Dm C G7,C
+060 F - Bb C F Dm,F/C@2 F,C7@4 F
+061 Bb - - - F7 - Bb - Eb - Bb - Eb - Bb - F7 - Bb - Bb F7 Bb -
+062 D - D,A7 D G A7 D - A7,D D A7,D D - A7 - D D D,A7 D
+063 F C7,F Gm,F F/C,C7@2,F@4 F C7,F Gm,F F/C,C7@2,F@4 C7 F,C@6 F,Dm C,G7@2,C@4 F - Bb,F F/C,C7@2,F@4
+064 G C A7 D7 B7 Em Am,D7@4 G G D7 G,Em@4 D7 G G Am,D7@4 G
+065 F F Gm,C7@4 C7,F@2
+066 G D7 G G,D7 G D7 D,A7 D G C,G D7,G D7,G@6 G,D7 G G G,D7 C,G D7 G,D7 G
+067 Em - Am B7 Em - Am B7 Am G Em D7 G D Em D7 G,Am B7 Em
+068 G - C,D7 G G - C,D7 G G - C,D7 G D7 G G,D7 G,C G
+069 D - G D G D,A7@4 D,A7@4 D D - G D G D,A7@4 D,A7@4 D D - G D G D,A7@4 D,A7@4 D
+070 F - Bb F C C7 Bb,F@4 F F - Bb F Bb F C7 F
+071 F F,C7 F,Bb F/C,C7@2,F@4 F -,Dm C C,G@2,C@4 F Bb,C7 F Bb,C7 Bb -,Gm C7,F F,C@2,F@4 Bb,D7 Gm,D@2,Gm@4 C7,F F,C7@2,F@4
+072 C - F C - C G7 C
+073 Em B7,Em Em B7,Em Em,D G Am,B7 Em
+074 F C7,F F F,C7@3,F@4 F C7,F F F,C7@3,F@4 F,D7 Gm,C F,Gm Csus4,C F,Bb F,C7 F,D7 Gm,C F,Gm Csus4,C F,Bb F,C7 F
+075 F C7 F - C7 F F - Bb - F F Bb,C7@2 F
+076 G,D7 G C,D7@6 G G D7 - G G D D7 D7,G@2,G7@4 C D7 Gm Dm Gm D7 G D7 G D7 G,D7@6 G C D7 G,D7@6 G
+077 C G7 F,G7 C C G7 A7 D,G7@6 C G7 G7 C,C7@6 F C F,G7 C
+078 Bb - Bb,C7@4 F Bb F7 Bb - Bb Bb - F7 Eb Bb F7 Bb,C7@4 F Bb Eb F7 Bb,F7@2 Bb,F7@3 Bb,Eb@4 Bb,F7@4 Bb
+079 C - G7 - G7 - - C
+080 A - Dm A,Gm@2,A@4 A Gm - A,Gm@2,A@4 Dm - - - A7 - - A7,Dm@6
+081 Am,Em Am,Em Am F Am Em Am F Am Em Am,Em Am,Em Am,Em Em
+082 C G7,C F,C G7,C
+083 E7 Am E7 Am Dm Am E7 Am
+084 C Dm7/C G7/B C
+085 E - E B7 E - E - C#m - - - C#m - C#m,B7 B7 E
+086 Bm C#7,C Bm D F# - F# -
+087 Cm - G7 - -
+088 Db - Ab7 - Db - Ab7 Db
+089 G - D7 - G D7 G D7 G G
+090 G - C G Am Em D7 G,D7@2
+091 Gm F6 Eb Gm/G Cm Gm Cm D7
+092 Bb F7,Bb Bb,Eb Bb,F7
+093 Am,B7 Em,F C/G,G7 C Am,B7 Em,F C/G,G7 C
+094 E - E,A@2,B7@4 E - E,A@2,B7@4
+095 A E/G#,E/B F#m,E/G# A,D@2,A/E@3,E@5 A E/G#,E/B F#m,E/G#@2,A@3,D@5 A/E,E7@2,A@3
+096 Dm - - Am/D - - A7/D Dm
+097 Am - - Am Em - B7 Em
+098 Gm - - D7/F# - - D7 Gm Gm,D7 Gm Gm,D7 Gm Bb A7 Gm/D D7
+099 D,A Bm,F#m G,D G,A D,A Bm,F#m G,D G,A
+100 Am - E7 Am Am - E7 Am

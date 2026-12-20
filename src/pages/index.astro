@@ -1,0 +1,26 @@
+---
+import { readFileSync, existsSync } from "node:fs";
+import catalog from "../../catalog.json";
+const path = ".comments/order.json";
+const ids = catalog.songs.map(song => song.id);
+const order = existsSync(path) ? JSON.parse(readFileSync(path, "utf8")) : ids;
+if (!Array.isArray(order) || order.length !== ids.length || !ids.every(id => order.includes(id))) {
+  throw new Error("Invalid Melody Book review order");
+}
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Melody Book · Team review</title>
+  </head>
+  <body style="margin:0">
+    <div id="root" data-order={JSON.stringify(order)}></div>
+    <noscript>Enable JavaScript to play the scores and review the collection.</noscript>
+    <script>
+      import "../review.jsx";
+    </script>
+  </body>
+</html>

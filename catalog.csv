@@ -1,0 +1,102 @@
+﻿No.,Group,Title,Credit,Key,Meter,Quarter BPM,Low,High,Bars incl. pickup,File
+1,First tunes,Hot Cross Buns,Traditional,C Major,4/4,88,C4,E4,4,musicxml/001-hot-cross-buns.musicxml
+2,First tunes,Mary Had a Little Lamb,Traditional,C Major,4/4,94,C4,G4,8,musicxml/002-mary-had-a-little-lamb.musicxml
+3,First tunes,Three Blind Mice,Traditional,C Major,4/4,80,C4,C5,8,musicxml/003-three-blind-mice.musicxml
+3b,First tunes,Three Blind Mice,Traditional,C Major,6/8,120,C4,C5,16,musicxml/003-three-blind-mice-6-8.musicxml
+4,First tunes,Au clair de la lune,Traditional,C Major,4/4,92,G3,E4,16,musicxml/004-au-clair-de-la-lune.musicxml
+5,First tunes,"Bee, Bee, Bumblebee",Traditional,C Major,2/4,88,C4,G4,8,musicxml/005-bee-bee-bumblebee.musicxml
+6,First tunes,Lightly Row,Traditional,C Major,4/4,96,C4,G4,16,musicxml/006-lightly-row.musicxml
+7,First tunes,Jingle Bells (chorus),James Lord Pierpont,C Major,4/4,112,C4,G4,16,musicxml/007-jingle-bells-chorus.musicxml
+8,First tunes,London Bridge Is Falling Down,Traditional,C Major,4/4,98,C4,A4,8,musicxml/008-london-bridge-is-falling-down.musicxml
+9,First tunes,"Twinkle, Twinkle, Little Star",Traditional,C Major,4/4,96,C4,A4,12,musicxml/009-twinkle-twinkle-little-star.musicxml
+10,First tunes,Frère Jacques,Traditional,D Major,4/4,104,A3,B4,8,musicxml/010-frere-jacques.musicxml
+11,First tunes,Ode to Joy (Symphony No. 9),Ludwig van Beethoven,D Major,4/4,104,A3,A4,16,musicxml/011-ode-to-joy-symphony-no-9.musicxml
+12,First tunes,"Rain, Rain, Go Away",Traditional,F Major,2/4,92,A4,C5,4,musicxml/012-rain-rain-go-away.musicxml
+13,First tunes,Ring Around the Rosie,Traditional,C Major,2/4,98,C4,G4,8,musicxml/013-ring-around-the-rosie.musicxml
+14,First tunes,Old MacDonald Had a Farm,Traditional,G Major,4/4,106,D4,B4,16,musicxml/014-old-macdonald-had-a-farm.musicxml
+15,First tunes,This Old Man,Traditional,C Major,4/4,108,C4,A4,8,musicxml/015-this-old-man.musicxml
+16,First tunes,Yankee Doodle (verse),Traditional,C Major,4/4,114,G3,F4,4,musicxml/016-yankee-doodle-verse.musicxml
+17,First tunes,"Row, Row, Row Your Boat",Traditional,C Major,6/8,126,C4,C5,8,musicxml/017-row-row-row-your-boat.musicxml
+18,First tunes,The Farmer in the Dell,Traditional,F Major,6/8,132,C4,D5,9,musicxml/018-the-farmer-in-the-dell.musicxml
+19,First tunes,Happy Birthday to You,"Hill sisters, adapted",F Major,3/4,92,C4,C5,9,musicxml/019-happy-birthday-to-you.musicxml
+20,First tunes,When the Saints Go Marching In,Traditional,C Major,4/4,108,C4,G4,16,musicxml/020-when-the-saints-go-marching-in.musicxml
+21,Familiar songs,The Muffin Man,Traditional,D Major,4/4,108,A3,F#4,8,musicxml/021-the-muffin-man.musicxml
+22,Familiar songs,Bingo (verse),Traditional,G Major,4/4,104,D4,C5,13,musicxml/022-bingo-verse.musicxml
+23,Familiar songs,Skip to My Lou,Traditional,C Major,4/4,112,B3,G4,8,musicxml/023-skip-to-my-lou.musicxml
+24,Familiar songs,A Hunting We Will Go (opening),Traditional,F Major,6/8,126,C4,D5,9,musicxml/024-a-hunting-we-will-go-opening.musicxml
+25,Familiar songs,Oh! Susanna,Stephen Foster,D Major,2/4,96,D4,B4,32,musicxml/025-oh-susanna-opening.musicxml
+26,Familiar songs,She’ll Be Coming Round the Mountain,Traditional,G Major,4/4,116,B3,D5,9,musicxml/026-shell-be-coming-round-the-mountain.musicxml
+27,Familiar songs,For He’s a Jolly Good Fellow,Traditional,F Major,6/8,132,F4,D5,9,musicxml/027-for-hes-a-jolly-good-fellow.musicxml
+28,Familiar songs,Pop Goes the Weasel,Traditional,G Major,6/8,138,D4,E5,9,musicxml/028-pop-goes-the-weasel.musicxml
+29,Familiar songs,Pat-a-Cake,Traditional,C Major,2/4,96,C4,A4,16,musicxml/029-pat-a-cake-opening.musicxml
+30,Familiar songs,The Mulberry Bush,Traditional,F Major,6/8,132,C4,C5,8,musicxml/030-the-mulberry-bush.musicxml
+31,Familiar songs,"A Tisket, A Tasket",Traditional,G Major,2/4,96,G4,E5,9,musicxml/031-a-tisket-a-tasket.musicxml
+32,Familiar songs,The Wheels on the Bus (opening),Traditional,C Major,4/4,106,G3,G4,9,musicxml/032-the-wheels-on-the-bus-opening.musicxml
+33,Familiar songs,Itsy Bitsy Spider,Traditional,F Major,6/8,126,C4,C5,17,musicxml/033-itsy-bitsy-spider.musicxml
+34,Familiar songs,Lavender’s Blue (opening),Traditional,C Major,3/4,94,C4,A4,8,musicxml/034-lavenders-blue-opening.musicxml
+35,Familiar songs,All Through the Night (opening),Traditional,F Major,4/4,80,C4,G4,8,musicxml/035-all-through-the-night-opening.musicxml
+36,Familiar songs,Brahms’ Lullaby (opening),Johannes Brahms,Eb Major,3/4,78,F4,Eb5,9,musicxml/036-brahms-lullaby-opening.musicxml
+37,Familiar songs,Amazing Grace,Traditional,G Major,3/4,84,D4,D5,17,musicxml/037-amazing-grace.musicxml
+38,Familiar songs,Auld Lang Syne,Traditional,F Major,4/4,90,C4,D5,17,musicxml/038-auld-lang-syne.musicxml
+39,Familiar songs,My Bonnie Lies over the Ocean (verse),Traditional,F Major,3/4,102,A3,A4,17,musicxml/039-my-bonnie-lies-over-the-ocean-verse.musicxml
+40,Familiar songs,Home on the Range (opening),Daniel E. Kelley,F Major,3/4,96,C4,C5,16,musicxml/040-home-on-the-range-opening.musicxml
+41,Folk melodies,Camptown Races,Stephen Foster,G Major,4/4,112,G4,G5,16,musicxml/041-camptown-races.musicxml
+42,Folk melodies,"Oh My Darling, Clementine (verse)",Traditional,F Major,3/4,100,C4,C5,9,musicxml/042-oh-my-darling-clementine-verse.musicxml
+43,Folk melodies,Red River Valley (verse),Traditional,G Major,4/4,88,D4,D5,9,musicxml/043-red-river-valley-verse.musicxml
+44,Folk melodies,"Nearer, My God, to Thee",Lowell Mason,G Major,3/4,100,D4,E5,32,musicxml/044-nearer-my-god-to-thee.musicxml
+45,Folk melodies,Danny Boy (Londonderry Air),Traditional,F Major,4/4,76,D4,A5,17,musicxml/045-danny-boy-londonderry-air-opening.musicxml
+46,Folk melodies,Scarborough Fair,Traditional,D Dorian,3/4,90,C4,D5,18,musicxml/046-scarborough-fair-opening.musicxml
+47,Folk melodies,Greensleeves,Traditional,E Minor,6/8,120,B3,D5,17,musicxml/047-greensleeves.musicxml
+48,Folk melodies,What Shall We Do with the Drunken Sailor? (verse),Traditional,D Dorian,2/4,170,C4,D5,16,musicxml/048-what-shall-we-do-with-the-drunken-sailor-verse.musicxml
+49,Folk melodies,O Little Town of Bethlehem,Lewis Redner,F Major,4/4,88,C4,D5,17,musicxml/049-o-little-town-of-bethlehem.musicxml
+50,Folk melodies,The Skye Boat Song (chorus),Traditional Scottish,G Major,3/4,100,D4,D5,16,musicxml/050-the-skye-boat-song-chorus.musicxml
+51,Folk melodies,The Girl I Left Behind Me (opening),Traditional,G Major,2/4,90,D4,G5,9,musicxml/051-the-girl-i-left-behind-me-opening.musicxml
+52,Folk melodies,The Water Is Wide,Traditional,D Major,4/4,76,A3,A4,17,musicxml/052-the-water-is-wide-opening.musicxml
+53,Folk melodies,Shenandoah,Traditional,D Major,4/4,72,A3,D5,20,musicxml/053-shenandoah-opening.musicxml
+54,Folk melodies,"O Come, O Come, Emmanuel",Traditional,E Minor,4/4,86,D4,D5,20,musicxml/054-o-come-o-come-emmanuel.musicxml
+55,Folk melodies,The British Grenadiers (opening),Traditional,D Major,2/4,98,A4,G5,9,musicxml/055-the-british-grenadiers-opening.musicxml
+56,Folk melodies,Simple Gifts (opening),Joseph Brackett,G Major,4/4,104,D4,D5,9,musicxml/056-simple-gifts-opening.musicxml
+57,Folk melodies,Kumbaya,Traditional,C Major,4/4,90,C4,A4,16,musicxml/057-kumbaya.musicxml
+58,Folk melodies,"Swing Low, Sweet Chariot (chorus)",Traditional,F Major,4/4,88,C4,C5,9,musicxml/058-swing-low-sweet-chariot-chorus.musicxml
+59,Folk melodies,"Michael, Row the Boat Ashore (verse)",Traditional,C Major,4/4,88,C4,A4,8,musicxml/059-michael-row-the-boat-ashore-verse.musicxml
+60,Folk melodies,The Holly and the Ivy (opening),Traditional,F Major,3/4,94,C4,D5,9,musicxml/060-the-holly-and-the-ivy-opening.musicxml
+61,Carols and anthems,Silent Night,Franz Xaver Gruber,Bb Major,3/4,110,Bb3,Eb5,24,musicxml/061-silent-night.musicxml
+62,Carols and anthems,Joy to the World,"Traditional, Antioch",D Major,2/4,100,D4,D5,19,musicxml/062-joy-to-the-world.musicxml
+63,Carols and anthems,Deck the Halls,Traditional,F Major,4/4,112,E4,F5,16,musicxml/063-deck-the-halls.musicxml
+64,Carols and anthems,We Wish You a Merry Christmas,Traditional,G Major,3/4,114,D4,D5,17,musicxml/064-we-wish-you-a-merry-christmas.musicxml
+65,Carols and anthems,O Christmas Tree (opening),Traditional,F Major,3/4,92,C4,Bb4,5,musicxml/065-o-christmas-tree-opening.musicxml
+66,Carols and anthems,"O Come, All Ye Faithful",Attributed to John Francis Wade,G Major,4/4,96,D4,D5,21,musicxml/066-o-come-all-ye-faithful.musicxml
+67,Carols and anthems,"God Rest Ye Merry, Gentlemen",Traditional,E Minor,4/4,96,D4,E5,20,musicxml/067-god-rest-ye-merry-gentlemen.musicxml
+68,Carols and anthems,Good King Wenceslas,Traditional,G Major,4/4,108,D4,D5,17,musicxml/068-good-king-wenceslas.musicxml
+69,Carols and anthems,The First Noel,Traditional,D Major,3/4,88,D4,D5,25,musicxml/069-the-first-noel.musicxml
+70,Carols and anthems,Away in a Manger (Mueller),James R. Murray,F Major,3/4,90,C4,C5,17,musicxml/070-away-in-a-manger-mueller.musicxml
+71,Carols and anthems,Hark! The Herald Angels Sing,"Felix Mendelssohn, adapted",F Major,4/4,104,C4,D5,20,musicxml/071-hark-the-herald-angels-sing.musicxml
+72,Carols and anthems,O Holy Night (opening),Adolphe Adam,C Major,6/8,144,C4,C5,8,musicxml/072-o-holy-night-opening.musicxml
+73,Carols and anthems,We Three Kings (verse),John Henry Hopkins Jr.,E Minor,6/8,114,E4,D5,8,musicxml/073-we-three-kings-verse.musicxml
+74,Carols and anthems,Angels We Have Heard on High,Traditional,F Major,4/4,100,C4,D5,21,musicxml/074-angels-we-have-heard-on-high.musicxml
+75,Carols and anthems,God Save the King,Traditional,F Major,3/4,84,E4,D5,14,musicxml/075-god-save-the-king.musicxml
+76,Carols and anthems,La Marseillaise,Claude Joseph Rouget de Lisle,G Major,4/4,112,D4,E5,29,musicxml/076-la-marseillaise-opening.musicxml
+77,Carols and anthems,America the Beautiful,Samuel A. Ward,C Major,4/4,92,D4,E5,17,musicxml/077-america-the-beautiful-opening.musicxml
+78,Carols and anthems,The Star-Spangled Banner,John Stafford Smith,Bb Major,3/4,90,Bb3,F5,26,musicxml/078-the-star-spangled-banner-opening.musicxml
+79,Carols and anthems,"La Cucaracha (refrain, opening)",Traditional,C Major,4/4,120,G4,A5,9,musicxml/079-la-cucaracha-refrain-opening.musicxml
+80,Carols and anthems,Hava Nagila,Traditional,D Minor,4/4,120,G3,A4,16,musicxml/080-hava-nagila-opening.musicxml
+81,Classical and international themes,Sakura Sakura,Traditional,A Minor,4/4,76,B3,C5,14,musicxml/081-sakura-sakura.musicxml
+82,Classical and international themes,"Piano Sonata No. 16, K. 545 (opening)",Wolfgang Amadeus Mozart,C Major,4/4,100,B3,C6,4,musicxml/082-piano-sonata-no-16-k-545-opening.musicxml
+83,Classical and international themes,Korobeiniki (opening),Traditional,A Minor,4/4,132,A4,A5,8,musicxml/083-korobeiniki-opening.musicxml
+84,Classical and international themes,"Prelude in C Major, BWV 846 (opening)",Johann Sebastian Bach,C Major,4/4,72,B3,F5,4,musicxml/084-prelude-in-c-major-bwv-846-opening.musicxml
+85,Classical and international themes,"William Tell Overture (finale, gallop)",Gioachino Rossini,E Major,2/4,132,C#4,B5,18,musicxml/085-william-tell-overture-finale-motif.musicxml
+86,Classical and international themes,In the Hall of the Mountain King (theme),Edvard Grieg,B Minor,4/4,100,B3,D5,8,musicxml/086-in-the-hall-of-the-mountain-king-theme.musicxml
+87,Classical and international themes,Symphony No. 5 (opening motif),Ludwig van Beethoven,C Minor,2/4,100,D4,G4,5,musicxml/087-symphony-no-5-opening-motif.musicxml
+88,Classical and international themes,"Symphony No. 9, Largo (New World theme)",Antonín Dvořák,Db Major,4/4,66,Db4,Ab4,8,musicxml/088-symphony-no-9-largo-new-world-theme.musicxml
+89,Classical and international themes,Eine kleine Nachtmusik (opening),Wolfgang Amadeus Mozart,G Major,4/4,132,D4,D5,10,musicxml/089-eine-kleine-nachtmusik-opening.musicxml
+90,Classical and international themes,Minuet in G Major (opening),Christian Petzold,G Major,3/4,104,F#4,G5,8,musicxml/090-minuet-in-g-major-opening.musicxml
+91,Classical and international themes,Minuet in G Minor (opening),Christian Petzold,G Minor,3/4,92,G4,Bb5,8,musicxml/091-minuet-in-g-minor-opening.musicxml
+92,Classical and international themes,Bridal Chorus (theme),Richard Wagner,Bb Major,4/4,84,F4,Eb5,4,musicxml/092-bridal-chorus-theme.musicxml
+93,Classical and international themes,Wedding March (theme),Felix Mendelssohn,C Major,4/4,112,G3,C5,8,musicxml/093-wedding-march-theme.musicxml
+94,Classical and international themes,"Spring (The Four Seasons, opening)",Antonio Vivaldi,E Major,4/4,110,B3,B4,7,musicxml/094-spring-the-four-seasons-opening.musicxml
+95,Classical and international themes,"Piano Sonata No. 11, K. 331 (opening)",Wolfgang Amadeus Mozart,A Major,6/8,88,A4,E5,8,musicxml/095-piano-sonata-no-11-k-331-opening.musicxml
+96,Classical and international themes,"Habanera (Carmen, opening)",Georges Bizet,D Minor,2/4,84,D4,D5,9,musicxml/096-habanera-carmen-opening.musicxml
+97,Classical and international themes,Rondo alla turca (opening),Wolfgang Amadeus Mozart,A Minor,2/4,112,G#4,C6,9,musicxml/097-rondo-alla-turca-opening.musicxml
+98,Classical and international themes,Symphony No. 40 (opening),Wolfgang Amadeus Mozart,G Minor,4/4,116,D4,C6,17,musicxml/098-symphony-no-40-opening.musicxml
+99,Classical and international themes,Canon in D (first violin entrance),Johann Pachelbel,D Major,4/4,72,E4,F#5,8,musicxml/099-canon-in-d-first-violin-entrance.musicxml
+100,Classical and international themes,Für Elise (opening),Ludwig van Beethoven,A Minor,3/4,128,E2,E5,9,musicxml/100-fur-elise-opening.musicxml

@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  width: 1600px;
+  height: 1200px;
+  overflow: hidden;
+  background: color-mix(in oklab, var(--tonic) 22%, white);
+}
+/* An oversized notehead in the colour of the home note. */
+body::before {
+  content: "";
+  position: absolute;
+  width: 1250px;
+  height: 800px;
+  right: -420px;
+  bottom: -330px;
+  rotate: -22deg;
+  border-radius: 50%;
+  background: color-mix(in oklab, var(--tonic) 42%, white);
+}
+.hero-score {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 1600px;
+  transform-origin: 0 0;
+}
+.hero-score :is(div, svg, section) {
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+.hero-score .mNum {
+  display: none;
+}
+body.cover {
+  background: color-mix(in oklab, var(--tonic) 9%, white);
+}
+body.cover::before {
+  content: none;
+}
+body.cover > i {
+  position: absolute;
+  width: 520px;
+  height: 340px;
+  left: calc(-190px + var(--i) * 243px);
+  top: calc(960px - var(--i) * 160px);
+  rotate: -22deg;
+  border-radius: 50%;
+  background: color-mix(in oklab, var(--note) 45%, white);
+}

@@ -1,0 +1,2728 @@
+{
+  "schemaVersion": 1,
+  "series": {
+    "title": "First Songs",
+    "slug": "first-songs",
+    "ordered": true,
+    "status": "draft"
+  },
+  "items": [
+    {
+      "sort": 1,
+      "sourceKey": "first-songs-001",
+      "title": "Hot Cross Buns",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "15286b29-a86e-4ce2-9e26-6a9ca1d431c4",
+        "musicbrainz": "https://musicbrainz.org/work/15286b29-a86e-4ce2-9e26-6a9ca1d431c4",
+        "wikidataId": "Q10526527",
+        "wikidata": "https://www.wikidata.org/wiki/Q10526527",
+        "wikipedia": "https://en.wikipedia.org/wiki/Hot_Cross_Buns_(song)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/001-hot-cross-buns.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 88,
+          "low": "C4",
+          "high": "E4",
+          "measures": 4,
+          "label": "4/4",
+          "sha256": "c61e3301c6f8e1404d3e4e44f2a46199ed60a73c1b05381524f703b89b31a192"
+        }
+      }
+    },
+    {
+      "sort": 2,
+      "sourceKey": "first-songs-003",
+      "title": "Three Blind Mice",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "11acdac9-04c0-4f10-b885-6ccbb6b42ddb",
+        "musicbrainz": "https://musicbrainz.org/work/11acdac9-04c0-4f10-b885-6ccbb6b42ddb",
+        "wikidataId": "Q3525925",
+        "wikidata": "https://www.wikidata.org/wiki/Q3525925",
+        "wikipedia": "https://en.wikipedia.org/wiki/Three_Blind_Mice"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/003-three-blind-mice.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 80,
+          "low": "C4",
+          "high": "C5",
+          "measures": 8,
+          "label": "4/4 · Triplets",
+          "sha256": "ab55ca93616a63c0a4bdcfc2763c38ee7dfdee60b3420372de642ea143355e04"
+        },
+        "compound": {
+          "file": "musicxml/003-three-blind-mice-6-8.musicxml",
+          "key": "C Major",
+          "meter": "6/8",
+          "quarterBpm": 120,
+          "low": "C4",
+          "high": "C5",
+          "measures": 16,
+          "label": "6/8 · Alternate challenge",
+          "sha256": "1c3d883e0b20a3bdf9d37183373985b390e2c4bbdc7686f74bf7673ea68b7593"
+        }
+      }
+    },
+    {
+      "sort": 3,
+      "sourceKey": "first-songs-002",
+      "title": "Mary Had a Little Lamb",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "d7f41c97-658f-41f2-a693-5eb21f60c578",
+        "musicbrainz": "https://musicbrainz.org/work/d7f41c97-658f-41f2-a693-5eb21f60c578",
+        "wikidataId": "Q1360987",
+        "wikidata": "https://www.wikidata.org/wiki/Q1360987",
+        "wikipedia": "https://en.wikipedia.org/wiki/Mary_Had_a_Little_Lamb"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/002-mary-had-a-little-lamb.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 94,
+          "low": "C4",
+          "high": "G4",
+          "measures": 8,
+          "label": "4/4",
+          "sha256": "c8ee5691375d060e96ca961fe223f670ac5dce46020a868931b721206f5db928"
+        }
+      }
+    },
+    {
+      "sort": 4,
+      "sourceKey": "first-songs-004",
+      "title": "Au clair de la lune",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "06ad0f00-c2b8-44b4-b60b-54ff02e1c55d",
+        "musicbrainz": "https://musicbrainz.org/work/06ad0f00-c2b8-44b4-b60b-54ff02e1c55d",
+        "wikidataId": "Q758389",
+        "wikidata": "https://www.wikidata.org/wiki/Q758389",
+        "wikipedia": "https://en.wikipedia.org/wiki/Au_clair_de_la_lune"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/004-au-clair-de-la-lune.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 92,
+          "low": "G3",
+          "high": "E4",
+          "measures": 16,
+          "label": "4/4",
+          "sha256": "039a8038654ced99a54ccc2aca424e1eff71a6de33b36160e1eee8d44b592d73"
+        }
+      }
+    },
+    {
+      "sort": 5,
+      "sourceKey": "first-songs-005",
+      "title": "Bee, Bee, Bumblebee",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": null,
+        "musicbrainz": null,
+        "wikidataId": null,
+        "wikidata": null,
+        "wikipedia": null,
+        "recording": {
+          "musicbrainzRecordingId": "cfb00590-7cc4-4dbe-a882-f2f9c61ac5f5",
+          "title": "Bee Bee Bumblebee",
+          "artist": "Sharon, Lois & Bram",
+          "url": "https://musicbrainz.org/recording/cfb00590-7cc4-4dbe-a882-f2f9c61ac5f5"
+        }
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/005-bee-bee-bumblebee.musicxml",
+          "key": "C Major",
+          "meter": "2/4",
+          "quarterBpm": 88,
+          "low": "C4",
+          "high": "G4",
+          "measures": 8,
+          "label": "2/4",
+          "sha256": "691d6a1cdc2d1bcb703184ade7a67787623cba60d772664bd026239e0bd2cfa4"
+        }
+      }
+    },
+    {
+      "sort": 6,
+      "sourceKey": "first-songs-006",
+      "title": "Lightly Row",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "8c10181a-404c-4792-a086-fd7c625dc453",
+        "musicbrainz": "https://musicbrainz.org/work/8c10181a-404c-4792-a086-fd7c625dc453",
+        "wikidataId": "Q1185304",
+        "wikidata": "https://www.wikidata.org/wiki/Q1185304",
+        "wikipedia": "https://en.wikipedia.org/wiki/H%C3%A4nschen_klein"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/006-lightly-row.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 96,
+          "low": "C4",
+          "high": "G4",
+          "measures": 16,
+          "label": "4/4",
+          "sha256": "dd84dc7e1fc0cec808dc6b5bc6e92e1ad8708ac0bb2bf0ed7ef8347614307d8e"
+        }
+      }
+    },
+    {
+      "sort": 7,
+      "sourceKey": "first-songs-029",
+      "title": "Pat-a-Cake",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "30c03d5b-86b4-4f45-aabe-ea8f6183cd7e",
+        "musicbrainz": "https://musicbrainz.org/work/30c03d5b-86b4-4f45-aabe-ea8f6183cd7e",
+        "wikidataId": "Q7143180",
+        "wikidata": "https://www.wikidata.org/wiki/Q7143180",
+        "wikipedia": "https://en.wikipedia.org/wiki/Pat-a-cake,_pat-a-cake,_baker's_man"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/029-pat-a-cake-opening.musicxml",
+          "key": "C Major",
+          "meter": "2/4",
+          "quarterBpm": 96,
+          "low": "C4",
+          "high": "A4",
+          "measures": 16,
+          "label": "2/4",
+          "sha256": "201488cbda16d3067f2a763a1c4928a38438f1d38b08d994518c99c5d44919ca"
+        }
+      }
+    },
+    {
+      "sort": 8,
+      "sourceKey": "first-songs-007",
+      "title": "Jingle Bells (chorus)",
+      "credit": "James Lord Pierpont",
+      "match": {
+        "musicbrainzWorkId": "ca7bfba8-e5aa-3d25-9b4a-3b9d2626841d",
+        "musicbrainz": "https://musicbrainz.org/work/ca7bfba8-e5aa-3d25-9b4a-3b9d2626841d",
+        "wikidataId": "Q406845",
+        "wikidata": "https://www.wikidata.org/wiki/Q406845",
+        "wikipedia": "https://en.wikipedia.org/wiki/Jingle_Bells"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/007-jingle-bells-chorus.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 112,
+          "low": "C4",
+          "high": "G4",
+          "measures": 16,
+          "label": "4/4",
+          "sha256": "a31d798bed07ec75142746e92e3d17cbafb8b2f336cf285383357a3c8443c4b1"
+        }
+      }
+    },
+    {
+      "sort": 9,
+      "sourceKey": "first-songs-009",
+      "title": "Twinkle, Twinkle, Little Star",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "eeb28aa4-0cb4-4a1c-bf13-dd25d4236a69",
+        "musicbrainz": "https://musicbrainz.org/work/eeb28aa4-0cb4-4a1c-bf13-dd25d4236a69",
+        "wikidataId": "Q1058356",
+        "wikidata": "https://www.wikidata.org/wiki/Q1058356",
+        "wikipedia": "https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/009-twinkle-twinkle-little-star.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 96,
+          "low": "C4",
+          "high": "A4",
+          "measures": 12,
+          "label": "4/4",
+          "sha256": "4edd4d7711b840441f462f88c87f42c77dea9c9775a8c16fe9c84dfabb15c748"
+        }
+      }
+    },
+    {
+      "sort": 10,
+      "sourceKey": "first-songs-010",
+      "title": "Frère Jacques",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "574caaf5-e19e-49a6-842f-38040358b53e",
+        "musicbrainz": "https://musicbrainz.org/work/574caaf5-e19e-49a6-842f-38040358b53e",
+        "wikidataId": "Q825728",
+        "wikidata": "https://www.wikidata.org/wiki/Q825728",
+        "wikipedia": "https://en.wikipedia.org/wiki/Fr%C3%A8re_Jacques"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/010-frere-jacques.musicxml",
+          "key": "D Major",
+          "meter": "4/4",
+          "quarterBpm": 104,
+          "low": "A3",
+          "high": "B4",
+          "measures": 8,
+          "label": "4/4",
+          "sha256": "1c437fd6ab21e118fc6a6eff3d27aa76eb2b24a32559d86aecf10f7182c46e1c"
+        }
+      }
+    },
+    {
+      "sort": 11,
+      "sourceKey": "first-songs-012",
+      "title": "Rain, Rain, Go Away",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "b1d00f71-863d-4705-9f4e-7c07a9a2645d",
+        "musicbrainz": "https://musicbrainz.org/work/b1d00f71-863d-4705-9f4e-7c07a9a2645d",
+        "wikidataId": "Q4184716",
+        "wikidata": "https://www.wikidata.org/wiki/Q4184716",
+        "wikipedia": "https://en.wikipedia.org/wiki/Rain_Rain_Go_Away"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/012-rain-rain-go-away.musicxml",
+          "key": "F Major",
+          "meter": "2/4",
+          "quarterBpm": 92,
+          "low": "A4",
+          "high": "C5",
+          "measures": 4,
+          "label": "2/4",
+          "sha256": "512adee5e8144a045723f579913db11f7210582d3ecaa27b71f49acf60353fa1"
+        }
+      }
+    },
+    {
+      "sort": 12,
+      "sourceKey": "first-songs-013",
+      "title": "Ring Around the Rosie",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "5ff59fce-c8f5-48d1-8d4d-42a4a9db3788",
+        "musicbrainz": "https://musicbrainz.org/work/5ff59fce-c8f5-48d1-8d4d-42a4a9db3788",
+        "wikidataId": "Q746666",
+        "wikidata": "https://www.wikidata.org/wiki/Q746666",
+        "wikipedia": "https://en.wikipedia.org/wiki/Ring_a_Ring_o'_Roses"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/013-ring-around-the-rosie.musicxml",
+          "key": "C Major",
+          "meter": "2/4",
+          "quarterBpm": 98,
+          "low": "C4",
+          "high": "G4",
+          "measures": 8,
+          "label": "2/4",
+          "sha256": "8a3d8716f35a5d710d55be9ad70322e49b82a497c79359210ed3d3c3f78a4962"
+        }
+      }
+    },
+    {
+      "sort": 13,
+      "sourceKey": "first-songs-014",
+      "title": "Old MacDonald Had a Farm",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "9e9fd817-8d05-4efd-968f-327d0dc3bab9",
+        "musicbrainz": "https://musicbrainz.org/work/9e9fd817-8d05-4efd-968f-327d0dc3bab9",
+        "wikidataId": "Q860184",
+        "wikidata": "https://www.wikidata.org/wiki/Q860184",
+        "wikipedia": "https://en.wikipedia.org/wiki/Old_MacDonald_Had_a_Farm"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/014-old-macdonald-had-a-farm.musicxml",
+          "key": "G Major",
+          "meter": "4/4",
+          "quarterBpm": 106,
+          "low": "D4",
+          "high": "B4",
+          "measures": 16,
+          "label": "4/4",
+          "sha256": "a980b74493e8114cef8e16f1d851e6913a7124703b02408e85f82cd7f08ef64f"
+        }
+      }
+    },
+    {
+      "sort": 14,
+      "sourceKey": "first-songs-023",
+      "title": "Skip to My Lou",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "7eb078c9-4284-4168-bc63-36dd1c9861e5",
+        "musicbrainz": "https://musicbrainz.org/work/7eb078c9-4284-4168-bc63-36dd1c9861e5",
+        "wikidataId": "Q7535763",
+        "wikidata": "https://www.wikidata.org/wiki/Q7535763",
+        "wikipedia": "https://en.wikipedia.org/wiki/Skip_to_My_Lou"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/023-skip-to-my-lou.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 112,
+          "low": "B3",
+          "high": "G4",
+          "measures": 8,
+          "label": "4/4",
+          "sha256": "8a6c59d7fb889a6b5f639e5ea1fa93f635c15e908befde71078ac87f51da0669"
+        }
+      }
+    },
+    {
+      "sort": 15,
+      "sourceKey": "first-songs-032",
+      "title": "The Wheels on the Bus (opening)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "35f4dee1-e539-44b1-a2da-5815ce0224f4",
+        "musicbrainz": "https://musicbrainz.org/work/35f4dee1-e539-44b1-a2da-5815ce0224f4",
+        "wikidataId": "Q7774404",
+        "wikidata": "https://www.wikidata.org/wiki/Q7774404",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Wheels_on_the_Bus"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/032-the-wheels-on-the-bus-opening.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 106,
+          "low": "G3",
+          "high": "G4",
+          "measures": 9,
+          "label": "4/4",
+          "sha256": "06bf8bbcc4b4067d056a65a65c659365a5937968152abfd1f22994a98c2672fe"
+        }
+      }
+    },
+    {
+      "sort": 16,
+      "sourceKey": "first-songs-028",
+      "title": "Pop Goes the Weasel",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "927a16a8-cff0-4181-b484-46ab731ae3cf",
+        "musicbrainz": "https://musicbrainz.org/work/927a16a8-cff0-4181-b484-46ab731ae3cf",
+        "wikidataId": "Q7229002",
+        "wikidata": "https://www.wikidata.org/wiki/Q7229002",
+        "wikipedia": "https://en.wikipedia.org/wiki/Pop_Goes_the_Weasel"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/028-pop-goes-the-weasel.musicxml",
+          "key": "G Major",
+          "meter": "6/8",
+          "quarterBpm": 138,
+          "low": "D4",
+          "high": "E5",
+          "measures": 9,
+          "label": "6/8",
+          "sha256": "4c25464a1dd118bf1964e808c598c2aec77a1f2a53ad98166a5f606e4f756dab"
+        }
+      }
+    },
+    {
+      "sort": 17,
+      "sourceKey": "first-songs-015",
+      "title": "This Old Man",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "3f634e0f-d6ca-4997-a2ae-70063c6cd8f7",
+        "musicbrainz": "https://musicbrainz.org/work/3f634e0f-d6ca-4997-a2ae-70063c6cd8f7",
+        "wikidataId": "Q7786193",
+        "wikidata": "https://www.wikidata.org/wiki/Q7786193",
+        "wikipedia": "https://en.wikipedia.org/wiki/This_Old_Man"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/015-this-old-man.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 108,
+          "low": "C4",
+          "high": "A4",
+          "measures": 8,
+          "label": "4/4",
+          "sha256": "8a44e8d07713b50387a957f879134069f9ff67e23484b293896537eab2f684db"
+        }
+      }
+    },
+    {
+      "sort": 18,
+      "sourceKey": "first-songs-017",
+      "title": "Row, Row, Row Your Boat",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "5af91a84-209a-4ea2-a408-31e6f6868f89",
+        "musicbrainz": "https://musicbrainz.org/work/5af91a84-209a-4ea2-a408-31e6f6868f89",
+        "wikidataId": "Q6960010",
+        "wikidata": "https://www.wikidata.org/wiki/Q6960010",
+        "wikipedia": "https://en.wikipedia.org/wiki/Row,_Row,_Row_Your_Boat"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/017-row-row-row-your-boat.musicxml",
+          "key": "C Major",
+          "meter": "6/8",
+          "quarterBpm": 126,
+          "low": "C4",
+          "high": "C5",
+          "measures": 8,
+          "label": "6/8",
+          "sha256": "2ba02ff8b28d7d493fe78d4d868f8730e2da686326356bc5ef67a63926d4f2b5"
+        }
+      }
+    },
+    {
+      "sort": 19,
+      "sourceKey": "first-songs-022",
+      "title": "Bingo (verse)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "5eaffaec-9684-4b1d-a031-7ca30504c62f",
+        "musicbrainz": "https://musicbrainz.org/work/5eaffaec-9684-4b1d-a031-7ca30504c62f",
+        "wikidataId": "Q4914303",
+        "wikidata": "https://www.wikidata.org/wiki/Q4914303",
+        "wikipedia": "https://en.wikipedia.org/wiki/Bingo_(folk_song)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/022-bingo-verse.musicxml",
+          "key": "G Major",
+          "meter": "4/4",
+          "quarterBpm": 104,
+          "low": "D4",
+          "high": "C5",
+          "measures": 13,
+          "label": "4/4",
+          "sha256": "2e31f3bf6c38169ef6e258e59a6065342bd6695ef6237557c052705f72e5d415"
+        }
+      }
+    },
+    {
+      "sort": 20,
+      "sourceKey": "first-songs-018",
+      "title": "The Farmer in the Dell",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "62d9eaec-3867-484a-aebc-b575833eb53f",
+        "musicbrainz": "https://musicbrainz.org/work/62d9eaec-3867-484a-aebc-b575833eb53f",
+        "wikidataId": "Q3139047",
+        "wikidata": "https://www.wikidata.org/wiki/Q3139047",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Farmer_in_the_Dell"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/018-the-farmer-in-the-dell.musicxml",
+          "key": "F Major",
+          "meter": "6/8",
+          "quarterBpm": 132,
+          "low": "C4",
+          "high": "D5",
+          "measures": 9,
+          "label": "6/8",
+          "sha256": "3efd63e17459e72de4a216bbf8ba291ff05c7bce5e383bd83670a2523f53ed80"
+        }
+      }
+    },
+    {
+      "sort": 21,
+      "sourceKey": "first-songs-008",
+      "title": "London Bridge Is Falling Down",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "2ec75a13-6d4a-4998-9494-28ddb3b6fdb0",
+        "musicbrainz": "https://musicbrainz.org/work/2ec75a13-6d4a-4998-9494-28ddb3b6fdb0",
+        "wikidataId": "Q141433",
+        "wikidata": "https://www.wikidata.org/wiki/Q141433",
+        "wikipedia": "https://en.wikipedia.org/wiki/London_Bridge_Is_Falling_Down"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/008-london-bridge-is-falling-down.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 98,
+          "low": "C4",
+          "high": "A4",
+          "measures": 8,
+          "label": "4/4",
+          "sha256": "2143f65c663fee5af8650eff74f3bc54ffacaf1afeee48fecfdfa48ddeaf8dc3"
+        }
+      }
+    },
+    {
+      "sort": 22,
+      "sourceKey": "first-songs-021",
+      "title": "The Muffin Man",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "f9d16df8-2ce8-4fe2-8b97-03455f729380",
+        "musicbrainz": "https://musicbrainz.org/work/f9d16df8-2ce8-4fe2-8b97-03455f729380",
+        "wikidataId": "Q7752598",
+        "wikidata": "https://www.wikidata.org/wiki/Q7752598",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Muffin_Man"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/021-the-muffin-man.musicxml",
+          "key": "D Major",
+          "meter": "4/4",
+          "quarterBpm": 108,
+          "low": "A3",
+          "high": "F#4",
+          "measures": 8,
+          "label": "4/4",
+          "sha256": "c2f61b34206f942cae74184587925b71840bfd7984b016e2d89142fc8e23daf3"
+        }
+      }
+    },
+    {
+      "sort": 23,
+      "sourceKey": "first-songs-019",
+      "title": "Happy Birthday to You",
+      "credit": "Hill sisters, adapted",
+      "match": {
+        "musicbrainzWorkId": "bba40a4a-c222-3d60-8f3a-95ad07a421fc",
+        "musicbrainz": "https://musicbrainz.org/work/bba40a4a-c222-3d60-8f3a-95ad07a421fc",
+        "wikidataId": "Q167545",
+        "wikidata": "https://www.wikidata.org/wiki/Q167545",
+        "wikipedia": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/019-happy-birthday-to-you.musicxml",
+          "key": "F Major",
+          "meter": "3/4",
+          "quarterBpm": 92,
+          "low": "C4",
+          "high": "C5",
+          "measures": 9,
+          "label": "3/4",
+          "sha256": "2e574c24e5eafd420a78ede5a2d3db03b29233895f5d18af53d6e9a4486bbf98"
+        }
+      }
+    },
+    {
+      "sort": 24,
+      "sourceKey": "first-songs-011",
+      "title": "Ode to Joy (Symphony No. 9)",
+      "credit": "Ludwig van Beethoven",
+      "match": {
+        "musicbrainzWorkId": "3761b925-82b2-3a61-9581-57751dee2e9e",
+        "musicbrainz": "https://musicbrainz.org/work/3761b925-82b2-3a61-9581-57751dee2e9e",
+        "wikidataId": "Q11989",
+        "wikidata": "https://www.wikidata.org/wiki/Q11989",
+        "wikipedia": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/011-ode-to-joy-symphony-no-9.musicxml",
+          "key": "D Major",
+          "meter": "4/4",
+          "quarterBpm": 104,
+          "low": "A3",
+          "high": "A4",
+          "measures": 16,
+          "label": "4/4",
+          "sha256": "5e234b337a9b2286ddddbcc302c17ee65fa7e82e35c1e4db6fa8fb0cc1336548"
+        }
+      }
+    },
+    {
+      "sort": 25,
+      "sourceKey": "first-songs-016",
+      "title": "Yankee Doodle (verse)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "c9971a18-0db3-402e-8ff9-194974044c06",
+        "musicbrainz": "https://musicbrainz.org/work/c9971a18-0db3-402e-8ff9-194974044c06",
+        "wikidataId": "Q733940",
+        "wikidata": "https://www.wikidata.org/wiki/Q733940",
+        "wikipedia": "https://en.wikipedia.org/wiki/Yankee_Doodle"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/016-yankee-doodle-verse.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 114,
+          "low": "G3",
+          "high": "F4",
+          "measures": 4,
+          "label": "4/4",
+          "sha256": "694fc2df19aacc64185909eab3c798de7bcfff408b02628f200d6af19d49c6c2"
+        }
+      }
+    },
+    {
+      "sort": 26,
+      "sourceKey": "first-songs-041",
+      "title": "Camptown Races",
+      "credit": "Stephen Foster",
+      "match": {
+        "musicbrainzWorkId": "6ed8fcbe-3d16-3adc-8288-f49d4d3ea612",
+        "musicbrainz": "https://musicbrainz.org/work/6ed8fcbe-3d16-3adc-8288-f49d4d3ea612",
+        "wikidataId": "Q652643",
+        "wikidata": "https://www.wikidata.org/wiki/Q652643",
+        "wikipedia": "https://en.wikipedia.org/wiki/Camptown_Races"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/041-camptown-races.musicxml",
+          "key": "G Major",
+          "meter": "4/4",
+          "quarterBpm": 112,
+          "low": "G4",
+          "high": "G5",
+          "measures": 16,
+          "label": "4/4",
+          "sha256": "d0c8262275bbe3cad3814d5c327ee001ae0b82440426b7d885f7aeb880c86233"
+        }
+      }
+    },
+    {
+      "sort": 27,
+      "sourceKey": "first-songs-020",
+      "title": "When the Saints Go Marching In",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "2d8bdbe9-dc42-3ce5-81a6-1ab136ccf329",
+        "musicbrainz": "https://musicbrainz.org/work/2d8bdbe9-dc42-3ce5-81a6-1ab136ccf329",
+        "wikidataId": "Q1753926",
+        "wikidata": "https://www.wikidata.org/wiki/Q1753926",
+        "wikipedia": "https://en.wikipedia.org/wiki/When_the_Saints_Go_Marching_In"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/020-when-the-saints-go-marching-in.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 108,
+          "low": "C4",
+          "high": "G4",
+          "measures": 16,
+          "label": "4/4",
+          "sha256": "6d3af48f79286e15728d9d5abf6cfa2581d04a9b6d7e389b2f74e5888bf801ad"
+        }
+      }
+    },
+    {
+      "sort": 28,
+      "sourceKey": "first-songs-024",
+      "title": "A Hunting We Will Go (opening)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "8fbac178-7170-464a-9a8c-395abbfbaf1f",
+        "musicbrainz": "https://musicbrainz.org/work/8fbac178-7170-464a-9a8c-395abbfbaf1f",
+        "wikidataId": "Q4646901",
+        "wikidata": "https://www.wikidata.org/wiki/Q4646901",
+        "wikipedia": "https://en.wikipedia.org/wiki/A-Hunting_We_Will_Go"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/024-a-hunting-we-will-go-opening.musicxml",
+          "key": "F Major",
+          "meter": "6/8",
+          "quarterBpm": 126,
+          "low": "C4",
+          "high": "D5",
+          "measures": 9,
+          "label": "6/8",
+          "sha256": "ad40aa01fec8879a23cc40a336bef930c6e2b601cd0c9851b218c97ac4c6cccc"
+        }
+      }
+    },
+    {
+      "sort": 29,
+      "sourceKey": "first-songs-050",
+      "title": "The Skye Boat Song (chorus)",
+      "credit": "Traditional Scottish",
+      "match": {
+        "musicbrainzWorkId": "21f62fa6-736a-4669-9cae-99943e86480f",
+        "musicbrainz": "https://musicbrainz.org/work/21f62fa6-736a-4669-9cae-99943e86480f",
+        "wikidataId": "Q606526",
+        "wikidata": "https://www.wikidata.org/wiki/Q606526",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Skye_Boat_Song"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/050-the-skye-boat-song-chorus.musicxml",
+          "key": "G Major",
+          "meter": "3/4",
+          "quarterBpm": 100,
+          "low": "D4",
+          "high": "D5",
+          "measures": 16,
+          "label": "3/4",
+          "sha256": "91cbc7f503a3f0ee0a003af813657a81d6b548303ec497bbcddcf58fc6e4f790"
+        }
+      }
+    },
+    {
+      "sort": 30,
+      "sourceKey": "first-songs-025",
+      "title": "Oh! Susanna",
+      "credit": "Stephen Foster",
+      "match": {
+        "musicbrainzWorkId": "ab4b7950-8fdb-343d-9946-4da5f312af0e",
+        "musicbrainz": "https://musicbrainz.org/work/ab4b7950-8fdb-343d-9946-4da5f312af0e",
+        "wikidataId": "Q573938",
+        "wikidata": "https://www.wikidata.org/wiki/Q573938",
+        "wikipedia": "https://en.wikipedia.org/wiki/Oh%21_Susanna"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/025-oh-susanna-opening.musicxml",
+          "key": "D Major",
+          "meter": "2/4",
+          "quarterBpm": 96,
+          "low": "D4",
+          "high": "B4",
+          "measures": 32,
+          "label": "2/4",
+          "sha256": "29823771318ad40242ebe68782e2a223ea7ce0b7aab0ebee3e52be2f4e8e5fbc"
+        }
+      }
+    },
+    {
+      "sort": 31,
+      "sourceKey": "first-songs-026",
+      "title": "She’ll Be Coming Round the Mountain",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "e9aaaf1b-ccc6-4e64-bb38-c7423da28aba",
+        "musicbrainz": "https://musicbrainz.org/work/e9aaaf1b-ccc6-4e64-bb38-c7423da28aba",
+        "wikidataId": "Q680710",
+        "wikidata": "https://www.wikidata.org/wiki/Q680710",
+        "wikipedia": "https://en.wikipedia.org/wiki/She'll_Be_Coming_'Round_the_Mountain"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/026-shell-be-coming-round-the-mountain.musicxml",
+          "key": "G Major",
+          "meter": "4/4",
+          "quarterBpm": 116,
+          "low": "B3",
+          "high": "D5",
+          "measures": 9,
+          "label": "4/4",
+          "sha256": "e73f923acb314d427c1bd801e0619c30ee542aa72acd534193c4e5a337773e1e"
+        }
+      }
+    },
+    {
+      "sort": 32,
+      "sourceKey": "first-songs-027",
+      "title": "For He’s a Jolly Good Fellow",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "1621fb98-ea4e-47d6-b9a5-471fe12871ee",
+        "musicbrainz": "https://musicbrainz.org/work/1621fb98-ea4e-47d6-b9a5-471fe12871ee",
+        "wikidataId": "Q1436535",
+        "wikidata": "https://www.wikidata.org/wiki/Q1436535",
+        "wikipedia": "https://en.wikipedia.org/wiki/For_He's_a_Jolly_Good_Fellow"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/027-for-hes-a-jolly-good-fellow.musicxml",
+          "key": "F Major",
+          "meter": "6/8",
+          "quarterBpm": 132,
+          "low": "F4",
+          "high": "D5",
+          "measures": 9,
+          "label": "6/8",
+          "sha256": "9668a9c06d6bb4fc0d1af65c142829fa259e82e0d508b38ab0d55a0a5e109f92"
+        }
+      }
+    },
+    {
+      "sort": 33,
+      "sourceKey": "first-songs-030",
+      "title": "The Mulberry Bush",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "da4b365a-ec1a-4eae-be79-4451c1da4a87",
+        "musicbrainz": "https://musicbrainz.org/work/da4b365a-ec1a-4eae-be79-4451c1da4a87",
+        "wikidataId": "Q1782327",
+        "wikidata": "https://www.wikidata.org/wiki/Q1782327",
+        "wikipedia": "https://en.wikipedia.org/wiki/Here_We_Go_Round_the_Mulberry_Bush"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/030-the-mulberry-bush.musicxml",
+          "key": "F Major",
+          "meter": "6/8",
+          "quarterBpm": 132,
+          "low": "C4",
+          "high": "C5",
+          "measures": 8,
+          "label": "6/8",
+          "sha256": "3b5424ab7fab7ba1c93ba7dbbe89ab5e37288068719ee58ee4d53980969e30ea"
+        }
+      }
+    },
+    {
+      "sort": 34,
+      "sourceKey": "first-songs-048",
+      "title": "What Shall We Do with the Drunken Sailor? (verse)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "79e05e9c-a55a-4fb8-bada-e681d0aa00e5",
+        "musicbrainz": "https://musicbrainz.org/work/79e05e9c-a55a-4fb8-bada-e681d0aa00e5",
+        "wikidataId": "Q1261354",
+        "wikidata": "https://www.wikidata.org/wiki/Q1261354",
+        "wikipedia": "https://en.wikipedia.org/wiki/Drunken_Sailor"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/048-what-shall-we-do-with-the-drunken-sailor-verse.musicxml",
+          "key": "D Dorian",
+          "meter": "2/4",
+          "quarterBpm": 170,
+          "low": "C4",
+          "high": "D5",
+          "measures": 16,
+          "label": "2/4",
+          "sha256": "3bc9b6081012424b497790d7167452b8cb425cbc1c23d4e31442447adadb9b31"
+        }
+      }
+    },
+    {
+      "sort": 35,
+      "sourceKey": "first-songs-031",
+      "title": "A Tisket, A Tasket",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "282b07a7-3311-4c26-9f41-0bb7dce3417c",
+        "musicbrainz": "https://musicbrainz.org/work/282b07a7-3311-4c26-9f41-0bb7dce3417c",
+        "wikidataId": "Q4646947",
+        "wikidata": "https://www.wikidata.org/wiki/Q4646947",
+        "wikipedia": "https://en.wikipedia.org/wiki/A-Tisket,_A-Tasket"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/031-a-tisket-a-tasket.musicxml",
+          "key": "G Major",
+          "meter": "2/4",
+          "quarterBpm": 96,
+          "low": "G4",
+          "high": "E5",
+          "measures": 9,
+          "label": "2/4",
+          "sha256": "9cc2dc5b1e692a39e16b9ab4f8e5d84e77b2e5c3c827d5714c0870b627709761"
+        }
+      }
+    },
+    {
+      "sort": 36,
+      "sourceKey": "first-songs-033",
+      "title": "Itsy Bitsy Spider",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "7e5287c4-d457-4e38-ad45-2a227c49e7d0",
+        "musicbrainz": "https://musicbrainz.org/work/7e5287c4-d457-4e38-ad45-2a227c49e7d0",
+        "wikidataId": "Q759432",
+        "wikidata": "https://www.wikidata.org/wiki/Q759432",
+        "wikipedia": "https://en.wikipedia.org/wiki/Itsy_Bitsy_Spider"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/033-itsy-bitsy-spider.musicxml",
+          "key": "F Major",
+          "meter": "6/8",
+          "quarterBpm": 126,
+          "low": "C4",
+          "high": "C5",
+          "measures": 17,
+          "label": "6/8",
+          "sha256": "33798941b2191c3688ecd2fb8edc261009c584bd3a57c9b83daecbb8e69f9e22"
+        }
+      }
+    },
+    {
+      "sort": 37,
+      "sourceKey": "first-songs-034",
+      "title": "Lavender’s Blue (opening)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "1ca165d9-428a-473a-bdf7-781cce10e97c",
+        "musicbrainz": "https://musicbrainz.org/work/1ca165d9-428a-473a-bdf7-781cce10e97c",
+        "wikidataId": "Q3445529",
+        "wikidata": "https://www.wikidata.org/wiki/Q3445529",
+        "wikipedia": "https://en.wikipedia.org/wiki/Lavender's_Blue"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/034-lavenders-blue-opening.musicxml",
+          "key": "C Major",
+          "meter": "3/4",
+          "quarterBpm": 94,
+          "low": "C4",
+          "high": "A4",
+          "measures": 8,
+          "label": "3/4",
+          "sha256": "e4068f7a5e59f4f0a6d892a573e07316fdb391a90de80403e371d350a396b159"
+        }
+      }
+    },
+    {
+      "sort": 38,
+      "sourceKey": "first-songs-044",
+      "title": "Nearer, My God, to Thee",
+      "credit": "Lowell Mason",
+      "match": {
+        "musicbrainzWorkId": "f0be02e5-a2b5-35f3-b53f-7d3175e76e9b",
+        "musicbrainz": "https://musicbrainz.org/work/f0be02e5-a2b5-35f3-b53f-7d3175e76e9b",
+        "wikidataId": "Q833220",
+        "wikidata": "https://www.wikidata.org/wiki/Q833220",
+        "wikipedia": "https://en.wikipedia.org/wiki/Nearer,_My_God,_to_Thee"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/044-nearer-my-god-to-thee.musicxml",
+          "key": "G Major",
+          "meter": "3/4",
+          "quarterBpm": 100,
+          "low": "D4",
+          "high": "E5",
+          "measures": 32,
+          "label": "3/4",
+          "sha256": "79a86d8e59cf14f7ba94d3421940b20e11e21bf5641cc62fc57f8a7b848a88a2"
+        }
+      }
+    },
+    {
+      "sort": 39,
+      "sourceKey": "first-songs-040",
+      "title": "Home on the Range (opening)",
+      "credit": "Daniel E. Kelley",
+      "match": {
+        "musicbrainzWorkId": "272d1ad2-0406-3320-b6c8-fe251bc513b8",
+        "musicbrainz": "https://musicbrainz.org/work/272d1ad2-0406-3320-b6c8-fe251bc513b8",
+        "wikidataId": "Q1625958",
+        "wikidata": "https://www.wikidata.org/wiki/Q1625958",
+        "wikipedia": "https://en.wikipedia.org/wiki/Home_on_the_Range"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/040-home-on-the-range-opening.musicxml",
+          "key": "F Major",
+          "meter": "3/4",
+          "quarterBpm": 96,
+          "low": "C4",
+          "high": "C5",
+          "measures": 16,
+          "label": "3/4",
+          "sha256": "08b0f8678ae4f7e9d531cae16d8a6b6d9a4950722820d41978417334e71c7679"
+        }
+      }
+    },
+    {
+      "sort": 40,
+      "sourceKey": "first-songs-035",
+      "title": "All Through the Night (opening)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "e2952187-e4ad-43b2-baba-c933a1ff83cc",
+        "musicbrainz": "https://musicbrainz.org/work/e2952187-e4ad-43b2-baba-c933a1ff83cc",
+        "wikidataId": "Q3395323",
+        "wikidata": "https://www.wikidata.org/wiki/Q3395323",
+        "wikipedia": "https://en.wikipedia.org/wiki/Ar_Hyd_y_Nos"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/035-all-through-the-night-opening.musicxml",
+          "key": "F Major",
+          "meter": "4/4",
+          "quarterBpm": 80,
+          "low": "C4",
+          "high": "G4",
+          "measures": 8,
+          "label": "4/4",
+          "sha256": "3e8cf35971202b6339f11cda67681adcd7ff8556c6cada5c2dccb5f304d05341"
+        }
+      }
+    },
+    {
+      "sort": 41,
+      "sourceKey": "first-songs-036",
+      "title": "Brahms’ Lullaby (opening)",
+      "credit": "Johannes Brahms",
+      "match": {
+        "musicbrainzWorkId": "e3ce6ea2-3cd5-3eed-9541-5dac7ec27e9c",
+        "musicbrainz": "https://musicbrainz.org/work/e3ce6ea2-3cd5-3eed-9541-5dac7ec27e9c",
+        "wikidataId": "Q1557135",
+        "wikidata": "https://www.wikidata.org/wiki/Q1557135",
+        "wikipedia": "https://en.wikipedia.org/wiki/Wiegenlied_(Brahms)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/036-brahms-lullaby-opening.musicxml",
+          "key": "Eb Major",
+          "meter": "3/4",
+          "quarterBpm": 78,
+          "low": "F4",
+          "high": "Eb5",
+          "measures": 9,
+          "label": "3/4",
+          "sha256": "dfdd934bc5ef065a4434b167529b95801b9e39edd92e8c7c6c50ba5f8ffac6ca"
+        }
+      }
+    },
+    {
+      "sort": 42,
+      "sourceKey": "first-songs-037",
+      "title": "Amazing Grace",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "a5393197-4f8e-31f3-a535-2de2ff275133",
+        "musicbrainz": "https://musicbrainz.org/work/a5393197-4f8e-31f3-a535-2de2ff275133",
+        "wikidataId": "Q210211",
+        "wikidata": "https://www.wikidata.org/wiki/Q210211",
+        "wikipedia": "https://en.wikipedia.org/wiki/Amazing_Grace"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/037-amazing-grace.musicxml",
+          "key": "G Major",
+          "meter": "3/4",
+          "quarterBpm": 84,
+          "low": "D4",
+          "high": "D5",
+          "measures": 17,
+          "label": "3/4",
+          "sha256": "7f558208d967da91cd8ece6bccd48b0d9ea70ccd40c7051d9c669abbb8c864ba"
+        }
+      }
+    },
+    {
+      "sort": 43,
+      "sourceKey": "first-songs-038",
+      "title": "Auld Lang Syne",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "e578ab10-5751-3f4a-ae3c-9216ac376336",
+        "musicbrainz": "https://musicbrainz.org/work/e578ab10-5751-3f4a-ae3c-9216ac376336",
+        "wikidataId": "Q211939",
+        "wikidata": "https://www.wikidata.org/wiki/Q211939",
+        "wikipedia": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/038-auld-lang-syne.musicxml",
+          "key": "F Major",
+          "meter": "4/4",
+          "quarterBpm": 90,
+          "low": "C4",
+          "high": "D5",
+          "measures": 17,
+          "label": "4/4",
+          "sha256": "de278168e41257020e2e0b3a045a1d2a7280f14f22ceb4dcb9704be97ab1a245"
+        }
+      }
+    },
+    {
+      "sort": 44,
+      "sourceKey": "first-songs-046",
+      "title": "Scarborough Fair",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "c08f47ec-839e-3f84-822c-017ad5f4918f",
+        "musicbrainz": "https://musicbrainz.org/work/c08f47ec-839e-3f84-822c-017ad5f4918f",
+        "wikidataId": "Q1053575",
+        "wikidata": "https://www.wikidata.org/wiki/Q1053575",
+        "wikipedia": "https://en.wikipedia.org/wiki/Scarborough_Fair_(ballad)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/046-scarborough-fair-opening.musicxml",
+          "key": "D Dorian",
+          "meter": "3/4",
+          "quarterBpm": 90,
+          "low": "C4",
+          "high": "D5",
+          "measures": 18,
+          "label": "3/4",
+          "sha256": "388ca734b5695a725b289b1547fdcea7acde4f315f0e2d6a0b4d0304dceba695"
+        }
+      }
+    },
+    {
+      "sort": 45,
+      "sourceKey": "first-songs-039",
+      "title": "My Bonnie Lies over the Ocean (verse)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "1fc08e0e-dcae-32ee-98b8-fcf30ae53310",
+        "musicbrainz": "https://musicbrainz.org/work/1fc08e0e-dcae-32ee-98b8-fcf30ae53310",
+        "wikidataId": "Q777947",
+        "wikidata": "https://www.wikidata.org/wiki/Q777947",
+        "wikipedia": "https://en.wikipedia.org/wiki/My_Bonnie_Lies_over_the_Ocean"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/039-my-bonnie-lies-over-the-ocean-verse.musicxml",
+          "key": "F Major",
+          "meter": "3/4",
+          "quarterBpm": 102,
+          "low": "A3",
+          "high": "A4",
+          "measures": 17,
+          "label": "3/4",
+          "sha256": "d44155a4749da4253d566a0c4581c287095f7d0f155b6218b09863f1c2f4bc03"
+        }
+      }
+    },
+    {
+      "sort": 46,
+      "sourceKey": "first-songs-042",
+      "title": "Oh My Darling, Clementine (verse)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "1a18c2c5-65da-413d-bef1-a284e1c516a5",
+        "musicbrainz": "https://musicbrainz.org/work/1a18c2c5-65da-413d-bef1-a284e1c516a5",
+        "wikidataId": "Q1153154",
+        "wikidata": "https://www.wikidata.org/wiki/Q1153154",
+        "wikipedia": "https://en.wikipedia.org/wiki/Oh_My_Darling,_Clementine"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/042-oh-my-darling-clementine-verse.musicxml",
+          "key": "F Major",
+          "meter": "3/4",
+          "quarterBpm": 100,
+          "low": "C4",
+          "high": "C5",
+          "measures": 9,
+          "label": "3/4",
+          "sha256": "c2e991caf22f273a3f37523977547498c1203f9330c2778e0d62fc58b69e09b8"
+        }
+      }
+    },
+    {
+      "sort": 47,
+      "sourceKey": "first-songs-043",
+      "title": "Red River Valley (verse)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "81b839d1-17c6-4154-a806-6050d8888c52",
+        "musicbrainz": "https://musicbrainz.org/work/81b839d1-17c6-4154-a806-6050d8888c52",
+        "wikidataId": "Q3231955",
+        "wikidata": "https://www.wikidata.org/wiki/Q3231955",
+        "wikipedia": "https://en.wikipedia.org/wiki/Red_River_Valley_(song)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/043-red-river-valley-verse.musicxml",
+          "key": "G Major",
+          "meter": "4/4",
+          "quarterBpm": 88,
+          "low": "D4",
+          "high": "D5",
+          "measures": 9,
+          "label": "4/4",
+          "sha256": "14ef7e328359f265ef47138ff698c38354b9a187615fcac44d2e7511d535f608"
+        }
+      }
+    },
+    {
+      "sort": 48,
+      "sourceKey": "first-songs-045",
+      "title": "Danny Boy (Londonderry Air)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "d62b3bf6-226f-3580-ab1c-7676aa2d93a9",
+        "musicbrainz": "https://musicbrainz.org/work/d62b3bf6-226f-3580-ab1c-7676aa2d93a9",
+        "wikidataId": "Q1164523",
+        "wikidata": "https://www.wikidata.org/wiki/Q1164523",
+        "wikipedia": "https://en.wikipedia.org/wiki/Danny_Boy"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/045-danny-boy-londonderry-air-opening.musicxml",
+          "key": "F Major",
+          "meter": "4/4",
+          "quarterBpm": 76,
+          "low": "D4",
+          "high": "A5",
+          "measures": 17,
+          "label": "4/4",
+          "sha256": "63181317a447d39d7d3850a0dd25d32c75c42856de13b8a44655ea5be8db5df7"
+        }
+      }
+    },
+    {
+      "sort": 49,
+      "sourceKey": "first-songs-047",
+      "title": "Greensleeves",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "0bb7d2ad-0a44-3b73-bbbc-5eed6e3b0117",
+        "musicbrainz": "https://musicbrainz.org/work/0bb7d2ad-0a44-3b73-bbbc-5eed6e3b0117",
+        "wikidataId": "Q674738",
+        "wikidata": "https://www.wikidata.org/wiki/Q674738",
+        "wikipedia": "https://en.wikipedia.org/wiki/Greensleeves"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/047-greensleeves.musicxml",
+          "key": "E Minor",
+          "meter": "6/8",
+          "quarterBpm": 120,
+          "low": "B3",
+          "high": "D5",
+          "measures": 17,
+          "label": "6/8",
+          "sha256": "87e55d92600debc30979c60e760fb3d2c8aa0417f9d35751b5c0ad3ff626471e"
+        }
+      }
+    },
+    {
+      "sort": 50,
+      "sourceKey": "first-songs-049",
+      "title": "O Little Town of Bethlehem",
+      "credit": "Lewis Redner",
+      "match": {
+        "musicbrainzWorkId": "c825b1f0-54d9-4bf5-978b-072a75f36919",
+        "musicbrainz": "https://musicbrainz.org/work/c825b1f0-54d9-4bf5-978b-072a75f36919",
+        "wikidataId": "Q1619459",
+        "wikidata": "https://www.wikidata.org/wiki/Q1619459",
+        "wikipedia": "https://en.wikipedia.org/wiki/O_Little_Town_of_Bethlehem"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/049-o-little-town-of-bethlehem.musicxml",
+          "key": "F Major",
+          "meter": "4/4",
+          "quarterBpm": 88,
+          "low": "C4",
+          "high": "D5",
+          "measures": 17,
+          "label": "4/4",
+          "sha256": "f93060c47967602107188c12daaad08b043b5804dd66d4b2f60d6d46c48617da"
+        }
+      }
+    },
+    {
+      "sort": 51,
+      "sourceKey": "first-songs-051",
+      "title": "The Girl I Left Behind Me (opening)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "8326ec08-f8ff-4447-b1e5-ffd5a748284e",
+        "musicbrainz": "https://musicbrainz.org/work/8326ec08-f8ff-4447-b1e5-ffd5a748284e",
+        "wikidataId": "Q12005789",
+        "wikidata": "https://www.wikidata.org/wiki/Q12005789",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Girl_I_Left_Behind"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/051-the-girl-i-left-behind-me-opening.musicxml",
+          "key": "G Major",
+          "meter": "2/4",
+          "quarterBpm": 90,
+          "low": "D4",
+          "high": "G5",
+          "measures": 9,
+          "label": "2/4",
+          "sha256": "eeabf3968223c9cce6a8b99a8ff918f809e95fe02d68331d2f621aec61fea466"
+        }
+      }
+    },
+    {
+      "sort": 52,
+      "sourceKey": "first-songs-052",
+      "title": "The Water Is Wide",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "24b18089-d220-4a8b-a98c-35129e592bde",
+        "musicbrainz": "https://musicbrainz.org/work/24b18089-d220-4a8b-a98c-35129e592bde",
+        "wikidataId": "Q7773706",
+        "wikidata": "https://www.wikidata.org/wiki/Q7773706",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Water_Is_Wide_(song)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/052-the-water-is-wide-opening.musicxml",
+          "key": "D Major",
+          "meter": "4/4",
+          "quarterBpm": 76,
+          "low": "A3",
+          "high": "A4",
+          "measures": 17,
+          "label": "4/4",
+          "sha256": "77a8ab1aad10fb7c896e770678e99d92a9fc163784b2481d683812c3c99b1638"
+        }
+      }
+    },
+    {
+      "sort": 53,
+      "sourceKey": "first-songs-053",
+      "title": "Shenandoah",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "2b840ea9-1342-3722-8afb-1046b5f295e8",
+        "musicbrainz": "https://musicbrainz.org/work/2b840ea9-1342-3722-8afb-1046b5f295e8",
+        "wikidataId": "Q7080541",
+        "wikidata": "https://www.wikidata.org/wiki/Q7080541",
+        "wikipedia": "https://en.wikipedia.org/wiki/Oh_Shenandoah"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/053-shenandoah-opening.musicxml",
+          "key": "D Major",
+          "meter": "4/4",
+          "quarterBpm": 72,
+          "low": "A3",
+          "high": "D5",
+          "measures": 20,
+          "label": "4/4",
+          "sha256": "376f87e47511c505474b9b9765872860afc58c6606f9f4559025d61ed0ba7538"
+        }
+      }
+    },
+    {
+      "sort": 54,
+      "sourceKey": "first-songs-054",
+      "title": "O Come, O Come, Emmanuel",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "d13aec45-eebf-3754-84a6-1312e91ea8df",
+        "musicbrainz": "https://musicbrainz.org/work/d13aec45-eebf-3754-84a6-1312e91ea8df",
+        "wikidataId": "Q331595",
+        "wikidata": "https://www.wikidata.org/wiki/Q331595",
+        "wikipedia": "https://en.wikipedia.org/wiki/O_Come,_O_Come,_Emmanuel"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/054-o-come-o-come-emmanuel.musicxml",
+          "key": "E Minor",
+          "meter": "4/4",
+          "quarterBpm": 86,
+          "low": "D4",
+          "high": "D5",
+          "measures": 20,
+          "label": "4/4",
+          "sha256": "4412ddb7a3efe643db0c31c88dda4d0c28c43ce4eb95519ec99c89d24290eda0"
+        }
+      }
+    },
+    {
+      "sort": 55,
+      "sourceKey": "first-songs-055",
+      "title": "The British Grenadiers (opening)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "ab96157a-b2ca-4815-9beb-bc902f0ecdf5",
+        "musicbrainz": "https://musicbrainz.org/work/ab96157a-b2ca-4815-9beb-bc902f0ecdf5",
+        "wikidataId": "Q999793",
+        "wikidata": "https://www.wikidata.org/wiki/Q999793",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_British_Grenadiers"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/055-the-british-grenadiers-opening.musicxml",
+          "key": "D Major",
+          "meter": "2/4",
+          "quarterBpm": 98,
+          "low": "A4",
+          "high": "G5",
+          "measures": 9,
+          "label": "2/4",
+          "sha256": "98e14bbc1691cab87e1ab72431664def9c15bbc98251f638f088f058cb005220"
+        }
+      }
+    },
+    {
+      "sort": 56,
+      "sourceKey": "first-songs-056",
+      "title": "Simple Gifts (opening)",
+      "credit": "Joseph Brackett",
+      "match": {
+        "musicbrainzWorkId": "79e916d4-1b7f-45a5-9f13-a92ef1a796a9",
+        "musicbrainz": "https://musicbrainz.org/work/79e916d4-1b7f-45a5-9f13-a92ef1a796a9",
+        "wikidataId": "Q7520673",
+        "wikidata": "https://www.wikidata.org/wiki/Q7520673",
+        "wikipedia": "https://en.wikipedia.org/wiki/Simple_Gifts"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/056-simple-gifts-opening.musicxml",
+          "key": "G Major",
+          "meter": "4/4",
+          "quarterBpm": 104,
+          "low": "D4",
+          "high": "D5",
+          "measures": 9,
+          "label": "4/4",
+          "sha256": "547e6826470a7b2568f77d7895ac3ebe090d80b56188c977d4ac59822e3d5bd4"
+        }
+      }
+    },
+    {
+      "sort": 57,
+      "sourceKey": "first-songs-057",
+      "title": "Kumbaya",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "e2f75d1b-423a-4e24-95ba-210e1913fcdd",
+        "musicbrainz": "https://musicbrainz.org/work/e2f75d1b-423a-4e24-95ba-210e1913fcdd",
+        "wikidataId": "Q1421644",
+        "wikidata": "https://www.wikidata.org/wiki/Q1421644",
+        "wikipedia": "https://en.wikipedia.org/wiki/Kumbaya"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/057-kumbaya.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 90,
+          "low": "C4",
+          "high": "A4",
+          "measures": 16,
+          "label": "4/4",
+          "sha256": "42eb01f60d11b847afdd9b37764e73bf6a9876739c0339acd2694a284649d2df"
+        }
+      }
+    },
+    {
+      "sort": 58,
+      "sourceKey": "first-songs-058",
+      "title": "Swing Low, Sweet Chariot (chorus)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "1da416e8-761d-3125-adcb-79bcea5ef544",
+        "musicbrainz": "https://musicbrainz.org/work/1da416e8-761d-3125-adcb-79bcea5ef544",
+        "wikidataId": "Q1750385",
+        "wikidata": "https://www.wikidata.org/wiki/Q1750385",
+        "wikipedia": "https://en.wikipedia.org/wiki/Swing_Low,_Sweet_Chariot"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/058-swing-low-sweet-chariot-chorus.musicxml",
+          "key": "F Major",
+          "meter": "4/4",
+          "quarterBpm": 88,
+          "low": "C4",
+          "high": "C5",
+          "measures": 9,
+          "label": "4/4",
+          "sha256": "5211a22fdb20fe13e0c50bb7b42eb441abb62e80f654023dc1b041cdbfa117dc"
+        }
+      }
+    },
+    {
+      "sort": 59,
+      "sourceKey": "first-songs-059",
+      "title": "Michael, Row the Boat Ashore (verse)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "e4da1fbd-89cc-4d27-8232-01a60d77d77c",
+        "musicbrainz": "https://musicbrainz.org/work/e4da1fbd-89cc-4d27-8232-01a60d77d77c",
+        "wikidataId": "Q6833997",
+        "wikidata": "https://www.wikidata.org/wiki/Q6833997",
+        "wikipedia": "https://en.wikipedia.org/wiki/Michael,_Row_the_Boat_Ashore"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/059-michael-row-the-boat-ashore-verse.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 88,
+          "low": "C4",
+          "high": "A4",
+          "measures": 8,
+          "label": "4/4",
+          "sha256": "9a552272d35aff9642766ddaa0a1d576fd470454591a876bedf42ce310a783a0"
+        }
+      }
+    },
+    {
+      "sort": 60,
+      "sourceKey": "first-songs-060",
+      "title": "The Holly and the Ivy (opening)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "af66bb48-ce3b-38e4-a20c-22cdfcac7890",
+        "musicbrainz": "https://musicbrainz.org/work/af66bb48-ce3b-38e4-a20c-22cdfcac7890",
+        "wikidataId": "Q3544980",
+        "wikidata": "https://www.wikidata.org/wiki/Q3544980",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Holly_and_the_Ivy"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/060-the-holly-and-the-ivy-opening.musicxml",
+          "key": "F Major",
+          "meter": "3/4",
+          "quarterBpm": 94,
+          "low": "C4",
+          "high": "D5",
+          "measures": 9,
+          "label": "3/4",
+          "sha256": "d5bb832c97b4bf49ee4e287a2ac4f2ee8602f1f1c7ec65903470a568cd93e657"
+        }
+      }
+    },
+    {
+      "sort": 61,
+      "sourceKey": "first-songs-061",
+      "title": "Silent Night",
+      "credit": "Franz Xaver Gruber",
+      "match": {
+        "musicbrainzWorkId": "884dcd59-eea5-3ea6-9ef5-83ba7087de6c",
+        "musicbrainz": "https://musicbrainz.org/work/884dcd59-eea5-3ea6-9ef5-83ba7087de6c",
+        "wikidataId": "Q172152",
+        "wikidata": "https://www.wikidata.org/wiki/Q172152",
+        "wikipedia": "https://en.wikipedia.org/wiki/Silent_Night"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/061-silent-night.musicxml",
+          "key": "Bb Major",
+          "meter": "3/4",
+          "quarterBpm": 110,
+          "low": "Bb3",
+          "high": "Eb5",
+          "measures": 24,
+          "label": "3/4",
+          "sha256": "8eef92cc067de3c30e2ae674b1af9adae057328c0181389989af3b3c8d7b7a2c"
+        }
+      }
+    },
+    {
+      "sort": 62,
+      "sourceKey": "first-songs-062",
+      "title": "Joy to the World",
+      "credit": "Traditional, Antioch",
+      "match": {
+        "musicbrainzWorkId": "8531b357-339e-3cc7-9ed2-0d6b928ed12e",
+        "musicbrainz": "https://musicbrainz.org/work/8531b357-339e-3cc7-9ed2-0d6b928ed12e",
+        "wikidataId": "Q1192264",
+        "wikidata": "https://www.wikidata.org/wiki/Q1192264",
+        "wikipedia": "https://en.wikipedia.org/wiki/Joy_to_the_World"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/062-joy-to-the-world.musicxml",
+          "key": "D Major",
+          "meter": "2/4",
+          "quarterBpm": 100,
+          "low": "D4",
+          "high": "D5",
+          "measures": 19,
+          "label": "2/4",
+          "sha256": "44f7193585df4775c15718097f300e7b24fcb918771fe5287794801ae90af920"
+        }
+      }
+    },
+    {
+      "sort": 63,
+      "sourceKey": "first-songs-081",
+      "title": "Sakura Sakura",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "ef6478b8-3def-4f6d-953a-cee44bbe4e48",
+        "musicbrainz": "https://musicbrainz.org/work/ef6478b8-3def-4f6d-953a-cee44bbe4e48",
+        "wikidataId": "Q2451268",
+        "wikidata": "https://www.wikidata.org/wiki/Q2451268",
+        "wikipedia": "https://en.wikipedia.org/wiki/Sakura_Sakura"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/081-sakura-sakura.musicxml",
+          "key": "A Minor",
+          "meter": "4/4",
+          "quarterBpm": 76,
+          "low": "B3",
+          "high": "C5",
+          "measures": 14,
+          "label": "4/4",
+          "sha256": "7f03bd501d5f1a02d3f027dc5e257f040a8252019eb37a68e9f4346476e39e24"
+        }
+      }
+    },
+    {
+      "sort": 64,
+      "sourceKey": "first-songs-063",
+      "title": "Deck the Halls",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "1ce352f8-147f-304b-8735-24bf7401cb14",
+        "musicbrainz": "https://musicbrainz.org/work/1ce352f8-147f-304b-8735-24bf7401cb14",
+        "wikidataId": "Q2287842",
+        "wikidata": "https://www.wikidata.org/wiki/Q2287842",
+        "wikipedia": "https://en.wikipedia.org/wiki/Deck_the_Halls"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/063-deck-the-halls.musicxml",
+          "key": "F Major",
+          "meter": "4/4",
+          "quarterBpm": 112,
+          "low": "E4",
+          "high": "F5",
+          "measures": 16,
+          "label": "4/4",
+          "sha256": "3930d38c5ee60538f1e727da377404199cf933a4eb11ac4bb5e3621cfb33e17e"
+        }
+      }
+    },
+    {
+      "sort": 65,
+      "sourceKey": "first-songs-064",
+      "title": "We Wish You a Merry Christmas",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "14db753d-7c7f-3fc1-936c-7aafb8d23566",
+        "musicbrainz": "https://musicbrainz.org/work/14db753d-7c7f-3fc1-936c-7aafb8d23566",
+        "wikidataId": "Q252123",
+        "wikidata": "https://www.wikidata.org/wiki/Q252123",
+        "wikipedia": "https://en.wikipedia.org/wiki/We_Wish_You_a_Merry_Christmas"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/064-we-wish-you-a-merry-christmas.musicxml",
+          "key": "G Major",
+          "meter": "3/4",
+          "quarterBpm": 114,
+          "low": "D4",
+          "high": "D5",
+          "measures": 17,
+          "label": "3/4",
+          "sha256": "cd06118ae434dada0a6079283c074efa979fe8509e77c301d9928f50063b89c0"
+        }
+      }
+    },
+    {
+      "sort": 66,
+      "sourceKey": "first-songs-065",
+      "title": "O Christmas Tree (opening)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "809679b4-442c-4f28-b271-83758a1a574d",
+        "musicbrainz": "https://musicbrainz.org/work/809679b4-442c-4f28-b271-83758a1a574d",
+        "wikidataId": "Q1046985",
+        "wikidata": "https://www.wikidata.org/wiki/Q1046985",
+        "wikipedia": "https://en.wikipedia.org/wiki/O_Tannenbaum"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/065-o-christmas-tree-opening.musicxml",
+          "key": "F Major",
+          "meter": "3/4",
+          "quarterBpm": 92,
+          "low": "C4",
+          "high": "Bb4",
+          "measures": 5,
+          "label": "3/4",
+          "sha256": "6436a6d580dcbe8895f2ec8fd74a62d55248ae66a0ca4e1da7fb5a77a11ba9a7"
+        }
+      }
+    },
+    {
+      "sort": 67,
+      "sourceKey": "first-songs-066",
+      "title": "O Come, All Ye Faithful",
+      "credit": "Attributed to John Francis Wade",
+      "match": {
+        "musicbrainzWorkId": "d74bee68-150d-3af1-946d-85f81e8dcb7d",
+        "musicbrainz": "https://musicbrainz.org/work/d74bee68-150d-3af1-946d-85f81e8dcb7d",
+        "wikidataId": "Q356486",
+        "wikidata": "https://www.wikidata.org/wiki/Q356486",
+        "wikipedia": "https://en.wikipedia.org/wiki/O_Come,_All_Ye_Faithful"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/066-o-come-all-ye-faithful.musicxml",
+          "key": "G Major",
+          "meter": "4/4",
+          "quarterBpm": 96,
+          "low": "D4",
+          "high": "D5",
+          "measures": 21,
+          "label": "4/4",
+          "sha256": "4ef41ffb0d24e37ec4bc0b3520774f3b08d6806226c19d18c989d12105bf3a74"
+        }
+      }
+    },
+    {
+      "sort": 68,
+      "sourceKey": "first-songs-067",
+      "title": "God Rest Ye Merry, Gentlemen",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "2bbaee8d-5c82-3f3d-be50-8363bade7773",
+        "musicbrainz": "https://musicbrainz.org/work/2bbaee8d-5c82-3f3d-be50-8363bade7773",
+        "wikidataId": "Q1512638",
+        "wikidata": "https://www.wikidata.org/wiki/Q1512638",
+        "wikipedia": "https://en.wikipedia.org/wiki/God_Rest_Ye_Merry,_Gentlemen"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/067-god-rest-ye-merry-gentlemen.musicxml",
+          "key": "E Minor",
+          "meter": "4/4",
+          "quarterBpm": 96,
+          "low": "D4",
+          "high": "E5",
+          "measures": 20,
+          "label": "4/4",
+          "sha256": "ce6a92e83ade9d150ae6c6028600b21f5367f3fe38f775245d6335dfe8c2a5a8"
+        }
+      }
+    },
+    {
+      "sort": 69,
+      "sourceKey": "first-songs-068",
+      "title": "Good King Wenceslas",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "a557f97b-6221-3ee8-9f86-bcb26bf43ab3",
+        "musicbrainz": "https://musicbrainz.org/work/a557f97b-6221-3ee8-9f86-bcb26bf43ab3",
+        "wikidataId": "Q1529116",
+        "wikidata": "https://www.wikidata.org/wiki/Q1529116",
+        "wikipedia": "https://en.wikipedia.org/wiki/Good_King_Wenceslas"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/068-good-king-wenceslas.musicxml",
+          "key": "G Major",
+          "meter": "4/4",
+          "quarterBpm": 108,
+          "low": "D4",
+          "high": "D5",
+          "measures": 17,
+          "label": "4/4",
+          "sha256": "1f946e22af4104b787d93fefcfed1c88b1c72bc0ba7609c706c16fcc0d496a19"
+        }
+      }
+    },
+    {
+      "sort": 70,
+      "sourceKey": "first-songs-069",
+      "title": "The First Noel",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "9dd531e6-81e4-3c7a-b8f4-55027190ad01",
+        "musicbrainz": "https://musicbrainz.org/work/9dd531e6-81e4-3c7a-b8f4-55027190ad01",
+        "wikidataId": "Q686012",
+        "wikidata": "https://www.wikidata.org/wiki/Q686012",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_First_Noel"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/069-the-first-noel.musicxml",
+          "key": "D Major",
+          "meter": "3/4",
+          "quarterBpm": 88,
+          "low": "D4",
+          "high": "D5",
+          "measures": 25,
+          "label": "3/4",
+          "sha256": "a3c46be54411c748946396ec328ad09a6fef8d43a09f1fd7515c0460f1c397e2"
+        }
+      }
+    },
+    {
+      "sort": 71,
+      "sourceKey": "first-songs-075",
+      "title": "God Save the King",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "3a7900a1-f4a9-3bf6-9f37-9ec2df823246",
+        "musicbrainz": "https://musicbrainz.org/work/3a7900a1-f4a9-3bf6-9f37-9ec2df823246",
+        "wikidataId": "Q40807",
+        "wikidata": "https://www.wikidata.org/wiki/Q40807",
+        "wikipedia": "https://en.wikipedia.org/wiki/God_Save_the_King"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/075-god-save-the-king.musicxml",
+          "key": "F Major",
+          "meter": "3/4",
+          "quarterBpm": 84,
+          "low": "E4",
+          "high": "D5",
+          "measures": 14,
+          "label": "3/4",
+          "sha256": "a581ba53f1c37edc4f7ae81b10269065e78b4ede9d58b3d21f2063a6761bfa1e"
+        }
+      }
+    },
+    {
+      "sort": 72,
+      "sourceKey": "first-songs-070",
+      "title": "Away in a Manger (Mueller)",
+      "credit": "James R. Murray",
+      "match": {
+        "musicbrainzWorkId": "8def6f15-4852-4eeb-8e70-17d69302ab09",
+        "musicbrainz": "https://musicbrainz.org/work/8def6f15-4852-4eeb-8e70-17d69302ab09",
+        "wikidataId": "Q791656",
+        "wikidata": "https://www.wikidata.org/wiki/Q791656",
+        "wikipedia": "https://en.wikipedia.org/wiki/Away_in_a_Manger"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/070-away-in-a-manger-mueller.musicxml",
+          "key": "F Major",
+          "meter": "3/4",
+          "quarterBpm": 90,
+          "low": "C4",
+          "high": "C5",
+          "measures": 17,
+          "label": "3/4",
+          "sha256": "3f2e12464a927065216c6d5cbc0e0e4fc6df0c286879fefcbe91acdc9bb73671"
+        }
+      }
+    },
+    {
+      "sort": 73,
+      "sourceKey": "first-songs-072",
+      "title": "O Holy Night (opening)",
+      "credit": "Adolphe Adam",
+      "match": {
+        "musicbrainzWorkId": "0e587c69-8ec2-3c66-ae73-c7ed79956af7",
+        "musicbrainz": "https://musicbrainz.org/work/0e587c69-8ec2-3c66-ae73-c7ed79956af7",
+        "wikidataId": "Q59653365",
+        "wikidata": "https://www.wikidata.org/wiki/Q59653365",
+        "wikipedia": "https://en.wikipedia.org/wiki/O_Holy_Night"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/072-o-holy-night-opening.musicxml",
+          "key": "C Major",
+          "meter": "6/8",
+          "quarterBpm": 144,
+          "low": "C4",
+          "high": "C5",
+          "measures": 8,
+          "label": "6/8",
+          "sha256": "7d9adb4d40898b87f2e8ac60a3717ddb14e3526fb4bfc2b06e8f65dbaca08b10"
+        }
+      }
+    },
+    {
+      "sort": 74,
+      "sourceKey": "first-songs-079",
+      "title": "La Cucaracha (refrain, opening)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "a91d2ae7-6b0d-452e-ad28-173ea1560b74",
+        "musicbrainz": "https://musicbrainz.org/work/a91d2ae7-6b0d-452e-ad28-173ea1560b74",
+        "wikidataId": "Q118018",
+        "wikidata": "https://www.wikidata.org/wiki/Q118018",
+        "wikipedia": "https://en.wikipedia.org/wiki/La_Cucaracha"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/079-la-cucaracha-refrain-opening.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 120,
+          "low": "G4",
+          "high": "A5",
+          "measures": 9,
+          "label": "4/4",
+          "sha256": "05342327e4549fec89d8d9b40e3915fe6ee062df316681820d7d6f82d60707fb"
+        }
+      }
+    },
+    {
+      "sort": 75,
+      "sourceKey": "first-songs-073",
+      "title": "We Three Kings (verse)",
+      "credit": "John Henry Hopkins Jr.",
+      "match": {
+        "musicbrainzWorkId": "25fc855f-dddb-31e2-acc9-04ed47f6749d",
+        "musicbrainz": "https://musicbrainz.org/work/25fc855f-dddb-31e2-acc9-04ed47f6749d",
+        "wikidataId": "Q644119",
+        "wikidata": "https://www.wikidata.org/wiki/Q644119",
+        "wikipedia": "https://en.wikipedia.org/wiki/We_Three_Kings"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/073-we-three-kings-verse.musicxml",
+          "key": "E Minor",
+          "meter": "6/8",
+          "quarterBpm": 114,
+          "low": "E4",
+          "high": "D5",
+          "measures": 8,
+          "label": "6/8",
+          "sha256": "9bd53259b6e52f85a8adab723ed3efc245f91a5ebdd7f52c623856089ca658c2"
+        }
+      }
+    },
+    {
+      "sort": 76,
+      "sourceKey": "first-songs-099",
+      "title": "Canon in D (first violin entrance)",
+      "credit": "Johann Pachelbel",
+      "match": {
+        "musicbrainzWorkId": "3fa14686-8507-4f63-bf17-1b5f1f1a0088",
+        "musicbrainz": "https://musicbrainz.org/work/3fa14686-8507-4f63-bf17-1b5f1f1a0088",
+        "wikidataId": "Q689519",
+        "wikidata": "https://www.wikidata.org/wiki/Q689519",
+        "wikipedia": "https://en.wikipedia.org/wiki/Pachelbel's_Canon"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/099-canon-in-d-first-violin-entrance.musicxml",
+          "key": "D Major",
+          "meter": "4/4",
+          "quarterBpm": 72,
+          "low": "E4",
+          "high": "F#5",
+          "measures": 8,
+          "label": "4/4",
+          "sha256": "7e310cade8142380bd11311fcc3ed0010e6667039052f89ba4ce1d693dde49bc"
+        }
+      }
+    },
+    {
+      "sort": 77,
+      "sourceKey": "first-songs-074",
+      "title": "Angels We Have Heard on High",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "52b0dcab-a718-4020-9b5e-78e69168a7a0",
+        "musicbrainz": "https://musicbrainz.org/work/52b0dcab-a718-4020-9b5e-78e69168a7a0",
+        "wikidataId": "Q2325483",
+        "wikidata": "https://www.wikidata.org/wiki/Q2325483",
+        "wikipedia": "https://en.wikipedia.org/wiki/Angels_We_Have_Heard_on_High"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/074-angels-we-have-heard-on-high.musicxml",
+          "key": "F Major",
+          "meter": "4/4",
+          "quarterBpm": 100,
+          "low": "C4",
+          "high": "D5",
+          "measures": 21,
+          "label": "4/4",
+          "sha256": "f64967fb6ef76dde47488382b8102f992092bf0dd3dbf78f86a42d505862ec93"
+        }
+      }
+    },
+    {
+      "sort": 78,
+      "sourceKey": "first-songs-076",
+      "title": "La Marseillaise",
+      "credit": "Claude Joseph Rouget de Lisle",
+      "match": {
+        "musicbrainzWorkId": "5bb58a41-0a7f-3ae7-83c7-8ebf9a433c56",
+        "musicbrainz": "https://musicbrainz.org/work/5bb58a41-0a7f-3ae7-83c7-8ebf9a433c56",
+        "wikidataId": "Q41180",
+        "wikidata": "https://www.wikidata.org/wiki/Q41180",
+        "wikipedia": "https://en.wikipedia.org/wiki/La_Marseillaise"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/076-la-marseillaise-opening.musicxml",
+          "key": "G Major",
+          "meter": "4/4",
+          "quarterBpm": 112,
+          "low": "D4",
+          "high": "E5",
+          "measures": 29,
+          "label": "4/4",
+          "sha256": "0692cae4035ad5f1d16cb6183068a90ebe5661006cfe7020430b75436b8ebe01"
+        }
+      }
+    },
+    {
+      "sort": 79,
+      "sourceKey": "first-songs-077",
+      "title": "America the Beautiful",
+      "credit": "Samuel A. Ward",
+      "match": {
+        "musicbrainzWorkId": "95790479-3937-334f-a175-ecb435fea09e",
+        "musicbrainz": "https://musicbrainz.org/work/95790479-3937-334f-a175-ecb435fea09e",
+        "wikidataId": "Q463167",
+        "wikidata": "https://www.wikidata.org/wiki/Q463167",
+        "wikipedia": "https://en.wikipedia.org/wiki/America_the_Beautiful"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/077-america-the-beautiful-opening.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 92,
+          "low": "D4",
+          "high": "E5",
+          "measures": 17,
+          "label": "4/4",
+          "sha256": "2463f643b2ea8e16cd03ab6b594cd1ae5f3afddebdff185695ef21f8a9af45c8"
+        }
+      }
+    },
+    {
+      "sort": 80,
+      "sourceKey": "first-songs-078",
+      "title": "The Star-Spangled Banner",
+      "credit": "John Stafford Smith",
+      "match": {
+        "musicbrainzWorkId": "92825287-3cc3-3dd4-8635-35fa457a45b8",
+        "musicbrainz": "https://musicbrainz.org/work/92825287-3cc3-3dd4-8635-35fa457a45b8",
+        "wikidataId": "Q44696",
+        "wikidata": "https://www.wikidata.org/wiki/Q44696",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Star-Spangled_Banner"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/078-the-star-spangled-banner-opening.musicxml",
+          "key": "Bb Major",
+          "meter": "3/4",
+          "quarterBpm": 90,
+          "low": "Bb3",
+          "high": "F5",
+          "measures": 26,
+          "label": "3/4",
+          "sha256": "3ca5b96274c9e17f10cd0184ccf9df543b1c79a92eaf8f532801d81505db74f3"
+        }
+      }
+    },
+    {
+      "sort": 81,
+      "sourceKey": "first-songs-080",
+      "title": "Hava Nagila",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "87e0dbaa-e5ac-4849-a3fc-44a3d6671f0a",
+        "musicbrainz": "https://musicbrainz.org/work/87e0dbaa-e5ac-4849-a3fc-44a3d6671f0a",
+        "wikidataId": "Q131718",
+        "wikidata": "https://www.wikidata.org/wiki/Q131718",
+        "wikipedia": "https://en.wikipedia.org/wiki/Hava_Nagila"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/080-hava-nagila-opening.musicxml",
+          "key": "D Minor",
+          "meter": "4/4",
+          "quarterBpm": 120,
+          "low": "G3",
+          "high": "A4",
+          "measures": 16,
+          "label": "4/4",
+          "sha256": "39dc621a093cc47a276587dbd764af6124175fa0cb87da1e5df0dc38cfd2b8e4"
+        }
+      }
+    },
+    {
+      "sort": 82,
+      "sourceKey": "first-songs-071",
+      "title": "Hark! The Herald Angels Sing",
+      "credit": "Felix Mendelssohn, adapted",
+      "match": {
+        "musicbrainzWorkId": "bc0cdd41-eaa3-3330-b972-8e8174b9e64d",
+        "musicbrainz": "https://musicbrainz.org/work/bc0cdd41-eaa3-3330-b972-8e8174b9e64d",
+        "wikidataId": "Q1585437",
+        "wikidata": "https://www.wikidata.org/wiki/Q1585437",
+        "wikipedia": "https://en.wikipedia.org/wiki/Hark%21_The_Herald_Angels_Sing"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/071-hark-the-herald-angels-sing.musicxml",
+          "key": "F Major",
+          "meter": "4/4",
+          "quarterBpm": 104,
+          "low": "C4",
+          "high": "D5",
+          "measures": 20,
+          "label": "4/4",
+          "sha256": "a55829ca42d7be7b7b365dd2817eb4e13ad8191983fbc93d4d3aa566e5f584b9"
+        }
+      }
+    },
+    {
+      "sort": 83,
+      "sourceKey": "first-songs-083",
+      "title": "Korobeiniki (opening)",
+      "credit": "Traditional",
+      "match": {
+        "musicbrainzWorkId": "376e6064-9b87-4bdd-b906-ee5f4a94833b",
+        "musicbrainz": "https://musicbrainz.org/work/376e6064-9b87-4bdd-b906-ee5f4a94833b",
+        "wikidataId": "Q642537",
+        "wikidata": "https://www.wikidata.org/wiki/Q642537",
+        "wikipedia": "https://en.wikipedia.org/wiki/Korobeiniki"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/083-korobeiniki-opening.musicxml",
+          "key": "A Minor",
+          "meter": "4/4",
+          "quarterBpm": 132,
+          "low": "A4",
+          "high": "A5",
+          "measures": 8,
+          "label": "4/4",
+          "sha256": "2cac99786031a2c78df51393819f54aeb6cb45a56d09b13cc49e8045af659ab3"
+        }
+      }
+    },
+    {
+      "sort": 84,
+      "sourceKey": "first-songs-084",
+      "title": "Prelude in C Major, BWV 846 (opening)",
+      "credit": "Johann Sebastian Bach",
+      "match": {
+        "musicbrainzWorkId": "735d5be0-5fd4-391e-9141-891af8483e74",
+        "musicbrainz": "https://musicbrainz.org/work/735d5be0-5fd4-391e-9141-891af8483e74",
+        "wikidataId": "Q4376908",
+        "wikidata": "https://www.wikidata.org/wiki/Q4376908",
+        "wikipedia": "https://en.wikipedia.org/wiki/Prelude_and_Fugue_in_C_major,_BWV_846"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/084-prelude-in-c-major-bwv-846-opening.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 72,
+          "low": "B3",
+          "high": "F5",
+          "measures": 4,
+          "label": "4/4",
+          "sha256": "12fd8a969fc2fd601bdd2172de99d4239d2c2afc152cea872dfdc1b533e2b7f9"
+        }
+      }
+    },
+    {
+      "sort": 85,
+      "sourceKey": "first-songs-085",
+      "title": "William Tell Overture (finale, gallop)",
+      "credit": "Gioachino Rossini",
+      "match": {
+        "musicbrainzWorkId": "937398a2-d307-3ccd-a390-78d1b73c6457",
+        "musicbrainz": "https://musicbrainz.org/work/937398a2-d307-3ccd-a390-78d1b73c6457",
+        "wikidataId": "Q6046246",
+        "wikidata": "https://www.wikidata.org/wiki/Q6046246",
+        "wikipedia": "https://en.wikipedia.org/wiki/William_Tell_Overture"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/085-william-tell-overture-finale-motif.musicxml",
+          "key": "E Major",
+          "meter": "2/4",
+          "quarterBpm": 132,
+          "low": "C#4",
+          "high": "B5",
+          "measures": 18,
+          "label": "2/4",
+          "sha256": "6823bc10ecf1aa4fe9ebf02e68bcbd884c02ddacc541700ffcd787ebc2fe1ced"
+        }
+      }
+    },
+    {
+      "sort": 86,
+      "sourceKey": "first-songs-086",
+      "title": "In the Hall of the Mountain King (theme)",
+      "credit": "Edvard Grieg",
+      "match": {
+        "musicbrainzWorkId": "6aabde58-948e-3120-a9a3-f43257f04b81",
+        "musicbrainz": "https://musicbrainz.org/work/6aabde58-948e-3120-a9a3-f43257f04b81",
+        "wikidataId": "Q956115",
+        "wikidata": "https://www.wikidata.org/wiki/Q956115",
+        "wikipedia": "https://en.wikipedia.org/wiki/In_the_Hall_of_the_Mountain_King"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/086-in-the-hall-of-the-mountain-king-theme.musicxml",
+          "key": "B Minor",
+          "meter": "4/4",
+          "quarterBpm": 100,
+          "low": "B3",
+          "high": "D5",
+          "measures": 8,
+          "label": "4/4",
+          "sha256": "a1f52c2134129329a9e254f62cd9d71d55e5cde57b3ff97b6aefb02f91b15413"
+        }
+      }
+    },
+    {
+      "sort": 87,
+      "sourceKey": "first-songs-087",
+      "title": "Symphony No. 5 (opening motif)",
+      "credit": "Ludwig van Beethoven",
+      "match": {
+        "musicbrainzWorkId": "b6f9ecc3-24d1-38ed-b8a0-091f7cd0c6b2",
+        "musicbrainz": "https://musicbrainz.org/work/b6f9ecc3-24d1-38ed-b8a0-091f7cd0c6b2",
+        "wikidataId": "Q188709",
+        "wikidata": "https://www.wikidata.org/wiki/Q188709",
+        "wikipedia": "https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/087-symphony-no-5-opening-motif.musicxml",
+          "key": "C Minor",
+          "meter": "2/4",
+          "quarterBpm": 100,
+          "low": "D4",
+          "high": "G4",
+          "measures": 5,
+          "label": "2/4",
+          "sha256": "bb309a2b3a3c842a029cc542cbf5713c308c7a102e97b505732e7b846e29051d"
+        }
+      }
+    },
+    {
+      "sort": 88,
+      "sourceKey": "first-songs-088",
+      "title": "Symphony No. 9, Largo (New World theme)",
+      "credit": "Antonín Dvořák",
+      "match": {
+        "musicbrainzWorkId": "8596e5aa-85e1-4f76-907f-ea02aee39ea3",
+        "musicbrainz": "https://musicbrainz.org/work/8596e5aa-85e1-4f76-907f-ea02aee39ea3",
+        "wikidataId": "Q11985",
+        "wikidata": "https://www.wikidata.org/wiki/Q11985",
+        "wikipedia": "https://en.wikipedia.org/wiki/Symphony_No._9_(Dvo%C5%99%C3%A1k)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/088-symphony-no-9-largo-new-world-theme.musicxml",
+          "key": "Db Major",
+          "meter": "4/4",
+          "quarterBpm": 66,
+          "low": "Db4",
+          "high": "Ab4",
+          "measures": 8,
+          "label": "4/4",
+          "sha256": "024fecff5f21ac79baa793bc2cc2121ecb0a1286d46b3777b127836efc76be27"
+        }
+      }
+    },
+    {
+      "sort": 89,
+      "sourceKey": "first-songs-089",
+      "title": "Eine kleine Nachtmusik (opening)",
+      "credit": "Wolfgang Amadeus Mozart",
+      "match": {
+        "musicbrainzWorkId": "d5df21bd-ddc9-30d3-82c6-e0e5813d62cf",
+        "musicbrainz": "https://musicbrainz.org/work/d5df21bd-ddc9-30d3-82c6-e0e5813d62cf",
+        "wikidataId": "Q12025",
+        "wikidata": "https://www.wikidata.org/wiki/Q12025",
+        "wikipedia": "https://en.wikipedia.org/wiki/Eine_kleine_Nachtmusik"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/089-eine-kleine-nachtmusik-opening.musicxml",
+          "key": "G Major",
+          "meter": "4/4",
+          "quarterBpm": 132,
+          "low": "D4",
+          "high": "D5",
+          "measures": 10,
+          "label": "4/4",
+          "sha256": "68c3f947b0adfed3a63be92c8c47af45dbac92ac969d4da4f43b075c524bb728"
+        }
+      }
+    },
+    {
+      "sort": 90,
+      "sourceKey": "first-songs-090",
+      "title": "Minuet in G Major (opening)",
+      "credit": "Christian Petzold",
+      "match": {
+        "musicbrainzWorkId": "4bd80e7d-588e-370c-bba2-23e754d186c0",
+        "musicbrainz": "https://musicbrainz.org/work/4bd80e7d-588e-370c-bba2-23e754d186c0",
+        "wikidataId": "Q333280",
+        "wikidata": "https://www.wikidata.org/wiki/Q333280",
+        "wikipedia": "https://en.wikipedia.org/wiki/Minuets_in_G_major_and_G_minor"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/090-minuet-in-g-major-opening.musicxml",
+          "key": "G Major",
+          "meter": "3/4",
+          "quarterBpm": 104,
+          "low": "F#4",
+          "high": "G5",
+          "measures": 8,
+          "label": "3/4",
+          "sha256": "da655dc2461e6329a70da66094eb2e77dd99aaa3ff77467764720afc6971e076"
+        }
+      }
+    },
+    {
+      "sort": 91,
+      "sourceKey": "first-songs-091",
+      "title": "Minuet in G Minor (opening)",
+      "credit": "Christian Petzold",
+      "match": {
+        "musicbrainzWorkId": "e31c17fc-01e4-3cbd-986d-0b867120dfdc",
+        "musicbrainz": "https://musicbrainz.org/work/e31c17fc-01e4-3cbd-986d-0b867120dfdc",
+        "wikidataId": "Q333280",
+        "wikidata": "https://www.wikidata.org/wiki/Q333280",
+        "wikipedia": "https://en.wikipedia.org/wiki/Minuets_in_G_major_and_G_minor"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/091-minuet-in-g-minor-opening.musicxml",
+          "key": "G Minor",
+          "meter": "3/4",
+          "quarterBpm": 92,
+          "low": "G4",
+          "high": "Bb5",
+          "measures": 8,
+          "label": "3/4",
+          "sha256": "5deb1a476195e982682466c85f036f1e97969204767486ef045bf8b950e27d8d"
+        }
+      }
+    },
+    {
+      "sort": 92,
+      "sourceKey": "first-songs-092",
+      "title": "Bridal Chorus (theme)",
+      "credit": "Richard Wagner",
+      "match": {
+        "musicbrainzWorkId": "5a75bea9-985d-4267-9a0a-2ace57e20716",
+        "musicbrainz": "https://musicbrainz.org/work/5a75bea9-985d-4267-9a0a-2ace57e20716",
+        "wikidataId": "Q1476098",
+        "wikidata": "https://www.wikidata.org/wiki/Q1476098",
+        "wikipedia": "https://en.wikipedia.org/wiki/Bridal_Chorus"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/092-bridal-chorus-theme.musicxml",
+          "key": "Bb Major",
+          "meter": "4/4",
+          "quarterBpm": 84,
+          "low": "F4",
+          "high": "Eb5",
+          "measures": 4,
+          "label": "4/4",
+          "sha256": "edea9e52adcdca2ae994f27055b639b1c6c80c5beaf502fd5086487cc3f6823a"
+        }
+      }
+    },
+    {
+      "sort": 93,
+      "sourceKey": "first-songs-093",
+      "title": "Wedding March (theme)",
+      "credit": "Felix Mendelssohn",
+      "match": {
+        "musicbrainzWorkId": "be06dc55-8bb6-4c6d-9bd7-c4444fbcf89c",
+        "musicbrainz": "https://musicbrainz.org/work/be06dc55-8bb6-4c6d-9bd7-c4444fbcf89c",
+        "wikidataId": "Q2635267",
+        "wikidata": "https://www.wikidata.org/wiki/Q2635267",
+        "wikipedia": "https://en.wikipedia.org/wiki/Wedding_March_(Mendelssohn)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/093-wedding-march-theme.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 112,
+          "low": "G3",
+          "high": "C5",
+          "measures": 8,
+          "label": "4/4",
+          "sha256": "691ecde8e730456f2ee3ded8bdeea33aedfc3fb8abc36a507393922e2aaa46a9"
+        }
+      }
+    },
+    {
+      "sort": 94,
+      "sourceKey": "first-songs-094",
+      "title": "Spring (The Four Seasons, opening)",
+      "credit": "Antonio Vivaldi",
+      "match": {
+        "musicbrainzWorkId": "3f62d0d8-8ccd-31ab-bfca-768a1ae5708d",
+        "musicbrainz": "https://musicbrainz.org/work/3f62d0d8-8ccd-31ab-bfca-768a1ae5708d",
+        "wikidataId": "Q12016",
+        "wikidata": "https://www.wikidata.org/wiki/Q12016",
+        "wikipedia": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/094-spring-the-four-seasons-opening.musicxml",
+          "key": "E Major",
+          "meter": "4/4",
+          "quarterBpm": 110,
+          "low": "B3",
+          "high": "B4",
+          "measures": 7,
+          "label": "4/4",
+          "sha256": "3427e38f2f80ee0a1730d952137c3d3e7666727fca9c31c91aa7048a47e9d5d1"
+        }
+      }
+    },
+    {
+      "sort": 95,
+      "sourceKey": "first-songs-095",
+      "title": "Piano Sonata No. 11, K. 331 (opening)",
+      "credit": "Wolfgang Amadeus Mozart",
+      "match": {
+        "musicbrainzWorkId": "1046e977-7e41-38e0-a817-fc183a51d961",
+        "musicbrainz": "https://musicbrainz.org/work/1046e977-7e41-38e0-a817-fc183a51d961",
+        "wikidataId": "Q908534",
+        "wikidata": "https://www.wikidata.org/wiki/Q908534",
+        "wikipedia": "https://en.wikipedia.org/wiki/Piano_Sonata_No._11_(Mozart)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/095-piano-sonata-no-11-k-331-opening.musicxml",
+          "key": "A Major",
+          "meter": "6/8",
+          "quarterBpm": 88,
+          "low": "A4",
+          "high": "E5",
+          "measures": 8,
+          "label": "6/8",
+          "sha256": "9d73c84334fe105ecfa64b593128c265f0073422d969bc00dd089538db442c91"
+        }
+      }
+    },
+    {
+      "sort": 96,
+      "sourceKey": "first-songs-096",
+      "title": "Habanera (Carmen, opening)",
+      "credit": "Georges Bizet",
+      "match": {
+        "musicbrainzWorkId": "05ad4550-a38e-3cda-972c-900b3d335724",
+        "musicbrainz": "https://musicbrainz.org/work/05ad4550-a38e-3cda-972c-900b3d335724",
+        "wikidataId": "Q692648",
+        "wikidata": "https://www.wikidata.org/wiki/Q692648",
+        "wikipedia": "https://en.wikipedia.org/wiki/Habanera_(aria)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/096-habanera-carmen-opening.musicxml",
+          "key": "D Minor",
+          "meter": "2/4",
+          "quarterBpm": 84,
+          "low": "D4",
+          "high": "D5",
+          "measures": 9,
+          "label": "2/4",
+          "sha256": "49c75ac3e54c23b956082e513bfea6c4a63c5b514d1b3a82099f6579fd77a6d8"
+        }
+      }
+    },
+    {
+      "sort": 97,
+      "sourceKey": "first-songs-082",
+      "title": "Piano Sonata No. 16, K. 545 (opening)",
+      "credit": "Wolfgang Amadeus Mozart",
+      "match": {
+        "musicbrainzWorkId": "b6a83935-ec6d-3942-bd83-1d3a4af9b5a3",
+        "musicbrainz": "https://musicbrainz.org/work/b6a83935-ec6d-3942-bd83-1d3a4af9b5a3",
+        "wikidataId": "Q991701",
+        "wikidata": "https://www.wikidata.org/wiki/Q991701",
+        "wikipedia": "https://en.wikipedia.org/wiki/Piano_Sonata_No._16_(Mozart)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/082-piano-sonata-no-16-k-545-opening.musicxml",
+          "key": "C Major",
+          "meter": "4/4",
+          "quarterBpm": 100,
+          "low": "B3",
+          "high": "C6",
+          "measures": 4,
+          "label": "4/4",
+          "sha256": "9315f71f33d4bef7cae7c130057d5b570d31cec9037876a3b740bf9b8460387d"
+        }
+      }
+    },
+    {
+      "sort": 98,
+      "sourceKey": "first-songs-097",
+      "title": "Rondo alla turca (opening)",
+      "credit": "Wolfgang Amadeus Mozart",
+      "match": {
+        "musicbrainzWorkId": "892625c7-8e72-3e98-823b-123dada6109c",
+        "musicbrainz": "https://musicbrainz.org/work/892625c7-8e72-3e98-823b-123dada6109c",
+        "wikidataId": "Q908534",
+        "wikidata": "https://www.wikidata.org/wiki/Q908534",
+        "wikipedia": "https://en.wikipedia.org/wiki/Piano_Sonata_No._11_(Mozart)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/097-rondo-alla-turca-opening.musicxml",
+          "key": "A Minor",
+          "meter": "2/4",
+          "quarterBpm": 112,
+          "low": "G#4",
+          "high": "C6",
+          "measures": 9,
+          "label": "2/4",
+          "sha256": "9bf7fe92ecec3fac14340e18edf74cebd00c7c0c604567ef7c5a1a68706036da"
+        }
+      }
+    },
+    {
+      "sort": 99,
+      "sourceKey": "first-songs-098",
+      "title": "Symphony No. 40 (opening)",
+      "credit": "Wolfgang Amadeus Mozart",
+      "match": {
+        "musicbrainzWorkId": "70729fa3-654b-4a0b-85ec-5c0ba3b3fb80",
+        "musicbrainz": "https://musicbrainz.org/work/70729fa3-654b-4a0b-85ec-5c0ba3b3fb80",
+        "wikidataId": "Q231390",
+        "wikidata": "https://www.wikidata.org/wiki/Q231390",
+        "wikipedia": "https://en.wikipedia.org/wiki/Symphony_No._40_(Mozart)"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/098-symphony-no-40-opening.musicxml",
+          "key": "G Minor",
+          "meter": "4/4",
+          "quarterBpm": 116,
+          "low": "D4",
+          "high": "C6",
+          "measures": 17,
+          "label": "4/4",
+          "sha256": "50d42819fe2fa253c7ffe58ba156156f999502e19df068d79899c5303c518871"
+        }
+      }
+    },
+    {
+      "sort": 100,
+      "sourceKey": "first-songs-100",
+      "title": "Für Elise (opening)",
+      "credit": "Ludwig van Beethoven",
+      "match": {
+        "musicbrainzWorkId": "aced4197-c0f2-3964-b0b3-d71288bf5b20",
+        "musicbrainz": "https://musicbrainz.org/work/aced4197-c0f2-3964-b0b3-d71288bf5b20",
+        "wikidataId": "Q11980",
+        "wikidata": "https://www.wikidata.org/wiki/Q11980",
+        "wikipedia": "https://en.wikipedia.org/wiki/F%C3%BCr_Elise"
+      },
+      "defaultEdition": "primary",
+      "editions": {
+        "primary": {
+          "file": "musicxml/100-fur-elise-opening.musicxml",
+          "key": "A Minor",
+          "meter": "3/4",
+          "quarterBpm": 128,
+          "low": "E2",
+          "high": "E5",
+          "measures": 9,
+          "label": "3/4",
+          "sha256": "d96238753861d26515c821342850581454bd900f4b1368a8cef151e44c14ebd4"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3188 @@
+{
+  "1": {
+    "work": {
+      "musicbrainzWorkId": "15286b29-a86e-4ce2-9e26-6a9ca1d431c4",
+      "musicbrainz": "https://musicbrainz.org/work/15286b29-a86e-4ce2-9e26-6a9ca1d431c4",
+      "wikidataId": "Q10526527",
+      "wikidata": "https://www.wikidata.org/wiki/Q10526527",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hot_Cross_Buns_(song)"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Hot Cross Buns",
+        "artist": "Richard Wayler",
+        "url": "https://open.spotify.com/track/0owElerJMRfYNwi4loNrx2",
+        "musicbrainzRecordingId": "d3a402a9-39f5-4e6f-8fee-bc9ee2160705",
+        "musicbrainz": "https://musicbrainz.org/recording/d3a402a9-39f5-4e6f-8fee-bc9ee2160705"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Hot Cross Buns",
+        "artist": "Richard Wayler",
+        "url": "https://music.apple.com/nz/song/1434723953",
+        "musicbrainzRecordingId": "d3a402a9-39f5-4e6f-8fee-bc9ee2160705",
+        "musicbrainz": "https://musicbrainz.org/recording/d3a402a9-39f5-4e6f-8fee-bc9ee2160705"
+      }
+    ]
+  },
+  "2": {
+    "work": {
+      "musicbrainzWorkId": "d7f41c97-658f-41f2-a693-5eb21f60c578",
+      "musicbrainz": "https://musicbrainz.org/work/d7f41c97-658f-41f2-a693-5eb21f60c578",
+      "wikidataId": "Q1360987",
+      "wikidata": "https://www.wikidata.org/wiki/Q1360987",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mary_Had_a_Little_Lamb"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "3": {
+    "work": {
+      "musicbrainzWorkId": "11acdac9-04c0-4f10-b885-6ccbb6b42ddb",
+      "musicbrainz": "https://musicbrainz.org/work/11acdac9-04c0-4f10-b885-6ccbb6b42ddb",
+      "wikidataId": "Q3525925",
+      "wikidata": "https://www.wikidata.org/wiki/Q3525925",
+      "wikipedia": "https://en.wikipedia.org/wiki/Three_Blind_Mice"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Three Blind Mice",
+        "artist": "The Nat King Cole Trio",
+        "url": "https://music.youtube.com/watch?v=tL1jkdoUtoE",
+        "musicbrainzRecordingId": "bbc69d80-5e29-4c0c-a76a-cbd147bd7b33",
+        "musicbrainz": "https://musicbrainz.org/recording/bbc69d80-5e29-4c0c-a76a-cbd147bd7b33"
+      },
+      {
+        "service": "Spotify",
+        "title": "Three Blind Mice",
+        "artist": "The Nat King Cole Trio",
+        "url": "https://open.spotify.com/track/11DeOzpVgRbHz0dsZHYfpi",
+        "musicbrainzRecordingId": "bbc69d80-5e29-4c0c-a76a-cbd147bd7b33",
+        "musicbrainz": "https://musicbrainz.org/recording/bbc69d80-5e29-4c0c-a76a-cbd147bd7b33"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Three Blind Mice",
+        "artist": "The Nat King Cole Trio",
+        "url": "https://music.apple.com/my/song/1483279732",
+        "musicbrainzRecordingId": "bbc69d80-5e29-4c0c-a76a-cbd147bd7b33",
+        "musicbrainz": "https://musicbrainz.org/recording/bbc69d80-5e29-4c0c-a76a-cbd147bd7b33"
+      }
+    ]
+  },
+  "4": {
+    "work": {
+      "musicbrainzWorkId": "06ad0f00-c2b8-44b4-b60b-54ff02e1c55d",
+      "musicbrainz": "https://musicbrainz.org/work/06ad0f00-c2b8-44b4-b60b-54ff02e1c55d",
+      "wikidataId": "Q758389",
+      "wikidata": "https://www.wikidata.org/wiki/Q758389",
+      "wikipedia": "https://en.wikipedia.org/wiki/Au_clair_de_la_lune"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Au clair de la lune",
+        "artist": "Ayo",
+        "url": "https://open.spotify.com/track/2pwwoSMtrypSROlW9XTDnO",
+        "musicbrainzRecordingId": "6fc699e4-a7bd-441a-8aff-9c011f222b58",
+        "musicbrainz": "https://musicbrainz.org/recording/6fc699e4-a7bd-441a-8aff-9c011f222b58"
+      }
+    ]
+  },
+  "5": {
+    "work": {
+      "musicbrainzWorkId": null,
+      "musicbrainz": null,
+      "wikidataId": null,
+      "wikidata": null,
+      "wikipedia": null,
+      "recording": {
+        "musicbrainzRecordingId": "cfb00590-7cc4-4dbe-a882-f2f9c61ac5f5",
+        "title": "Bee Bee Bumblebee",
+        "artist": "Sharon, Lois & Bram",
+        "url": "https://musicbrainz.org/recording/cfb00590-7cc4-4dbe-a882-f2f9c61ac5f5"
+      }
+    },
+    "composers": [],
+    "examples": []
+  },
+  "6": {
+    "work": {
+      "musicbrainzWorkId": "8c10181a-404c-4792-a086-fd7c625dc453",
+      "musicbrainz": "https://musicbrainz.org/work/8c10181a-404c-4792-a086-fd7c625dc453",
+      "wikidataId": "Q1185304",
+      "wikidata": "https://www.wikidata.org/wiki/Q1185304",
+      "wikipedia": "https://en.wikipedia.org/wiki/H%C3%A4nschen_klein"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "7": {
+    "work": {
+      "musicbrainzWorkId": "ca7bfba8-e5aa-3d25-9b4a-3b9d2626841d",
+      "musicbrainz": "https://musicbrainz.org/work/ca7bfba8-e5aa-3d25-9b4a-3b9d2626841d",
+      "wikidataId": "Q406845",
+      "wikidata": "https://www.wikidata.org/wiki/Q406845",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jingle_Bells"
+    },
+    "composers": [
+      {
+        "name": "James Pierpont",
+        "description": "songwriter, arranger, and composer, best known for writing and composing \"Jingle Bells\" (1822–1893)",
+        "born": "1822-04-25",
+        "died": "1893-08-05",
+        "musicbrainzArtistId": "ff98b821-de0d-4a0e-9002-507bf323a97d",
+        "musicbrainz": "https://musicbrainz.org/artist/ff98b821-de0d-4a0e-9002-507bf323a97d",
+        "wikidataId": "Q1344188",
+        "wikidata": "https://www.wikidata.org/wiki/Q1344188",
+        "wikipedia": "https://en.wikipedia.org/wiki/James_Lord_Pierpont"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Rolničky",
+        "artist": "Křeček Mireček",
+        "url": "https://www.youtube.com/watch?v=UXY89RNh0Tw",
+        "musicbrainzRecordingId": "7bd5e233-34eb-4f3a-ad8d-152e288d61f3",
+        "musicbrainz": "https://musicbrainz.org/recording/7bd5e233-34eb-4f3a-ad8d-152e288d61f3"
+      },
+      {
+        "service": "Spotify",
+        "title": "Jingle Bells",
+        "artist": "Mannheim Steamroller",
+        "url": "https://open.spotify.com/track/1DMac3PB4xHIRWlz6Rc8Ey",
+        "musicbrainzRecordingId": "3452c2b0-4fef-42db-b678-3af584883c27",
+        "musicbrainz": "https://musicbrainz.org/recording/3452c2b0-4fef-42db-b678-3af584883c27"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Jingle Bells",
+        "artist": "Mannheim Steamroller",
+        "url": "https://music.apple.com/us/song/582218675",
+        "musicbrainzRecordingId": "3452c2b0-4fef-42db-b678-3af584883c27",
+        "musicbrainz": "https://musicbrainz.org/recording/3452c2b0-4fef-42db-b678-3af584883c27"
+      }
+    ]
+  },
+  "8": {
+    "work": {
+      "musicbrainzWorkId": "2ec75a13-6d4a-4998-9494-28ddb3b6fdb0",
+      "musicbrainz": "https://musicbrainz.org/work/2ec75a13-6d4a-4998-9494-28ddb3b6fdb0",
+      "wikidataId": "Q141433",
+      "wikidata": "https://www.wikidata.org/wiki/Q141433",
+      "wikipedia": "https://en.wikipedia.org/wiki/London_Bridge_Is_Falling_Down"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "London Bridge Is Falling Down",
+        "artist": "Richard Wayler",
+        "url": "https://open.spotify.com/track/2MQbX9cfcnDYbxpHYG4lvU",
+        "musicbrainzRecordingId": "c5479141-39cf-4563-9816-229bcb257c3b",
+        "musicbrainz": "https://musicbrainz.org/recording/c5479141-39cf-4563-9816-229bcb257c3b"
+      },
+      {
+        "service": "Apple Music",
+        "title": "London Bridge Is Falling Down",
+        "artist": "Richard Wayler",
+        "url": "https://music.apple.com/nz/song/1434724023",
+        "musicbrainzRecordingId": "c5479141-39cf-4563-9816-229bcb257c3b",
+        "musicbrainz": "https://musicbrainz.org/recording/c5479141-39cf-4563-9816-229bcb257c3b"
+      }
+    ]
+  },
+  "9": {
+    "work": {
+      "musicbrainzWorkId": "eeb28aa4-0cb4-4a1c-bf13-dd25d4236a69",
+      "musicbrainz": "https://musicbrainz.org/work/eeb28aa4-0cb4-4a1c-bf13-dd25d4236a69",
+      "wikidataId": "Q1058356",
+      "wikidata": "https://www.wikidata.org/wiki/Q1058356",
+      "wikipedia": "https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Twinkle Twinkle Little Star",
+        "artist": "FUWAMOCO",
+        "url": "https://www.youtube.com/watch?v=uszj2OHRtME",
+        "musicbrainzRecordingId": "bd2ff950-7e66-40f3-8de3-125f3fe6d051",
+        "musicbrainz": "https://musicbrainz.org/recording/bd2ff950-7e66-40f3-8de3-125f3fe6d051"
+      },
+      {
+        "service": "Spotify",
+        "title": "Twinkle Twinkle Little Star",
+        "artist": "Lizzy Morris",
+        "url": "https://open.spotify.com/track/3hbJl3GfbmtmuQXPCh9c49",
+        "musicbrainzRecordingId": "6788b863-7320-496f-9f7d-03674727f1e9",
+        "musicbrainz": "https://musicbrainz.org/recording/6788b863-7320-496f-9f7d-03674727f1e9"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Twinkle Twinkle Little Star",
+        "artist": "Lizzy Morris",
+        "url": "https://music.apple.com/nz/song/1434724046",
+        "musicbrainzRecordingId": "6788b863-7320-496f-9f7d-03674727f1e9",
+        "musicbrainz": "https://musicbrainz.org/recording/6788b863-7320-496f-9f7d-03674727f1e9"
+      }
+    ]
+  },
+  "10": {
+    "work": {
+      "musicbrainzWorkId": "574caaf5-e19e-49a6-842f-38040358b53e",
+      "musicbrainz": "https://musicbrainz.org/work/574caaf5-e19e-49a6-842f-38040358b53e",
+      "wikidataId": "Q825728",
+      "wikidata": "https://www.wikidata.org/wiki/Q825728",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fr%C3%A8re_Jacques"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "11": {
+    "work": {
+      "musicbrainzWorkId": "3761b925-82b2-3a61-9581-57751dee2e9e",
+      "musicbrainz": "https://musicbrainz.org/work/3761b925-82b2-3a61-9581-57751dee2e9e",
+      "wikidataId": "Q11989",
+      "wikidata": "https://www.wikidata.org/wiki/Q11989",
+      "wikipedia": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"
+    },
+    "composers": [
+      {
+        "name": "Ludwig van Beethoven",
+        "description": "German composer (1770-1827)",
+        "born": "1770-12-16",
+        "died": "1827-03-26",
+        "musicbrainzArtistId": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+        "musicbrainz": "https://musicbrainz.org/artist/1f9df192-a621-4f54-8850-2c5373b7eac9",
+        "wikidataId": "Q255",
+        "wikidata": "https://www.wikidata.org/wiki/Q255",
+        "wikipedia": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "“Ode to Joy”",
+        "artist": "Richard P. Condie, Mormon Tabernacle Choir, The Philadelphia Orchestra, Eugene Ormandy",
+        "url": "https://www.youtube.com/watch?v=Vt1fRIBf4gA",
+        "musicbrainzRecordingId": "7ad4973d-ef5c-4383-9a74-26c53eb6b65c",
+        "musicbrainz": "https://musicbrainz.org/recording/7ad4973d-ef5c-4383-9a74-26c53eb6b65c"
+      },
+      {
+        "service": "Spotify",
+        "title": "Ode to Joy",
+        "artist": "[unknown]",
+        "url": "https://open.spotify.com/track/4Nd5HJn4EExnLmHtClk4QV",
+        "musicbrainzRecordingId": "5d48ea0a-07ea-4f90-8f3a-3d40d34c8e5c",
+        "musicbrainz": "https://musicbrainz.org/recording/5d48ea0a-07ea-4f90-8f3a-3d40d34c8e5c"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Symphony No. 9, Op. 125: IV. Presto",
+        "artist": "Prager Festival Chor, Festivalový orchestr Praha, Alberto Lizzio",
+        "url": "https://music.apple.com/gb/song/938169881",
+        "musicbrainzRecordingId": "b2acca93-3f0b-4a36-a616-7d0138dc3643",
+        "musicbrainz": "https://musicbrainz.org/recording/b2acca93-3f0b-4a36-a616-7d0138dc3643"
+      }
+    ]
+  },
+  "12": {
+    "work": {
+      "musicbrainzWorkId": "b1d00f71-863d-4705-9f4e-7c07a9a2645d",
+      "musicbrainz": "https://musicbrainz.org/work/b1d00f71-863d-4705-9f4e-7c07a9a2645d",
+      "wikidataId": "Q4184716",
+      "wikidata": "https://www.wikidata.org/wiki/Q4184716",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rain_Rain_Go_Away"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "13": {
+    "work": {
+      "musicbrainzWorkId": "5ff59fce-c8f5-48d1-8d4d-42a4a9db3788",
+      "musicbrainz": "https://musicbrainz.org/work/5ff59fce-c8f5-48d1-8d4d-42a4a9db3788",
+      "wikidataId": "Q746666",
+      "wikidata": "https://www.wikidata.org/wiki/Q746666",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ring_a_Ring_o'_Roses"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "14": {
+    "work": {
+      "musicbrainzWorkId": "9e9fd817-8d05-4efd-968f-327d0dc3bab9",
+      "musicbrainz": "https://musicbrainz.org/work/9e9fd817-8d05-4efd-968f-327d0dc3bab9",
+      "wikidataId": "Q860184",
+      "wikidata": "https://www.wikidata.org/wiki/Q860184",
+      "wikipedia": "https://en.wikipedia.org/wiki/Old_MacDonald_Had_a_Farm"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Old McDonald",
+        "artist": "Ella Fitzgerald",
+        "url": "https://open.spotify.com/track/5cvv7PCNE9kwmb0cj9UHN7",
+        "musicbrainzRecordingId": "04da6026-b0ab-48c6-8cf0-aecc1dbf9054",
+        "musicbrainz": "https://musicbrainz.org/recording/04da6026-b0ab-48c6-8cf0-aecc1dbf9054"
+      }
+    ]
+  },
+  "15": {
+    "work": {
+      "musicbrainzWorkId": "3f634e0f-d6ca-4997-a2ae-70063c6cd8f7",
+      "musicbrainz": "https://musicbrainz.org/work/3f634e0f-d6ca-4997-a2ae-70063c6cd8f7",
+      "wikidataId": "Q7786193",
+      "wikidata": "https://www.wikidata.org/wiki/Q7786193",
+      "wikipedia": "https://en.wikipedia.org/wiki/This_Old_Man"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "16": {
+    "work": {
+      "musicbrainzWorkId": "c9971a18-0db3-402e-8ff9-194974044c06",
+      "musicbrainz": "https://musicbrainz.org/work/c9971a18-0db3-402e-8ff9-194974044c06",
+      "wikidataId": "Q733940",
+      "wikidata": "https://www.wikidata.org/wiki/Q733940",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yankee_Doodle"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Yankee Doodle",
+        "artist": "The Old Bethpage Brass Band",
+        "url": "https://open.spotify.com/track/51MbaDsKJvxWQr7oVhrt9H",
+        "musicbrainzRecordingId": "5c62bf82-7057-4f34-a243-6a5f7f71e1b3",
+        "musicbrainz": "https://musicbrainz.org/recording/5c62bf82-7057-4f34-a243-6a5f7f71e1b3"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Yankee Doodle",
+        "artist": "The Old Bethpage Brass Band",
+        "url": "https://music.apple.com/gb/song/74227341",
+        "musicbrainzRecordingId": "5c62bf82-7057-4f34-a243-6a5f7f71e1b3",
+        "musicbrainz": "https://musicbrainz.org/recording/5c62bf82-7057-4f34-a243-6a5f7f71e1b3"
+      }
+    ]
+  },
+  "17": {
+    "work": {
+      "musicbrainzWorkId": "5af91a84-209a-4ea2-a408-31e6f6868f89",
+      "musicbrainz": "https://musicbrainz.org/work/5af91a84-209a-4ea2-a408-31e6f6868f89",
+      "wikidataId": "Q6960010",
+      "wikidata": "https://www.wikidata.org/wiki/Q6960010",
+      "wikipedia": "https://en.wikipedia.org/wiki/Row,_Row,_Row_Your_Boat"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Row Row Row Your Boat (live)",
+        "artist": "The Beach Boys",
+        "url": "https://music.youtube.com/watch?v=AQFbPTlQT2Y",
+        "musicbrainzRecordingId": "6d14c66c-d965-4cf3-9f49-5e73bc145d71",
+        "musicbrainz": "https://musicbrainz.org/recording/6d14c66c-d965-4cf3-9f49-5e73bc145d71"
+      },
+      {
+        "service": "Spotify",
+        "title": "Row Row Row Your Boat",
+        "artist": "Joshua Morrison",
+        "url": "https://open.spotify.com/track/2CbgOVm6MG0xFuR2ISJW5z",
+        "musicbrainzRecordingId": "acafaff6-c25e-4aa1-a753-9fe62da2f70f",
+        "musicbrainz": "https://musicbrainz.org/recording/acafaff6-c25e-4aa1-a753-9fe62da2f70f"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Row Row Row Your Boat",
+        "artist": "Joshua Morrison",
+        "url": "https://music.apple.com/nz/song/1434724018",
+        "musicbrainzRecordingId": "acafaff6-c25e-4aa1-a753-9fe62da2f70f",
+        "musicbrainz": "https://musicbrainz.org/recording/acafaff6-c25e-4aa1-a753-9fe62da2f70f"
+      }
+    ]
+  },
+  "18": {
+    "work": {
+      "musicbrainzWorkId": "62d9eaec-3867-484a-aebc-b575833eb53f",
+      "musicbrainz": "https://musicbrainz.org/work/62d9eaec-3867-484a-aebc-b575833eb53f",
+      "wikidataId": "Q3139047",
+      "wikidata": "https://www.wikidata.org/wiki/Q3139047",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Farmer_in_the_Dell"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "19": {
+    "work": {
+      "musicbrainzWorkId": "bba40a4a-c222-3d60-8f3a-95ad07a421fc",
+      "musicbrainz": "https://musicbrainz.org/work/bba40a4a-c222-3d60-8f3a-95ad07a421fc",
+      "wikidataId": "Q167545",
+      "wikidata": "https://www.wikidata.org/wiki/Q167545",
+      "wikipedia": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You"
+    },
+    "composers": [
+      {
+        "name": "Mildred J. Hill",
+        "description": "American composer (1859–1916)",
+        "born": "1859-06-27",
+        "died": "1916-06-05",
+        "musicbrainzArtistId": "5c408175-db78-4dec-a779-524e9923e54b",
+        "musicbrainz": "https://musicbrainz.org/artist/5c408175-db78-4dec-a779-524e9923e54b",
+        "wikidataId": "Q4358017",
+        "wikidata": "https://www.wikidata.org/wiki/Q4358017",
+        "wikipedia": "https://en.wikipedia.org/wiki/Mildred_J._Hill"
+      },
+      {
+        "name": "Patty Hill",
+        "description": "United States educator and songwriter (1868–1946)",
+        "born": "1868-03-27",
+        "died": "1946-05-25",
+        "musicbrainzArtistId": "a44f03e0-d8fa-479a-a868-f1fdde5e05fa",
+        "musicbrainz": "https://musicbrainz.org/artist/a44f03e0-d8fa-479a-a868-f1fdde5e05fa",
+        "wikidataId": "Q4408628",
+        "wikidata": "https://www.wikidata.org/wiki/Q4408628",
+        "wikipedia": "https://en.wikipedia.org/wiki/Patty_Hill"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Happy Birthday",
+        "artist": "Many Worlds",
+        "url": "https://www.youtube.com/watch?v=38G5bddy8QE",
+        "musicbrainzRecordingId": "2290b574-e7d9-4527-a9e1-76f0d1df76bf",
+        "musicbrainz": "https://musicbrainz.org/recording/2290b574-e7d9-4527-a9e1-76f0d1df76bf"
+      },
+      {
+        "service": "Spotify",
+        "title": "Happy Birthday to You",
+        "artist": "Celebration Cover Stars",
+        "url": "https://open.spotify.com/track/118yZgNb1KC8IBG1xoVYvw",
+        "musicbrainzRecordingId": "c55602c4-c247-4eeb-a6fd-cf6eea5a3696",
+        "musicbrainz": "https://musicbrainz.org/recording/c55602c4-c247-4eeb-a6fd-cf6eea5a3696"
+      }
+    ]
+  },
+  "20": {
+    "work": {
+      "musicbrainzWorkId": "2d8bdbe9-dc42-3ce5-81a6-1ab136ccf329",
+      "musicbrainz": "https://musicbrainz.org/work/2d8bdbe9-dc42-3ce5-81a6-1ab136ccf329",
+      "wikidataId": "Q1753926",
+      "wikidata": "https://www.wikidata.org/wiki/Q1753926",
+      "wikipedia": "https://en.wikipedia.org/wiki/When_the_Saints_Go_Marching_In"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "When the Saints Go Marching In",
+        "artist": "Elvis Presley",
+        "url": "https://music.youtube.com/watch?v=uOEruiI9prw",
+        "musicbrainzRecordingId": "cbd5f64e-e0e2-46c1-a5e1-142a161715aa",
+        "musicbrainz": "https://musicbrainz.org/recording/cbd5f64e-e0e2-46c1-a5e1-142a161715aa"
+      },
+      {
+        "service": "Spotify",
+        "title": "When the Saints Go Marching In",
+        "artist": "The Fable Singers",
+        "url": "https://open.spotify.com/track/1VmGE5ugVDZPtJsl9MtDTy",
+        "musicbrainzRecordingId": "c473afa6-75bf-45fb-b63c-24631ffc34a9",
+        "musicbrainz": "https://musicbrainz.org/recording/c473afa6-75bf-45fb-b63c-24631ffc34a9"
+      },
+      {
+        "service": "Apple Music",
+        "title": "When the Saints Go Marchin’ In",
+        "artist": "Preservation Hall Jazz Band",
+        "url": "https://music.apple.com/us/song/258881612",
+        "musicbrainzRecordingId": "72868c99-2ed2-4c25-896c-0e5eaae4b365",
+        "musicbrainz": "https://musicbrainz.org/recording/72868c99-2ed2-4c25-896c-0e5eaae4b365"
+      }
+    ]
+  },
+  "21": {
+    "work": {
+      "musicbrainzWorkId": "f9d16df8-2ce8-4fe2-8b97-03455f729380",
+      "musicbrainz": "https://musicbrainz.org/work/f9d16df8-2ce8-4fe2-8b97-03455f729380",
+      "wikidataId": "Q7752598",
+      "wikidata": "https://www.wikidata.org/wiki/Q7752598",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Muffin_Man"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "22": {
+    "work": {
+      "musicbrainzWorkId": "5eaffaec-9684-4b1d-a031-7ca30504c62f",
+      "musicbrainz": "https://musicbrainz.org/work/5eaffaec-9684-4b1d-a031-7ca30504c62f",
+      "wikidataId": "Q4914303",
+      "wikidata": "https://www.wikidata.org/wiki/Q4914303",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bingo_(folk_song)"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "23": {
+    "work": {
+      "musicbrainzWorkId": "7eb078c9-4284-4168-bc63-36dd1c9861e5",
+      "musicbrainz": "https://musicbrainz.org/work/7eb078c9-4284-4168-bc63-36dd1c9861e5",
+      "wikidataId": "Q7535763",
+      "wikidata": "https://www.wikidata.org/wiki/Q7535763",
+      "wikipedia": "https://en.wikipedia.org/wiki/Skip_to_My_Lou"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Skip to My Lou",
+        "artist": "Pete Seeger & Brother Kirk with Big Bird",
+        "url": "https://open.spotify.com/track/5CFsQD42cLDTY5kQIsUtSF",
+        "musicbrainzRecordingId": "082ee419-0637-42f2-ae25-e7c025c7922a",
+        "musicbrainz": "https://musicbrainz.org/recording/082ee419-0637-42f2-ae25-e7c025c7922a"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Skip to My Lou",
+        "artist": "Pete Seeger & Brother Kirk with Big Bird",
+        "url": "https://music.apple.com/gb/song/1409080892",
+        "musicbrainzRecordingId": "082ee419-0637-42f2-ae25-e7c025c7922a",
+        "musicbrainz": "https://musicbrainz.org/recording/082ee419-0637-42f2-ae25-e7c025c7922a"
+      }
+    ]
+  },
+  "24": {
+    "work": {
+      "musicbrainzWorkId": "8fbac178-7170-464a-9a8c-395abbfbaf1f",
+      "musicbrainz": "https://musicbrainz.org/work/8fbac178-7170-464a-9a8c-395abbfbaf1f",
+      "wikidataId": "Q4646901",
+      "wikidata": "https://www.wikidata.org/wiki/Q4646901",
+      "wikipedia": "https://en.wikipedia.org/wiki/A-Hunting_We_Will_Go"
+    },
+    "composers": [
+      {
+        "name": "Thomas Arne",
+        "description": "18th-century British composer",
+        "born": "1710-03-12",
+        "died": "1778-03-05",
+        "musicbrainzArtistId": "4e7f1926-8704-4545-a1a1-ded91651c884",
+        "musicbrainz": "https://musicbrainz.org/artist/4e7f1926-8704-4545-a1a1-ded91651c884",
+        "wikidataId": "Q309709",
+        "wikidata": "https://www.wikidata.org/wiki/Q309709",
+        "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Arne"
+      }
+    ],
+    "examples": []
+  },
+  "25": {
+    "work": {
+      "musicbrainzWorkId": "ab4b7950-8fdb-343d-9946-4da5f312af0e",
+      "musicbrainz": "https://musicbrainz.org/work/ab4b7950-8fdb-343d-9946-4da5f312af0e",
+      "wikidataId": "Q573938",
+      "wikidata": "https://www.wikidata.org/wiki/Q573938",
+      "wikipedia": "https://en.wikipedia.org/wiki/Oh%21_Susanna"
+    },
+    "composers": [
+      {
+        "name": "Stephen Foster",
+        "description": "American songwriter (1826–1864)",
+        "born": "1826-07-04",
+        "died": "1864-01-13",
+        "musicbrainzArtistId": "dd28ee68-673e-4fe9-acfc-fa3c81877469",
+        "musicbrainz": "https://musicbrainz.org/artist/dd28ee68-673e-4fe9-acfc-fa3c81877469",
+        "wikidataId": "Q305202",
+        "wikidata": "https://www.wikidata.org/wiki/Q305202",
+        "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Foster"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Oh! Susanna",
+        "artist": "KISS",
+        "url": "https://music.youtube.com/watch?v=azNdFid_8gQ",
+        "musicbrainzRecordingId": "da327bf1-fd9f-4520-9cd8-338d9264dc67",
+        "musicbrainz": "https://musicbrainz.org/recording/da327bf1-fd9f-4520-9cd8-338d9264dc67"
+      },
+      {
+        "service": "Spotify",
+        "title": "Oh! Susanna",
+        "artist": "KISS",
+        "url": "https://open.spotify.com/track/3kazQsYCTfQhT7NM5I9X58",
+        "musicbrainzRecordingId": "da327bf1-fd9f-4520-9cd8-338d9264dc67",
+        "musicbrainz": "https://musicbrainz.org/recording/da327bf1-fd9f-4520-9cd8-338d9264dc67"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Oh! Susanna",
+        "artist": "KISS",
+        "url": "https://music.apple.com/us/song/1800630666",
+        "musicbrainzRecordingId": "da327bf1-fd9f-4520-9cd8-338d9264dc67",
+        "musicbrainz": "https://musicbrainz.org/recording/da327bf1-fd9f-4520-9cd8-338d9264dc67"
+      }
+    ]
+  },
+  "26": {
+    "work": {
+      "musicbrainzWorkId": "e9aaaf1b-ccc6-4e64-bb38-c7423da28aba",
+      "musicbrainz": "https://musicbrainz.org/work/e9aaaf1b-ccc6-4e64-bb38-c7423da28aba",
+      "wikidataId": "Q680710",
+      "wikidata": "https://www.wikidata.org/wiki/Q680710",
+      "wikipedia": "https://en.wikipedia.org/wiki/She'll_Be_Coming_'Round_the_Mountain"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "She’ll Be Coming Round the Mountain",
+        "artist": "Richard Wayler",
+        "url": "https://open.spotify.com/track/1M3WgaTfr1qCaplNVjAr1q",
+        "musicbrainzRecordingId": "9a54c3aa-b43c-406a-bc1f-f06aed1eff42",
+        "musicbrainz": "https://musicbrainz.org/recording/9a54c3aa-b43c-406a-bc1f-f06aed1eff42"
+      },
+      {
+        "service": "Apple Music",
+        "title": "She’ll Be Coming Round the Mountain",
+        "artist": "Richard Wayler",
+        "url": "https://music.apple.com/nz/song/1434723962",
+        "musicbrainzRecordingId": "9a54c3aa-b43c-406a-bc1f-f06aed1eff42",
+        "musicbrainz": "https://musicbrainz.org/recording/9a54c3aa-b43c-406a-bc1f-f06aed1eff42"
+      }
+    ]
+  },
+  "27": {
+    "work": {
+      "musicbrainzWorkId": "1621fb98-ea4e-47d6-b9a5-471fe12871ee",
+      "musicbrainz": "https://musicbrainz.org/work/1621fb98-ea4e-47d6-b9a5-471fe12871ee",
+      "wikidataId": "Q1436535",
+      "wikidata": "https://www.wikidata.org/wiki/Q1436535",
+      "wikipedia": "https://en.wikipedia.org/wiki/For_He's_a_Jolly_Good_Fellow"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "28": {
+    "work": {
+      "musicbrainzWorkId": "927a16a8-cff0-4181-b484-46ab731ae3cf",
+      "musicbrainz": "https://musicbrainz.org/work/927a16a8-cff0-4181-b484-46ab731ae3cf",
+      "wikidataId": "Q7229002",
+      "wikidata": "https://www.wikidata.org/wiki/Q7229002",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pop_Goes_the_Weasel"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Pop! Goes the Weasel",
+        "artist": "The Merry Macs",
+        "url": "https://music.youtube.com/watch?v=TfYlPbXDrSQ",
+        "musicbrainzRecordingId": "7de64e2f-afca-4771-9795-7e31b42b5f9b",
+        "musicbrainz": "https://musicbrainz.org/recording/7de64e2f-afca-4771-9795-7e31b42b5f9b"
+      },
+      {
+        "service": "Spotify",
+        "title": "Pop Goes the Weasel",
+        "artist": "Lizzy Morris",
+        "url": "https://open.spotify.com/track/4oBqQ702jUYgzzluM1cPox",
+        "musicbrainzRecordingId": "49b413ab-5237-43f9-ad50-c9e2344d4ca8",
+        "musicbrainz": "https://musicbrainz.org/recording/49b413ab-5237-43f9-ad50-c9e2344d4ca8"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Pop Goes the Weasel",
+        "artist": "Lizzy Morris",
+        "url": "https://music.apple.com/nz/song/1434724012",
+        "musicbrainzRecordingId": "49b413ab-5237-43f9-ad50-c9e2344d4ca8",
+        "musicbrainz": "https://musicbrainz.org/recording/49b413ab-5237-43f9-ad50-c9e2344d4ca8"
+      }
+    ]
+  },
+  "29": {
+    "work": {
+      "musicbrainzWorkId": "30c03d5b-86b4-4f45-aabe-ea8f6183cd7e",
+      "musicbrainz": "https://musicbrainz.org/work/30c03d5b-86b4-4f45-aabe-ea8f6183cd7e",
+      "wikidataId": "Q7143180",
+      "wikidata": "https://www.wikidata.org/wiki/Q7143180",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pat-a-cake,_pat-a-cake,_baker's_man"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Patty Cake, Patty Cake (1938, standard transcription)",
+        "artist": "Nat King Cole",
+        "url": "https://music.youtube.com/watch?v=ZzEYEajv7bU",
+        "musicbrainzRecordingId": "9bd5902d-6986-4d54-aea8-d7fc0c629184",
+        "musicbrainz": "https://musicbrainz.org/recording/9bd5902d-6986-4d54-aea8-d7fc0c629184"
+      },
+      {
+        "service": "Spotify",
+        "title": "Pat‐A‐Cake",
+        "artist": "Aly",
+        "url": "https://open.spotify.com/track/2tHmiIej6gPoqhJyhDcyuQ",
+        "musicbrainzRecordingId": "d9502040-39cb-4ef4-b93c-654c9f97f021",
+        "musicbrainz": "https://musicbrainz.org/recording/d9502040-39cb-4ef4-b93c-654c9f97f021"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Pat‐A‐Cake",
+        "artist": "Aly",
+        "url": "https://music.apple.com/nz/song/1434724022",
+        "musicbrainzRecordingId": "d9502040-39cb-4ef4-b93c-654c9f97f021",
+        "musicbrainz": "https://musicbrainz.org/recording/d9502040-39cb-4ef4-b93c-654c9f97f021"
+      }
+    ]
+  },
+  "30": {
+    "work": {
+      "musicbrainzWorkId": "da4b365a-ec1a-4eae-be79-4451c1da4a87",
+      "musicbrainz": "https://musicbrainz.org/work/da4b365a-ec1a-4eae-be79-4451c1da4a87",
+      "wikidataId": "Q1782327",
+      "wikidata": "https://www.wikidata.org/wiki/Q1782327",
+      "wikipedia": "https://en.wikipedia.org/wiki/Here_We_Go_Round_the_Mulberry_Bush"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "31": {
+    "work": {
+      "musicbrainzWorkId": "282b07a7-3311-4c26-9f41-0bb7dce3417c",
+      "musicbrainz": "https://musicbrainz.org/work/282b07a7-3311-4c26-9f41-0bb7dce3417c",
+      "wikidataId": "Q4646947",
+      "wikidata": "https://www.wikidata.org/wiki/Q4646947",
+      "wikipedia": "https://en.wikipedia.org/wiki/A-Tisket,_A-Tasket"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "A Tisket a Tasket",
+        "artist": "Ella Fitzgerald",
+        "url": "https://open.spotify.com/track/5CY039j1Mt4fGfBzfJqBNP",
+        "musicbrainzRecordingId": "afb908a2-335b-4e06-b51b-e1fefbb72024",
+        "musicbrainz": "https://musicbrainz.org/recording/afb908a2-335b-4e06-b51b-e1fefbb72024"
+      },
+      {
+        "service": "Apple Music",
+        "title": "A Tisket a Tasket",
+        "artist": "Ella Fitzgerald",
+        "url": "https://music.apple.com/us/song/1442947192",
+        "musicbrainzRecordingId": "afb908a2-335b-4e06-b51b-e1fefbb72024",
+        "musicbrainz": "https://musicbrainz.org/recording/afb908a2-335b-4e06-b51b-e1fefbb72024"
+      }
+    ]
+  },
+  "32": {
+    "work": {
+      "musicbrainzWorkId": "35f4dee1-e539-44b1-a2da-5815ce0224f4",
+      "musicbrainz": "https://musicbrainz.org/work/35f4dee1-e539-44b1-a2da-5815ce0224f4",
+      "wikidataId": "Q7774404",
+      "wikidata": "https://www.wikidata.org/wiki/Q7774404",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Wheels_on_the_Bus"
+    },
+    "composers": [
+      {
+        "name": "Verna Hills",
+        "description": "American songwriter",
+        "born": "1898",
+        "died": "1990",
+        "musicbrainzArtistId": null,
+        "musicbrainz": null,
+        "wikidataId": "Q109569075",
+        "wikidata": "https://www.wikidata.org/wiki/Q109569075",
+        "wikipedia": null
+      }
+    ],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "The Wheels on the Bus",
+        "artist": "Joshua Morrison",
+        "url": "https://open.spotify.com/track/0OusAbnmBVxyz9TlGzjX6L",
+        "musicbrainzRecordingId": "66ade97a-30ad-43e0-840e-62097ca801e8",
+        "musicbrainz": "https://musicbrainz.org/recording/66ade97a-30ad-43e0-840e-62097ca801e8"
+      },
+      {
+        "service": "Apple Music",
+        "title": "The Wheels on the Bus",
+        "artist": "Joshua Morrison",
+        "url": "https://music.apple.com/nz/song/1434724020",
+        "musicbrainzRecordingId": "66ade97a-30ad-43e0-840e-62097ca801e8",
+        "musicbrainz": "https://musicbrainz.org/recording/66ade97a-30ad-43e0-840e-62097ca801e8"
+      }
+    ]
+  },
+  "33": {
+    "work": {
+      "musicbrainzWorkId": "7e5287c4-d457-4e38-ad45-2a227c49e7d0",
+      "musicbrainz": "https://musicbrainz.org/work/7e5287c4-d457-4e38-ad45-2a227c49e7d0",
+      "wikidataId": "Q759432",
+      "wikidata": "https://www.wikidata.org/wiki/Q759432",
+      "wikipedia": "https://en.wikipedia.org/wiki/Itsy_Bitsy_Spider"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Itsy Bitsy Spider",
+        "artist": "Carly Simon",
+        "url": "https://www.youtube.com/watch?v=2SksDKn7esk",
+        "musicbrainzRecordingId": "8bcde13a-050b-4243-a14b-09fe5effc1b3",
+        "musicbrainz": "https://musicbrainz.org/recording/8bcde13a-050b-4243-a14b-09fe5effc1b3"
+      },
+      {
+        "service": "Spotify",
+        "title": "Itsy Bitsy Spider",
+        "artist": "Carly Simon",
+        "url": "https://open.spotify.com/track/3FXfCxXDlXvIHBFqmBLCcn",
+        "musicbrainzRecordingId": "8bcde13a-050b-4243-a14b-09fe5effc1b3",
+        "musicbrainz": "https://musicbrainz.org/recording/8bcde13a-050b-4243-a14b-09fe5effc1b3"
+      }
+    ]
+  },
+  "34": {
+    "work": {
+      "musicbrainzWorkId": "1ca165d9-428a-473a-bdf7-781cce10e97c",
+      "musicbrainz": "https://musicbrainz.org/work/1ca165d9-428a-473a-bdf7-781cce10e97c",
+      "wikidataId": "Q3445529",
+      "wikidata": "https://www.wikidata.org/wiki/Q3445529",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lavender's_Blue"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "35": {
+    "work": {
+      "musicbrainzWorkId": "e2952187-e4ad-43b2-baba-c933a1ff83cc",
+      "musicbrainz": "https://musicbrainz.org/work/e2952187-e4ad-43b2-baba-c933a1ff83cc",
+      "wikidataId": "Q3395323",
+      "wikidata": "https://www.wikidata.org/wiki/Q3395323",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ar_Hyd_y_Nos"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "All Through the Night",
+        "artist": "Olivia Newton‐John feat. Michael McDonald",
+        "url": "https://open.spotify.com/track/5iXZsglsjzxktokWAiLqdf",
+        "musicbrainzRecordingId": "5d1ced83-74d0-4dd3-a291-9f33da56b011",
+        "musicbrainz": "https://musicbrainz.org/recording/5d1ced83-74d0-4dd3-a291-9f33da56b011"
+      },
+      {
+        "service": "Apple Music",
+        "title": "All Through the Night",
+        "artist": "Olivia Newton‐John feat. Michael McDonald",
+        "url": "https://music.apple.com/us/song/1592273378",
+        "musicbrainzRecordingId": "5d1ced83-74d0-4dd3-a291-9f33da56b011",
+        "musicbrainz": "https://musicbrainz.org/recording/5d1ced83-74d0-4dd3-a291-9f33da56b011"
+      }
+    ]
+  },
+  "36": {
+    "work": {
+      "musicbrainzWorkId": "e3ce6ea2-3cd5-3eed-9541-5dac7ec27e9c",
+      "musicbrainz": "https://musicbrainz.org/work/e3ce6ea2-3cd5-3eed-9541-5dac7ec27e9c",
+      "wikidataId": "Q1557135",
+      "wikidata": "https://www.wikidata.org/wiki/Q1557135",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wiegenlied_(Brahms)"
+    },
+    "composers": [
+      {
+        "name": "Johannes Brahms",
+        "description": "German composer (1833–1897)",
+        "born": "1833-05-07",
+        "died": "1897-04-03",
+        "musicbrainzArtistId": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+        "musicbrainz": "https://musicbrainz.org/artist/c70d12a2-24fe-4f83-a6e6-57d84f8efb51",
+        "wikidataId": "Q7294",
+        "wikidata": "https://www.wikidata.org/wiki/Q7294",
+        "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Brahms"
+      }
+    ],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Wiegenlied, op. 49 no. 4",
+        "artist": "Anne Sofie von Otter, Bengt Forsberg",
+        "url": "https://open.spotify.com/track/0lJRIaDC7I7caF3hXuPxHl",
+        "musicbrainzRecordingId": "651a5bef-6743-41f6-83ef-21e6cdc42e8d",
+        "musicbrainz": "https://musicbrainz.org/recording/651a5bef-6743-41f6-83ef-21e6cdc42e8d"
+      }
+    ]
+  },
+  "37": {
+    "work": {
+      "musicbrainzWorkId": "a5393197-4f8e-31f3-a535-2de2ff275133",
+      "musicbrainz": "https://musicbrainz.org/work/a5393197-4f8e-31f3-a535-2de2ff275133",
+      "wikidataId": "Q210211",
+      "wikidata": "https://www.wikidata.org/wiki/Q210211",
+      "wikipedia": "https://en.wikipedia.org/wiki/Amazing_Grace"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Amazing Grace",
+        "artist": "Will Pound",
+        "url": "https://music.youtube.com/watch?v=7ZCnDIjEpgU",
+        "musicbrainzRecordingId": "08668bba-2617-4ba8-a38b-535d48b40d41",
+        "musicbrainz": "https://musicbrainz.org/recording/08668bba-2617-4ba8-a38b-535d48b40d41"
+      },
+      {
+        "service": "Spotify",
+        "title": "Amazing Grace",
+        "artist": "Susan Boyle",
+        "url": "https://open.spotify.com/track/6NDdNA5DUXLYvepLowJ0XK",
+        "musicbrainzRecordingId": "fff07297-a461-4b78-b75b-c867c127ffc0",
+        "musicbrainz": "https://musicbrainz.org/recording/fff07297-a461-4b78-b75b-c867c127ffc0"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Amazing Grace",
+        "artist": "Susan Boyle",
+        "url": "https://music.apple.com/gb/song/1450849306",
+        "musicbrainzRecordingId": "fff07297-a461-4b78-b75b-c867c127ffc0",
+        "musicbrainz": "https://musicbrainz.org/recording/fff07297-a461-4b78-b75b-c867c127ffc0"
+      }
+    ]
+  },
+  "38": {
+    "work": {
+      "musicbrainzWorkId": "e578ab10-5751-3f4a-ae3c-9216ac376336",
+      "musicbrainz": "https://musicbrainz.org/work/e578ab10-5751-3f4a-ae3c-9216ac376336",
+      "wikidataId": "Q211939",
+      "wikidata": "https://www.wikidata.org/wiki/Q211939",
+      "wikipedia": "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Old Lang Syne",
+        "artist": "KRSR",
+        "url": "https://music.youtube.com/watch?v=35haTzN5t2g&feature=share",
+        "musicbrainzRecordingId": "38a1cb72-bbdd-4da3-95d0-05beb6c491e4",
+        "musicbrainz": "https://musicbrainz.org/recording/38a1cb72-bbdd-4da3-95d0-05beb6c491e4"
+      },
+      {
+        "service": "Spotify",
+        "title": "Auld Lang Syne",
+        "artist": "Mannheim Steamroller",
+        "url": "https://open.spotify.com/track/0JWWoRsk83oXS6ggHoVRHX",
+        "musicbrainzRecordingId": "39a6ce5d-fa57-4056-8ef7-15c57015a1b1",
+        "musicbrainz": "https://musicbrainz.org/recording/39a6ce5d-fa57-4056-8ef7-15c57015a1b1"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Auld Lang Syne",
+        "artist": "Mannheim Steamroller",
+        "url": "https://music.apple.com/us/song/577929773",
+        "musicbrainzRecordingId": "39a6ce5d-fa57-4056-8ef7-15c57015a1b1",
+        "musicbrainz": "https://musicbrainz.org/recording/39a6ce5d-fa57-4056-8ef7-15c57015a1b1"
+      }
+    ]
+  },
+  "39": {
+    "work": {
+      "musicbrainzWorkId": "1fc08e0e-dcae-32ee-98b8-fcf30ae53310",
+      "musicbrainz": "https://musicbrainz.org/work/1fc08e0e-dcae-32ee-98b8-fcf30ae53310",
+      "wikidataId": "Q777947",
+      "wikidata": "https://www.wikidata.org/wiki/Q777947",
+      "wikipedia": "https://en.wikipedia.org/wiki/My_Bonnie_Lies_over_the_Ocean"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "40": {
+    "work": {
+      "musicbrainzWorkId": "272d1ad2-0406-3320-b6c8-fe251bc513b8",
+      "musicbrainz": "https://musicbrainz.org/work/272d1ad2-0406-3320-b6c8-fe251bc513b8",
+      "wikidataId": "Q1625958",
+      "wikidata": "https://www.wikidata.org/wiki/Q1625958",
+      "wikipedia": "https://en.wikipedia.org/wiki/Home_on_the_Range"
+    },
+    "composers": [
+      {
+        "name": "Daniel E. Kelley",
+        "description": "American musician",
+        "born": "1843",
+        "died": "1905",
+        "musicbrainzArtistId": "ebf5dc2e-a8c1-45bd-be2c-1af4a7570f39",
+        "musicbrainz": "https://musicbrainz.org/artist/ebf5dc2e-a8c1-45bd-be2c-1af4a7570f39",
+        "wikidataId": "Q5217043",
+        "wikidata": "https://www.wikidata.org/wiki/Q5217043",
+        "wikipedia": "https://en.wikipedia.org/wiki/Daniel_E._Kelley"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Home on the Range",
+        "artist": "Bing Crosby",
+        "url": "https://music.youtube.com/watch?v=-EdgCE50PG8",
+        "musicbrainzRecordingId": "2b9fa4e2-6337-4e27-a0aa-c4e6e8ac03f7",
+        "musicbrainz": "https://musicbrainz.org/recording/2b9fa4e2-6337-4e27-a0aa-c4e6e8ac03f7"
+      },
+      {
+        "service": "Spotify",
+        "title": "Home on the Range",
+        "artist": "Bing Crosby",
+        "url": "https://open.spotify.com/track/46kZxSrs4ZLEmRn1NqkTUU",
+        "musicbrainzRecordingId": "2b9fa4e2-6337-4e27-a0aa-c4e6e8ac03f7",
+        "musicbrainz": "https://musicbrainz.org/recording/2b9fa4e2-6337-4e27-a0aa-c4e6e8ac03f7"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Home on the Range",
+        "artist": "Bing Crosby",
+        "url": "https://music.apple.com/us/song/867540793",
+        "musicbrainzRecordingId": "2b9fa4e2-6337-4e27-a0aa-c4e6e8ac03f7",
+        "musicbrainz": "https://musicbrainz.org/recording/2b9fa4e2-6337-4e27-a0aa-c4e6e8ac03f7"
+      }
+    ]
+  },
+  "41": {
+    "work": {
+      "musicbrainzWorkId": "6ed8fcbe-3d16-3adc-8288-f49d4d3ea612",
+      "musicbrainz": "https://musicbrainz.org/work/6ed8fcbe-3d16-3adc-8288-f49d4d3ea612",
+      "wikidataId": "Q652643",
+      "wikidata": "https://www.wikidata.org/wiki/Q652643",
+      "wikipedia": "https://en.wikipedia.org/wiki/Camptown_Races"
+    },
+    "composers": [
+      {
+        "name": "Stephen Foster",
+        "description": "American songwriter (1826–1864)",
+        "born": "1826-07-04",
+        "died": "1864-01-13",
+        "musicbrainzArtistId": "dd28ee68-673e-4fe9-acfc-fa3c81877469",
+        "musicbrainz": "https://musicbrainz.org/artist/dd28ee68-673e-4fe9-acfc-fa3c81877469",
+        "wikidataId": "Q305202",
+        "wikidata": "https://www.wikidata.org/wiki/Q305202",
+        "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Foster"
+      }
+    ],
+    "examples": []
+  },
+  "42": {
+    "work": {
+      "musicbrainzWorkId": "1a18c2c5-65da-413d-bef1-a284e1c516a5",
+      "musicbrainz": "https://musicbrainz.org/work/1a18c2c5-65da-413d-bef1-a284e1c516a5",
+      "wikidataId": "Q1153154",
+      "wikidata": "https://www.wikidata.org/wiki/Q1153154",
+      "wikipedia": "https://en.wikipedia.org/wiki/Oh_My_Darling,_Clementine"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "43": {
+    "work": {
+      "musicbrainzWorkId": "81b839d1-17c6-4154-a806-6050d8888c52",
+      "musicbrainz": "https://musicbrainz.org/work/81b839d1-17c6-4154-a806-6050d8888c52",
+      "wikidataId": "Q3231955",
+      "wikidata": "https://www.wikidata.org/wiki/Q3231955",
+      "wikipedia": "https://en.wikipedia.org/wiki/Red_River_Valley_(song)"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Red River Valley",
+        "artist": "Bill Frisell",
+        "url": "https://open.spotify.com/track/28KjJeQdIM4o9B8lUPdKpJ",
+        "musicbrainzRecordingId": "3ac8bc5c-1f99-47f2-ac4e-e2d18adb271f",
+        "musicbrainz": "https://musicbrainz.org/recording/3ac8bc5c-1f99-47f2-ac4e-e2d18adb271f"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Red River Valley",
+        "artist": "Bill Frisell",
+        "url": "https://music.apple.com/us/song/1475040585",
+        "musicbrainzRecordingId": "3ac8bc5c-1f99-47f2-ac4e-e2d18adb271f",
+        "musicbrainz": "https://musicbrainz.org/recording/3ac8bc5c-1f99-47f2-ac4e-e2d18adb271f"
+      }
+    ]
+  },
+  "44": {
+    "work": {
+      "musicbrainzWorkId": "f0be02e5-a2b5-35f3-b53f-7d3175e76e9b",
+      "musicbrainz": "https://musicbrainz.org/work/f0be02e5-a2b5-35f3-b53f-7d3175e76e9b",
+      "wikidataId": "Q833220",
+      "wikidata": "https://www.wikidata.org/wiki/Q833220",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nearer,_My_God,_to_Thee"
+    },
+    "composers": [
+      {
+        "name": "Lowell Mason",
+        "description": "American composer; leading figure in American church music",
+        "born": "1792-01-08",
+        "died": "1872-08-11",
+        "musicbrainzArtistId": "f422b99a-b48c-4bee-bc0c-f2e8cad82b6c",
+        "musicbrainz": "https://musicbrainz.org/artist/f422b99a-b48c-4bee-bc0c-f2e8cad82b6c",
+        "wikidataId": "Q1349257",
+        "wikidata": "https://www.wikidata.org/wiki/Q1349257",
+        "wikipedia": "https://en.wikipedia.org/wiki/Lowell_Mason"
+      }
+    ],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Nearer My God To Thee",
+        "artist": "Nelson Eddy",
+        "url": "https://open.spotify.com/track/5bjASxbTFuFDcMA6wNs6J2",
+        "musicbrainzRecordingId": "6492a076-edf1-444a-b1ef-657cd8bb7ed0",
+        "musicbrainz": "https://musicbrainz.org/recording/6492a076-edf1-444a-b1ef-657cd8bb7ed0"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Nearer My God To Thee",
+        "artist": "Nelson Eddy",
+        "url": "https://music.apple.com/us/song/582728783",
+        "musicbrainzRecordingId": "6492a076-edf1-444a-b1ef-657cd8bb7ed0",
+        "musicbrainz": "https://musicbrainz.org/recording/6492a076-edf1-444a-b1ef-657cd8bb7ed0"
+      }
+    ]
+  },
+  "45": {
+    "work": {
+      "musicbrainzWorkId": "d62b3bf6-226f-3580-ab1c-7676aa2d93a9",
+      "musicbrainz": "https://musicbrainz.org/work/d62b3bf6-226f-3580-ab1c-7676aa2d93a9",
+      "wikidataId": "Q1164523",
+      "wikidata": "https://www.wikidata.org/wiki/Q1164523",
+      "wikipedia": "https://en.wikipedia.org/wiki/Danny_Boy"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Danny Boy",
+        "artist": "Elvis Presley",
+        "url": "https://music.youtube.com/watch?v=lWc5ZD-ugrU",
+        "musicbrainzRecordingId": "037ef856-caca-4b12-af16-0fee72c4f34f",
+        "musicbrainz": "https://musicbrainz.org/recording/037ef856-caca-4b12-af16-0fee72c4f34f"
+      },
+      {
+        "service": "Spotify",
+        "title": "Danny Boy",
+        "artist": "GONTITI",
+        "url": "https://open.spotify.com/track/0Vjc0HNbm88R7kcDNBgEFe",
+        "musicbrainzRecordingId": "de7b4e74-878b-499b-9871-5542b9509d8d",
+        "musicbrainz": "https://musicbrainz.org/recording/de7b4e74-878b-499b-9871-5542b9509d8d"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Danny Boy",
+        "artist": "GONTITI",
+        "url": "https://music.apple.com/jp/song/304935021",
+        "musicbrainzRecordingId": "de7b4e74-878b-499b-9871-5542b9509d8d",
+        "musicbrainz": "https://musicbrainz.org/recording/de7b4e74-878b-499b-9871-5542b9509d8d"
+      }
+    ]
+  },
+  "46": {
+    "work": {
+      "musicbrainzWorkId": "c08f47ec-839e-3f84-822c-017ad5f4918f",
+      "musicbrainz": "https://musicbrainz.org/work/c08f47ec-839e-3f84-822c-017ad5f4918f",
+      "wikidataId": "Q1053575",
+      "wikidata": "https://www.wikidata.org/wiki/Q1053575",
+      "wikipedia": "https://en.wikipedia.org/wiki/Scarborough_Fair_(ballad)"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Scarborough Fair",
+        "artist": "Ewa Małas-Godlewska",
+        "url": "https://music.youtube.com/watch?v=kfromozRcU0",
+        "musicbrainzRecordingId": "c339a027-c5f9-4dc5-be8a-5a3dd9f634d4",
+        "musicbrainz": "https://musicbrainz.org/recording/c339a027-c5f9-4dc5-be8a-5a3dd9f634d4"
+      },
+      {
+        "service": "Spotify",
+        "title": "Scarborough Fair",
+        "artist": "Ewa Małas-Godlewska",
+        "url": "https://open.spotify.com/track/57rhct0yRNST0xSj7edBVI",
+        "musicbrainzRecordingId": "c339a027-c5f9-4dc5-be8a-5a3dd9f634d4",
+        "musicbrainz": "https://musicbrainz.org/recording/c339a027-c5f9-4dc5-be8a-5a3dd9f634d4"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Scarborough Fair",
+        "artist": "Ewa Małas-Godlewska",
+        "url": "https://music.apple.com/us/song/880458981",
+        "musicbrainzRecordingId": "c339a027-c5f9-4dc5-be8a-5a3dd9f634d4",
+        "musicbrainz": "https://musicbrainz.org/recording/c339a027-c5f9-4dc5-be8a-5a3dd9f634d4"
+      }
+    ]
+  },
+  "47": {
+    "work": {
+      "musicbrainzWorkId": "0bb7d2ad-0a44-3b73-bbbc-5eed6e3b0117",
+      "musicbrainz": "https://musicbrainz.org/work/0bb7d2ad-0a44-3b73-bbbc-5eed6e3b0117",
+      "wikidataId": "Q674738",
+      "wikidata": "https://www.wikidata.org/wiki/Q674738",
+      "wikipedia": "https://en.wikipedia.org/wiki/Greensleeves"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Greensleeves (What Child is This) - Violin - Taylor Davis",
+        "artist": "Taylor Davis",
+        "url": "https://www.youtube.com/watch?v=k23xB8nSYBU",
+        "musicbrainzRecordingId": "814f9911-bf70-4189-8012-186ea16dbef5",
+        "musicbrainz": "https://musicbrainz.org/recording/814f9911-bf70-4189-8012-186ea16dbef5"
+      },
+      {
+        "service": "Spotify",
+        "title": "Greensleeves",
+        "artist": "Kenny G",
+        "url": "https://open.spotify.com/track/2fKc1c77IExs3JiY3rq5wU",
+        "musicbrainzRecordingId": "67b8d1bd-7ebe-4499-86e6-e0f374201737",
+        "musicbrainz": "https://musicbrainz.org/recording/67b8d1bd-7ebe-4499-86e6-e0f374201737"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Greensleeves",
+        "artist": "Kenny G",
+        "url": "https://music.apple.com/us/song/402046287",
+        "musicbrainzRecordingId": "67b8d1bd-7ebe-4499-86e6-e0f374201737",
+        "musicbrainz": "https://musicbrainz.org/recording/67b8d1bd-7ebe-4499-86e6-e0f374201737"
+      }
+    ]
+  },
+  "48": {
+    "work": {
+      "musicbrainzWorkId": "79e05e9c-a55a-4fb8-bada-e681d0aa00e5",
+      "musicbrainz": "https://musicbrainz.org/work/79e05e9c-a55a-4fb8-bada-e681d0aa00e5",
+      "wikidataId": "Q1261354",
+      "wikidata": "https://www.wikidata.org/wiki/Q1261354",
+      "wikipedia": "https://en.wikipedia.org/wiki/Drunken_Sailor"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "The Drunken Sailor",
+        "artist": "Fiddler’s Green",
+        "url": "https://www.youtube.com/watch?v=1X8T1MonrPs",
+        "musicbrainzRecordingId": "3e93419b-d6ed-4448-89a4-3ddebd533fb0",
+        "musicbrainz": "https://musicbrainz.org/recording/3e93419b-d6ed-4448-89a4-3ddebd533fb0"
+      },
+      {
+        "service": "Spotify",
+        "title": "Drunken Sailor",
+        "artist": "Alestorm",
+        "url": "https://open.spotify.com/track/5CdY9GmWf6jHaniWIQe8fb",
+        "musicbrainzRecordingId": "967c9027-1e8d-47a5-9cf2-7dd80b6341f6",
+        "musicbrainz": "https://musicbrainz.org/recording/967c9027-1e8d-47a5-9cf2-7dd80b6341f6"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Drunken Sailor",
+        "artist": "Alestorm",
+        "url": "https://music.apple.com/mx/song/1557559482",
+        "musicbrainzRecordingId": "967c9027-1e8d-47a5-9cf2-7dd80b6341f6",
+        "musicbrainz": "https://musicbrainz.org/recording/967c9027-1e8d-47a5-9cf2-7dd80b6341f6"
+      }
+    ]
+  },
+  "49": {
+    "work": {
+      "musicbrainzWorkId": "c825b1f0-54d9-4bf5-978b-072a75f36919",
+      "musicbrainz": "https://musicbrainz.org/work/c825b1f0-54d9-4bf5-978b-072a75f36919",
+      "wikidataId": "Q1619459",
+      "wikidata": "https://www.wikidata.org/wiki/Q1619459",
+      "wikipedia": "https://en.wikipedia.org/wiki/O_Little_Town_of_Bethlehem"
+    },
+    "composers": [
+      {
+        "name": "Lewis Redner",
+        "description": "American musician, composer (1831–1908)",
+        "born": "1831-12-15",
+        "died": "1908-08-29",
+        "musicbrainzArtistId": "dff5d398-8857-4ec2-882d-56fdc10ce07b",
+        "musicbrainz": "https://musicbrainz.org/artist/dff5d398-8857-4ec2-882d-56fdc10ce07b",
+        "wikidataId": "Q4392214",
+        "wikidata": "https://www.wikidata.org/wiki/Q4392214",
+        "wikipedia": "https://en.wikipedia.org/wiki/Lewis_Redner"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "O Little Town of Bethlehem",
+        "artist": "Ella Fitzgerald",
+        "url": "https://music.youtube.com/watch?v=4S4VvnE5M4g",
+        "musicbrainzRecordingId": "b89c34c9-8089-44b6-8599-54a3c1fca0ea",
+        "musicbrainz": "https://musicbrainz.org/recording/b89c34c9-8089-44b6-8599-54a3c1fca0ea"
+      },
+      {
+        "service": "Spotify",
+        "title": "O Little Town of Bethlehem",
+        "artist": "Ella Fitzgerald",
+        "url": "https://open.spotify.com/track/3MtDQo1k13j09z2gbeBCGb",
+        "musicbrainzRecordingId": "b89c34c9-8089-44b6-8599-54a3c1fca0ea",
+        "musicbrainz": "https://musicbrainz.org/recording/b89c34c9-8089-44b6-8599-54a3c1fca0ea"
+      },
+      {
+        "service": "Apple Music",
+        "title": "O Little Town of Bethlehem",
+        "artist": "Ella Fitzgerald",
+        "url": "https://music.apple.com/gb/song/721218580",
+        "musicbrainzRecordingId": "b89c34c9-8089-44b6-8599-54a3c1fca0ea",
+        "musicbrainz": "https://musicbrainz.org/recording/b89c34c9-8089-44b6-8599-54a3c1fca0ea"
+      }
+    ]
+  },
+  "50": {
+    "work": {
+      "musicbrainzWorkId": "21f62fa6-736a-4669-9cae-99943e86480f",
+      "musicbrainz": "https://musicbrainz.org/work/21f62fa6-736a-4669-9cae-99943e86480f",
+      "wikidataId": "Q606526",
+      "wikidata": "https://www.wikidata.org/wiki/Q606526",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Skye_Boat_Song"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Skye Boat Song",
+        "artist": "Bardehaus",
+        "url": "https://www.youtube.com/watch?v=mNjVXSLOUJA",
+        "musicbrainzRecordingId": "6d2f9bee-d20a-4097-8feb-45ee6e95e3d3",
+        "musicbrainz": "https://musicbrainz.org/recording/6d2f9bee-d20a-4097-8feb-45ee6e95e3d3"
+      },
+      {
+        "service": "Spotify",
+        "title": "The Skye Boat Song (from \"Outlander\")",
+        "artist": "Lyriel",
+        "url": "https://open.spotify.com/track/1Ck0tL9rik7lkeZKhhnUBd",
+        "musicbrainzRecordingId": "81c5c007-cc65-42c7-8742-6fa148e990b2",
+        "musicbrainz": "https://musicbrainz.org/recording/81c5c007-cc65-42c7-8742-6fa148e990b2"
+      },
+      {
+        "service": "Apple Music",
+        "title": "The Skye Boat Song (from \"Outlander\")",
+        "artist": "Lyriel",
+        "url": "https://music.apple.com/gb/song/1868413438",
+        "musicbrainzRecordingId": "81c5c007-cc65-42c7-8742-6fa148e990b2",
+        "musicbrainz": "https://musicbrainz.org/recording/81c5c007-cc65-42c7-8742-6fa148e990b2"
+      }
+    ]
+  },
+  "51": {
+    "work": {
+      "musicbrainzWorkId": "8326ec08-f8ff-4447-b1e5-ffd5a748284e",
+      "musicbrainz": "https://musicbrainz.org/work/8326ec08-f8ff-4447-b1e5-ffd5a748284e",
+      "wikidataId": "Q12005789",
+      "wikidata": "https://www.wikidata.org/wiki/Q12005789",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Girl_I_Left_Behind"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "52": {
+    "work": {
+      "musicbrainzWorkId": "24b18089-d220-4a8b-a98c-35129e592bde",
+      "musicbrainz": "https://musicbrainz.org/work/24b18089-d220-4a8b-a98c-35129e592bde",
+      "wikidataId": "Q7773706",
+      "wikidata": "https://www.wikidata.org/wiki/Q7773706",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Water_Is_Wide_(song)"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "The Water is Wide",
+        "artist": "Taryn Harbridge",
+        "url": "https://www.youtube.com/watch?v=uMYbop1wXNo",
+        "musicbrainzRecordingId": "b4e732d3-7843-4939-9f2d-3a133e85ea00",
+        "musicbrainz": "https://musicbrainz.org/recording/b4e732d3-7843-4939-9f2d-3a133e85ea00"
+      }
+    ]
+  },
+  "53": {
+    "work": {
+      "musicbrainzWorkId": "2b840ea9-1342-3722-8afb-1046b5f295e8",
+      "musicbrainz": "https://musicbrainz.org/work/2b840ea9-1342-3722-8afb-1046b5f295e8",
+      "wikidataId": "Q7080541",
+      "wikidata": "https://www.wikidata.org/wiki/Q7080541",
+      "wikipedia": "https://en.wikipedia.org/wiki/Oh_Shenandoah"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Shenandoah",
+        "artist": "Soglasie Male Voice Choir of St. Petersburg conducted by Alexander Govorov",
+        "url": "https://www.youtube.com/watch?v=fw9gdMs9o6A",
+        "musicbrainzRecordingId": "dfc6c84b-d54f-40f1-af62-3ff67d2448c6",
+        "musicbrainz": "https://musicbrainz.org/recording/dfc6c84b-d54f-40f1-af62-3ff67d2448c6"
+      },
+      {
+        "service": "Spotify",
+        "title": "Shenandoah",
+        "artist": "Liza Pulman & Chris Porter",
+        "url": "https://open.spotify.com/track/3K6j4gDkTxK9v1JQQJquiz",
+        "musicbrainzRecordingId": "3b905ab2-fa9b-44e4-9ff6-e6f8db694679",
+        "musicbrainz": "https://musicbrainz.org/recording/3b905ab2-fa9b-44e4-9ff6-e6f8db694679"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Shenandoah",
+        "artist": "Liza Pulman & Chris Porter",
+        "url": "https://music.apple.com/gb/song/1573305808",
+        "musicbrainzRecordingId": "3b905ab2-fa9b-44e4-9ff6-e6f8db694679",
+        "musicbrainz": "https://musicbrainz.org/recording/3b905ab2-fa9b-44e4-9ff6-e6f8db694679"
+      }
+    ]
+  },
+  "54": {
+    "work": {
+      "musicbrainzWorkId": "d13aec45-eebf-3754-84a6-1312e91ea8df",
+      "musicbrainz": "https://musicbrainz.org/work/d13aec45-eebf-3754-84a6-1312e91ea8df",
+      "wikidataId": "Q331595",
+      "wikidata": "https://www.wikidata.org/wiki/Q331595",
+      "wikipedia": "https://en.wikipedia.org/wiki/O_Come,_O_Come,_Emmanuel"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "O Come, O Come, Emmanuel (Violin and Piano) Taylor Davis and Lara de Wit",
+        "artist": "Taylor Davis",
+        "url": "https://www.youtube.com/watch?v=e1Ucu5GG6Cw",
+        "musicbrainzRecordingId": "0508b375-8d41-46be-b052-8bff45e1e5f5",
+        "musicbrainz": "https://musicbrainz.org/recording/0508b375-8d41-46be-b052-8bff45e1e5f5"
+      },
+      {
+        "service": "Spotify",
+        "title": "Veni, Veni Emmanuel",
+        "artist": "Brandenburg Bellringers, Australian Brandenburg Orchestra, Paul Dyer",
+        "url": "https://open.spotify.com/track/0pPnZQPsubAsNlXHyFCezr",
+        "musicbrainzRecordingId": "bba8fef2-42dc-40fb-a5fb-deb6fe886ed5",
+        "musicbrainz": "https://musicbrainz.org/recording/bba8fef2-42dc-40fb-a5fb-deb6fe886ed5"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Veni, Veni Emmanuel",
+        "artist": "Brandenburg Bellringers, Australian Brandenburg Orchestra, Paul Dyer",
+        "url": "https://music.apple.com/au/song/1583521653",
+        "musicbrainzRecordingId": "bba8fef2-42dc-40fb-a5fb-deb6fe886ed5",
+        "musicbrainz": "https://musicbrainz.org/recording/bba8fef2-42dc-40fb-a5fb-deb6fe886ed5"
+      }
+    ]
+  },
+  "55": {
+    "work": {
+      "musicbrainzWorkId": "ab96157a-b2ca-4815-9beb-bc902f0ecdf5",
+      "musicbrainz": "https://musicbrainz.org/work/ab96157a-b2ca-4815-9beb-bc902f0ecdf5",
+      "wikidataId": "Q999793",
+      "wikidata": "https://www.wikidata.org/wiki/Q999793",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_British_Grenadiers"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "The British Grenadiers",
+        "artist": "John Williams",
+        "url": "https://music.youtube.com/watch?v=c7nFIME8Yks",
+        "musicbrainzRecordingId": "11b572ce-0af5-4d84-8f2f-ab43880efb9c",
+        "musicbrainz": "https://musicbrainz.org/recording/11b572ce-0af5-4d84-8f2f-ab43880efb9c"
+      },
+      {
+        "service": "Spotify",
+        "title": "The British Grenadiers",
+        "artist": "John Williams",
+        "url": "https://open.spotify.com/track/2PKGX7glf9mutxRlwrusZd",
+        "musicbrainzRecordingId": "11b572ce-0af5-4d84-8f2f-ab43880efb9c",
+        "musicbrainz": "https://musicbrainz.org/recording/11b572ce-0af5-4d84-8f2f-ab43880efb9c"
+      },
+      {
+        "service": "Apple Music",
+        "title": "ブリティッシュ・グレナディアーズ",
+        "artist": "浜口史郎",
+        "url": "https://music.apple.com/jp/song/1501640920",
+        "musicbrainzRecordingId": "720c251d-66ad-46da-b80c-ad71431514ae",
+        "musicbrainz": "https://musicbrainz.org/recording/720c251d-66ad-46da-b80c-ad71431514ae"
+      }
+    ]
+  },
+  "56": {
+    "work": {
+      "musicbrainzWorkId": "79e916d4-1b7f-45a5-9f13-a92ef1a796a9",
+      "musicbrainz": "https://musicbrainz.org/work/79e916d4-1b7f-45a5-9f13-a92ef1a796a9",
+      "wikidataId": "Q7520673",
+      "wikidata": "https://www.wikidata.org/wiki/Q7520673",
+      "wikipedia": "https://en.wikipedia.org/wiki/Simple_Gifts"
+    },
+    "composers": [
+      {
+        "name": "Joseph Brackett",
+        "description": "American songwriter",
+        "born": "1797-05-06",
+        "died": "1882-07-04",
+        "musicbrainzArtistId": "5dd20b25-6f8b-4fc3-8e72-75797316bc17",
+        "musicbrainz": "https://musicbrainz.org/artist/5dd20b25-6f8b-4fc3-8e72-75797316bc17",
+        "wikidataId": "Q6281654",
+        "wikidata": "https://www.wikidata.org/wiki/Q6281654",
+        "wikipedia": "https://en.wikipedia.org/wiki/Joseph_Brackett"
+      }
+    ],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Simple Gifts",
+        "artist": "Mormon Tabernacle Choir, Jerold Ottley",
+        "url": "https://open.spotify.com/track/67JOA5DZ1aWwVphqwbZeud",
+        "musicbrainzRecordingId": "07ef0570-b22c-44af-810c-f4133e394431",
+        "musicbrainz": "https://musicbrainz.org/recording/07ef0570-b22c-44af-810c-f4133e394431"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Simple Gifts",
+        "artist": "Mormon Tabernacle Choir, Jerold Ottley",
+        "url": "https://music.apple.com/us/song/1452149404",
+        "musicbrainzRecordingId": "07ef0570-b22c-44af-810c-f4133e394431",
+        "musicbrainz": "https://musicbrainz.org/recording/07ef0570-b22c-44af-810c-f4133e394431"
+      }
+    ]
+  },
+  "57": {
+    "work": {
+      "musicbrainzWorkId": "e2f75d1b-423a-4e24-95ba-210e1913fcdd",
+      "musicbrainz": "https://musicbrainz.org/work/e2f75d1b-423a-4e24-95ba-210e1913fcdd",
+      "wikidataId": "Q1421644",
+      "wikidata": "https://www.wikidata.org/wiki/Q1421644",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kumbaya"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Kumbaya",
+        "artist": "אילן ואילנית",
+        "url": "https://open.spotify.com/track/4D3xv4DjzfswmOp0LHTF45",
+        "musicbrainzRecordingId": "56e64a1a-6574-41c1-b9be-74474526a4e9",
+        "musicbrainz": "https://musicbrainz.org/recording/56e64a1a-6574-41c1-b9be-74474526a4e9"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Kumbaya",
+        "artist": "אילן ואילנית",
+        "url": "https://music.apple.com/gb/song/1227886314",
+        "musicbrainzRecordingId": "56e64a1a-6574-41c1-b9be-74474526a4e9",
+        "musicbrainz": "https://musicbrainz.org/recording/56e64a1a-6574-41c1-b9be-74474526a4e9"
+      }
+    ]
+  },
+  "58": {
+    "work": {
+      "musicbrainzWorkId": "1da416e8-761d-3125-adcb-79bcea5ef544",
+      "musicbrainz": "https://musicbrainz.org/work/1da416e8-761d-3125-adcb-79bcea5ef544",
+      "wikidataId": "Q1750385",
+      "wikidata": "https://www.wikidata.org/wiki/Q1750385",
+      "wikipedia": "https://en.wikipedia.org/wiki/Swing_Low,_Sweet_Chariot"
+    },
+    "composers": [
+      {
+        "name": "Wallace Willis",
+        "description": "American songwriter",
+        "born": "1828",
+        "died": "1880",
+        "musicbrainzArtistId": "6695305e-59a5-44d3-80fc-592dbb155d18",
+        "musicbrainz": "https://musicbrainz.org/artist/6695305e-59a5-44d3-80fc-592dbb155d18",
+        "wikidataId": "Q7962925",
+        "wikidata": "https://www.wikidata.org/wiki/Q7962925",
+        "wikipedia": "https://en.wikipedia.org/wiki/Wallace_Willis"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Swing Low, Sweet Chariot",
+        "artist": "Bing Crosby with The Paul Taylor Choristers",
+        "url": "https://music.youtube.com/watch?v=_EFKEiOTjRM",
+        "musicbrainzRecordingId": "790eb970-298b-4881-8a2b-1846063cea56",
+        "musicbrainz": "https://musicbrainz.org/recording/790eb970-298b-4881-8a2b-1846063cea56"
+      },
+      {
+        "service": "Spotify",
+        "title": "Swing Low, Sweet Chariot",
+        "artist": "Bing Crosby with The Paul Taylor Choristers",
+        "url": "https://open.spotify.com/track/1eWbwnMThG809g1kaEnS8h",
+        "musicbrainzRecordingId": "790eb970-298b-4881-8a2b-1846063cea56",
+        "musicbrainz": "https://musicbrainz.org/recording/790eb970-298b-4881-8a2b-1846063cea56"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Swing Low, Sweet Chariot",
+        "artist": "Bing Crosby with The Paul Taylor Choristers",
+        "url": "https://music.apple.com/us/song/1445744144",
+        "musicbrainzRecordingId": "790eb970-298b-4881-8a2b-1846063cea56",
+        "musicbrainz": "https://musicbrainz.org/recording/790eb970-298b-4881-8a2b-1846063cea56"
+      }
+    ]
+  },
+  "59": {
+    "work": {
+      "musicbrainzWorkId": "e4da1fbd-89cc-4d27-8232-01a60d77d77c",
+      "musicbrainz": "https://musicbrainz.org/work/e4da1fbd-89cc-4d27-8232-01a60d77d77c",
+      "wikidataId": "Q6833997",
+      "wikidata": "https://www.wikidata.org/wiki/Q6833997",
+      "wikipedia": "https://en.wikipedia.org/wiki/Michael,_Row_the_Boat_Ashore"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Michael Row the Boat Ashore",
+        "artist": "Pete Seeger & Brother Kirk with Big Bird",
+        "url": "https://open.spotify.com/track/48PU46mbCHJcvINGUej8fK",
+        "musicbrainzRecordingId": "d976bfd7-ddc0-494b-bec2-a7c634aa5e30",
+        "musicbrainz": "https://musicbrainz.org/recording/d976bfd7-ddc0-494b-bec2-a7c634aa5e30"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Michael Row the Boat Ashore",
+        "artist": "Pete Seeger & Brother Kirk with Big Bird",
+        "url": "https://music.apple.com/gb/song/1409080890",
+        "musicbrainzRecordingId": "d976bfd7-ddc0-494b-bec2-a7c634aa5e30",
+        "musicbrainz": "https://musicbrainz.org/recording/d976bfd7-ddc0-494b-bec2-a7c634aa5e30"
+      }
+    ]
+  },
+  "60": {
+    "work": {
+      "musicbrainzWorkId": "af66bb48-ce3b-38e4-a20c-22cdfcac7890",
+      "musicbrainz": "https://musicbrainz.org/work/af66bb48-ce3b-38e4-a20c-22cdfcac7890",
+      "wikidataId": "Q3544980",
+      "wikidata": "https://www.wikidata.org/wiki/Q3544980",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Holly_and_the_Ivy"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "61": {
+    "work": {
+      "musicbrainzWorkId": "884dcd59-eea5-3ea6-9ef5-83ba7087de6c",
+      "musicbrainz": "https://musicbrainz.org/work/884dcd59-eea5-3ea6-9ef5-83ba7087de6c",
+      "wikidataId": "Q172152",
+      "wikidata": "https://www.wikidata.org/wiki/Q172152",
+      "wikipedia": "https://en.wikipedia.org/wiki/Silent_Night"
+    },
+    "composers": [
+      {
+        "name": "Franz Xaver Gruber",
+        "description": "Austrian composer (1787–1863)",
+        "born": "1787-11-25",
+        "died": "1863-06-07",
+        "musicbrainzArtistId": "4122e107-a90c-4ff3-8223-51cf490c022c",
+        "musicbrainz": "https://musicbrainz.org/artist/4122e107-a90c-4ff3-8223-51cf490c022c",
+        "wikidataId": "Q513185",
+        "wikidata": "https://www.wikidata.org/wiki/Q513185",
+        "wikipedia": "https://en.wikipedia.org/wiki/Franz_Xaver_Gruber"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Stille Nacht, Heilige Nacht",
+        "artist": "Kontrollverlust",
+        "url": "https://www.youtube.com/watch?v=RlwPkmdyKb0",
+        "musicbrainzRecordingId": "068132be-8747-450f-864d-63df4cada89d",
+        "musicbrainz": "https://musicbrainz.org/recording/068132be-8747-450f-864d-63df4cada89d"
+      },
+      {
+        "service": "Spotify",
+        "title": "Silent Night",
+        "artist": "Pink Martini",
+        "url": "https://open.spotify.com/track/15rmEoru8QEdsnWpVmJ1SN",
+        "musicbrainzRecordingId": "0846dc8e-8445-4d5b-811e-04713f2ab775",
+        "musicbrainz": "https://musicbrainz.org/recording/0846dc8e-8445-4d5b-811e-04713f2ab775"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Silent Night",
+        "artist": "Pink Martini",
+        "url": "https://music.apple.com/ca/song/1551591605",
+        "musicbrainzRecordingId": "0846dc8e-8445-4d5b-811e-04713f2ab775",
+        "musicbrainz": "https://musicbrainz.org/recording/0846dc8e-8445-4d5b-811e-04713f2ab775"
+      }
+    ]
+  },
+  "62": {
+    "work": {
+      "musicbrainzWorkId": "8531b357-339e-3cc7-9ed2-0d6b928ed12e",
+      "musicbrainz": "https://musicbrainz.org/work/8531b357-339e-3cc7-9ed2-0d6b928ed12e",
+      "wikidataId": "Q1192264",
+      "wikidata": "https://www.wikidata.org/wiki/Q1192264",
+      "wikipedia": "https://en.wikipedia.org/wiki/Joy_to_the_World"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Joy to the World",
+        "artist": "Ella Fitzgerald",
+        "url": "https://music.youtube.com/watch?v=mNL1gqB5oAA",
+        "musicbrainzRecordingId": "debdd8b4-f802-4f79-bd0e-610eb34af221",
+        "musicbrainz": "https://musicbrainz.org/recording/debdd8b4-f802-4f79-bd0e-610eb34af221"
+      },
+      {
+        "service": "Spotify",
+        "title": "Joy to the World",
+        "artist": "Plácido Domingo and Vanessa Williams",
+        "url": "https://open.spotify.com/track/0gJns2apiMEP1PvBdhW33P",
+        "musicbrainzRecordingId": "adb6cb5b-69fe-4930-80e6-4887d4007ce4",
+        "musicbrainz": "https://musicbrainz.org/recording/adb6cb5b-69fe-4930-80e6-4887d4007ce4"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Joy to the World",
+        "artist": "Plácido Domingo and Vanessa Williams",
+        "url": "https://music.apple.com/gb/song/158841537",
+        "musicbrainzRecordingId": "adb6cb5b-69fe-4930-80e6-4887d4007ce4",
+        "musicbrainz": "https://musicbrainz.org/recording/adb6cb5b-69fe-4930-80e6-4887d4007ce4"
+      }
+    ]
+  },
+  "63": {
+    "work": {
+      "musicbrainzWorkId": "1ce352f8-147f-304b-8735-24bf7401cb14",
+      "musicbrainz": "https://musicbrainz.org/work/1ce352f8-147f-304b-8735-24bf7401cb14",
+      "wikidataId": "Q2287842",
+      "wikidata": "https://www.wikidata.org/wiki/Q2287842",
+      "wikipedia": "https://en.wikipedia.org/wiki/Deck_the_Halls"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Deck the Halls",
+        "artist": "Nat King Cole",
+        "url": "https://music.youtube.com/watch?v=wQlQQ55wNyA",
+        "musicbrainzRecordingId": "3cbf23e8-0ce3-4440-bb75-baac93b80e32",
+        "musicbrainz": "https://musicbrainz.org/recording/3cbf23e8-0ce3-4440-bb75-baac93b80e32"
+      },
+      {
+        "service": "Spotify",
+        "title": "Deck the Halls",
+        "artist": "Amanda Whiting",
+        "url": "https://open.spotify.com/track/6jpC7dwda3XwgUgRROWcsh",
+        "musicbrainzRecordingId": "54072420-31c7-40b2-a603-dbee5695556d",
+        "musicbrainz": "https://musicbrainz.org/recording/54072420-31c7-40b2-a603-dbee5695556d"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Deck the Halls",
+        "artist": "Amanda Whiting",
+        "url": "https://music.apple.com/us/song/1776832826",
+        "musicbrainzRecordingId": "54072420-31c7-40b2-a603-dbee5695556d",
+        "musicbrainz": "https://musicbrainz.org/recording/54072420-31c7-40b2-a603-dbee5695556d"
+      }
+    ]
+  },
+  "64": {
+    "work": {
+      "musicbrainzWorkId": "14db753d-7c7f-3fc1-936c-7aafb8d23566",
+      "musicbrainz": "https://musicbrainz.org/work/14db753d-7c7f-3fc1-936c-7aafb8d23566",
+      "wikidataId": "Q252123",
+      "wikidata": "https://www.wikidata.org/wiki/Q252123",
+      "wikipedia": "https://en.wikipedia.org/wiki/We_Wish_You_a_Merry_Christmas"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "We Wish You a Merry Christmas",
+        "artist": "Gabriella Quevedo",
+        "url": "https://www.youtube.com/watch?v=v21qlQRfM6I",
+        "musicbrainzRecordingId": "ce54cab1-43ee-4f4a-b863-d81a5c5be970",
+        "musicbrainz": "https://musicbrainz.org/recording/ce54cab1-43ee-4f4a-b863-d81a5c5be970"
+      },
+      {
+        "service": "Spotify",
+        "title": "We Wish You a Merry Christmas",
+        "artist": "Tarja",
+        "url": "https://open.spotify.com/track/6zO6Xpj4KIhEKnGKiC9arF",
+        "musicbrainzRecordingId": "ad22def9-d87c-43a8-8896-ef7cd783d252",
+        "musicbrainz": "https://musicbrainz.org/recording/ad22def9-d87c-43a8-8896-ef7cd783d252"
+      },
+      {
+        "service": "Apple Music",
+        "title": "We Wish You a Merry Christmas",
+        "artist": "Tarja",
+        "url": "https://music.apple.com/de/song/1849762380",
+        "musicbrainzRecordingId": "ad22def9-d87c-43a8-8896-ef7cd783d252",
+        "musicbrainz": "https://musicbrainz.org/recording/ad22def9-d87c-43a8-8896-ef7cd783d252"
+      }
+    ]
+  },
+  "65": {
+    "work": {
+      "musicbrainzWorkId": "809679b4-442c-4f28-b271-83758a1a574d",
+      "musicbrainz": "https://musicbrainz.org/work/809679b4-442c-4f28-b271-83758a1a574d",
+      "wikidataId": "Q1046985",
+      "wikidata": "https://www.wikidata.org/wiki/Q1046985",
+      "wikipedia": "https://en.wikipedia.org/wiki/O_Tannenbaum"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "O Tannenbaum",
+        "artist": "Andrea Bocelli",
+        "url": "https://music.youtube.com/watch?v=MQHYZ8uu95Y",
+        "musicbrainzRecordingId": "4348ee3b-377d-4cdf-adf7-c5afb3576db8",
+        "musicbrainz": "https://musicbrainz.org/recording/4348ee3b-377d-4cdf-adf7-c5afb3576db8"
+      },
+      {
+        "service": "Spotify",
+        "title": "O Tannenbaum",
+        "artist": "Andrea Bocelli",
+        "url": "https://open.spotify.com/track/1NmwR9fvUIixCV6TDSKNpq",
+        "musicbrainzRecordingId": "4348ee3b-377d-4cdf-adf7-c5afb3576db8",
+        "musicbrainz": "https://musicbrainz.org/recording/4348ee3b-377d-4cdf-adf7-c5afb3576db8"
+      },
+      {
+        "service": "Apple Music",
+        "title": "O Tannenbaum",
+        "artist": "Andrea Bocelli",
+        "url": "https://music.apple.com/it/song/1440830047",
+        "musicbrainzRecordingId": "4348ee3b-377d-4cdf-adf7-c5afb3576db8",
+        "musicbrainz": "https://musicbrainz.org/recording/4348ee3b-377d-4cdf-adf7-c5afb3576db8"
+      }
+    ]
+  },
+  "66": {
+    "work": {
+      "musicbrainzWorkId": "d74bee68-150d-3af1-946d-85f81e8dcb7d",
+      "musicbrainz": "https://musicbrainz.org/work/d74bee68-150d-3af1-946d-85f81e8dcb7d",
+      "wikidataId": "Q356486",
+      "wikidata": "https://www.wikidata.org/wiki/Q356486",
+      "wikipedia": "https://en.wikipedia.org/wiki/O_Come,_All_Ye_Faithful"
+    },
+    "composers": [
+      {
+        "name": "John Francis Wade",
+        "description": "English hymnist",
+        "born": "1711",
+        "died": "1786-08-16",
+        "musicbrainzArtistId": "997ccbe8-1820-4ee8-851f-a62ab571e226",
+        "musicbrainz": "https://musicbrainz.org/artist/997ccbe8-1820-4ee8-851f-a62ab571e226",
+        "wikidataId": "Q1335565",
+        "wikidata": "https://www.wikidata.org/wiki/Q1335565",
+        "wikipedia": "https://en.wikipedia.org/wiki/John_Francis_Wade"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Adeste fideles",
+        "artist": "Andrea Bocelli",
+        "url": "https://music.youtube.com/watch?v=YKNYevYetz8",
+        "musicbrainzRecordingId": "e59a3064-9b1f-4223-9b0f-3a5e52759ed3",
+        "musicbrainz": "https://musicbrainz.org/recording/e59a3064-9b1f-4223-9b0f-3a5e52759ed3"
+      },
+      {
+        "service": "Spotify",
+        "title": "Adeste fideles",
+        "artist": "Andrea Bocelli",
+        "url": "https://open.spotify.com/track/09udKwXpCiyuyheOZjNnjL",
+        "musicbrainzRecordingId": "e59a3064-9b1f-4223-9b0f-3a5e52759ed3",
+        "musicbrainz": "https://musicbrainz.org/recording/e59a3064-9b1f-4223-9b0f-3a5e52759ed3"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Adeste fideles",
+        "artist": "Andrea Bocelli",
+        "url": "https://music.apple.com/it/song/1440830041",
+        "musicbrainzRecordingId": "e59a3064-9b1f-4223-9b0f-3a5e52759ed3",
+        "musicbrainz": "https://musicbrainz.org/recording/e59a3064-9b1f-4223-9b0f-3a5e52759ed3"
+      }
+    ]
+  },
+  "67": {
+    "work": {
+      "musicbrainzWorkId": "2bbaee8d-5c82-3f3d-be50-8363bade7773",
+      "musicbrainz": "https://musicbrainz.org/work/2bbaee8d-5c82-3f3d-be50-8363bade7773",
+      "wikidataId": "Q1512638",
+      "wikidata": "https://www.wikidata.org/wiki/Q1512638",
+      "wikipedia": "https://en.wikipedia.org/wiki/God_Rest_Ye_Merry,_Gentlemen"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "God Rest Ye Merry Gentlemen",
+        "artist": "Take 6 and Yellowjackets",
+        "url": "https://music.youtube.com/watch?v=j6jMm9DBfSc",
+        "musicbrainzRecordingId": "2ffa43e7-f4d5-43b9-9dbc-83c7173f601c",
+        "musicbrainz": "https://musicbrainz.org/recording/2ffa43e7-f4d5-43b9-9dbc-83c7173f601c"
+      },
+      {
+        "service": "Spotify",
+        "title": "God Rest Ye Merry Gentlemen",
+        "artist": "Pentatonix",
+        "url": "https://open.spotify.com/track/02ibK22WhjAVzKBm7da7lm",
+        "musicbrainzRecordingId": "954adc40-ce46-46f2-afc3-2841cd1d9592",
+        "musicbrainz": "https://musicbrainz.org/recording/954adc40-ce46-46f2-afc3-2841cd1d9592"
+      },
+      {
+        "service": "Apple Music",
+        "title": "God Rest Ye Merry Gentlemen",
+        "artist": "Pentatonix",
+        "url": "https://music.apple.com/us/song/1441053459",
+        "musicbrainzRecordingId": "954adc40-ce46-46f2-afc3-2841cd1d9592",
+        "musicbrainz": "https://musicbrainz.org/recording/954adc40-ce46-46f2-afc3-2841cd1d9592"
+      }
+    ]
+  },
+  "68": {
+    "work": {
+      "musicbrainzWorkId": "a557f97b-6221-3ee8-9f86-bcb26bf43ab3",
+      "musicbrainz": "https://musicbrainz.org/work/a557f97b-6221-3ee8-9f86-bcb26bf43ab3",
+      "wikidataId": "Q1529116",
+      "wikidata": "https://www.wikidata.org/wiki/Q1529116",
+      "wikipedia": "https://en.wikipedia.org/wiki/Good_King_Wenceslas"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Good King Wenceslas",
+        "artist": "Bing Crosby with Paul Weston and His Orchestra, Norman Luboff Choir",
+        "url": "https://music.youtube.com/watch?v=btue1Og85X4",
+        "musicbrainzRecordingId": "352d4e48-8026-4da6-972b-830c92d7d74d",
+        "musicbrainz": "https://musicbrainz.org/recording/352d4e48-8026-4da6-972b-830c92d7d74d"
+      }
+    ]
+  },
+  "69": {
+    "work": {
+      "musicbrainzWorkId": "9dd531e6-81e4-3c7a-b8f4-55027190ad01",
+      "musicbrainz": "https://musicbrainz.org/work/9dd531e6-81e4-3c7a-b8f4-55027190ad01",
+      "wikidataId": "Q686012",
+      "wikidata": "https://www.wikidata.org/wiki/Q686012",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_First_Noel"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "The First Noel",
+        "artist": "Dave Koz",
+        "url": "https://open.spotify.com/track/0b1NqWRtBK5Io8C61IjqR1",
+        "musicbrainzRecordingId": "10c22de1-6854-4583-af81-abc49bbe73f0",
+        "musicbrainz": "https://musicbrainz.org/recording/10c22de1-6854-4583-af81-abc49bbe73f0"
+      },
+      {
+        "service": "Apple Music",
+        "title": "The First Noel",
+        "artist": "Dave Koz",
+        "url": "https://music.apple.com/gb/song/1443136162",
+        "musicbrainzRecordingId": "10c22de1-6854-4583-af81-abc49bbe73f0",
+        "musicbrainz": "https://musicbrainz.org/recording/10c22de1-6854-4583-af81-abc49bbe73f0"
+      }
+    ]
+  },
+  "70": {
+    "work": {
+      "musicbrainzWorkId": "8def6f15-4852-4eeb-8e70-17d69302ab09",
+      "musicbrainz": "https://musicbrainz.org/work/8def6f15-4852-4eeb-8e70-17d69302ab09",
+      "wikidataId": "Q791656",
+      "wikidata": "https://www.wikidata.org/wiki/Q791656",
+      "wikipedia": "https://en.wikipedia.org/wiki/Away_in_a_Manger"
+    },
+    "composers": [
+      {
+        "name": "James Ramsey Murray",
+        "description": "American composer and hymnist (1841-1905)",
+        "born": "1841-03-07",
+        "died": "1905-03-10",
+        "musicbrainzArtistId": "1ad41f5d-27e6-4b25-8ab0-a1bb10018367",
+        "musicbrainz": "https://musicbrainz.org/artist/1ad41f5d-27e6-4b25-8ab0-a1bb10018367",
+        "wikidataId": "Q5998000",
+        "wikidata": "https://www.wikidata.org/wiki/Q5998000",
+        "wikipedia": "https://en.wikipedia.org/wiki/James_Ramsey_Murray"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Away in a Manger",
+        "artist": "Andy Williams",
+        "url": "https://music.youtube.com/watch?v=xExgabPVBoA",
+        "musicbrainzRecordingId": "3238660d-69e7-4003-9261-305f42f26f1e",
+        "musicbrainz": "https://musicbrainz.org/recording/3238660d-69e7-4003-9261-305f42f26f1e"
+      },
+      {
+        "service": "Spotify",
+        "title": "Away in a Manger",
+        "artist": "Andy Williams",
+        "url": "https://open.spotify.com/track/7BMumfQClxduJQpuku2ZVn",
+        "musicbrainzRecordingId": "3238660d-69e7-4003-9261-305f42f26f1e",
+        "musicbrainz": "https://musicbrainz.org/recording/3238660d-69e7-4003-9261-305f42f26f1e"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Away in a Manger",
+        "artist": "Andy Williams",
+        "url": "https://music.apple.com/us/song/171434894",
+        "musicbrainzRecordingId": "3238660d-69e7-4003-9261-305f42f26f1e",
+        "musicbrainz": "https://musicbrainz.org/recording/3238660d-69e7-4003-9261-305f42f26f1e"
+      }
+    ]
+  },
+  "71": {
+    "work": {
+      "musicbrainzWorkId": "bc0cdd41-eaa3-3330-b972-8e8174b9e64d",
+      "musicbrainz": "https://musicbrainz.org/work/bc0cdd41-eaa3-3330-b972-8e8174b9e64d",
+      "wikidataId": "Q1585437",
+      "wikidata": "https://www.wikidata.org/wiki/Q1585437",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hark%21_The_Herald_Angels_Sing"
+    },
+    "composers": [
+      {
+        "name": "Felix Mendelssohn",
+        "description": "German composer, pianist, organist and conductor of Jewish descent (1809-1847)",
+        "born": "1809-02-03",
+        "died": "1847-11-04",
+        "musicbrainzArtistId": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+        "musicbrainz": "https://musicbrainz.org/artist/0e85eb79-1c05-44ba-827c-7b259a3d941a",
+        "wikidataId": "Q46096",
+        "wikidata": "https://www.wikidata.org/wiki/Q46096",
+        "wikipedia": "https://en.wikipedia.org/wiki/Felix_Mendelssohn"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Hark! The Herald Angels Sing",
+        "artist": "Amy Grant",
+        "url": "https://music.youtube.com/watch?v=XwcrpDY5rXY",
+        "musicbrainzRecordingId": "ca8d4008-b118-4e42-ba02-bc2ee259a357",
+        "musicbrainz": "https://musicbrainz.org/recording/ca8d4008-b118-4e42-ba02-bc2ee259a357"
+      },
+      {
+        "service": "Spotify",
+        "title": "Hark! The Herald Angels Sing",
+        "artist": "Amy Grant",
+        "url": "https://open.spotify.com/track/2f8cFKyfboWgVgUyC284ai",
+        "musicbrainzRecordingId": "ca8d4008-b118-4e42-ba02-bc2ee259a357",
+        "musicbrainz": "https://musicbrainz.org/recording/ca8d4008-b118-4e42-ba02-bc2ee259a357"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Hark! The Herald Angels Sing",
+        "artist": "Amy Grant",
+        "url": "https://music.apple.com/gb/song/715566846",
+        "musicbrainzRecordingId": "ca8d4008-b118-4e42-ba02-bc2ee259a357",
+        "musicbrainz": "https://musicbrainz.org/recording/ca8d4008-b118-4e42-ba02-bc2ee259a357"
+      }
+    ]
+  },
+  "72": {
+    "work": {
+      "musicbrainzWorkId": "0e587c69-8ec2-3c66-ae73-c7ed79956af7",
+      "musicbrainz": "https://musicbrainz.org/work/0e587c69-8ec2-3c66-ae73-c7ed79956af7",
+      "wikidataId": "Q59653365",
+      "wikidata": "https://www.wikidata.org/wiki/Q59653365",
+      "wikipedia": "https://en.wikipedia.org/wiki/O_Holy_Night"
+    },
+    "composers": [
+      {
+        "name": "Adolphe Adam",
+        "description": "French composer (1803–1856)",
+        "born": "1803-07-24",
+        "died": "1856-05-03",
+        "musicbrainzArtistId": "ece590a3-ae0e-4311-bcf3-ee07cfb7b4f0",
+        "musicbrainz": "https://musicbrainz.org/artist/ece590a3-ae0e-4311-bcf3-ee07cfb7b4f0",
+        "wikidataId": "Q189544",
+        "wikidata": "https://www.wikidata.org/wiki/Q189544",
+        "wikipedia": "https://en.wikipedia.org/wiki/Adolphe_Adam"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Cantique de Noël",
+        "artist": "Andrea Bocelli",
+        "url": "https://music.youtube.com/watch?v=ZIyvo2SsWcI",
+        "musicbrainzRecordingId": "5e25ab20-a32e-45c2-85c6-6e1837632a87",
+        "musicbrainz": "https://musicbrainz.org/recording/5e25ab20-a32e-45c2-85c6-6e1837632a87"
+      },
+      {
+        "service": "Spotify",
+        "title": "Cantique de Noël",
+        "artist": "Andrea Bocelli",
+        "url": "https://open.spotify.com/track/0UCY09Mr9HnfjGouaEC1cC",
+        "musicbrainzRecordingId": "5e25ab20-a32e-45c2-85c6-6e1837632a87",
+        "musicbrainz": "https://musicbrainz.org/recording/5e25ab20-a32e-45c2-85c6-6e1837632a87"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Cantique de Noël",
+        "artist": "Andrea Bocelli",
+        "url": "https://music.apple.com/it/song/1440830303",
+        "musicbrainzRecordingId": "5e25ab20-a32e-45c2-85c6-6e1837632a87",
+        "musicbrainz": "https://musicbrainz.org/recording/5e25ab20-a32e-45c2-85c6-6e1837632a87"
+      }
+    ]
+  },
+  "73": {
+    "work": {
+      "musicbrainzWorkId": "25fc855f-dddb-31e2-acc9-04ed47f6749d",
+      "musicbrainz": "https://musicbrainz.org/work/25fc855f-dddb-31e2-acc9-04ed47f6749d",
+      "wikidataId": "Q644119",
+      "wikidata": "https://www.wikidata.org/wiki/Q644119",
+      "wikipedia": "https://en.wikipedia.org/wiki/We_Three_Kings"
+    },
+    "composers": [
+      {
+        "name": "John Henry Hopkins, Jr.",
+        "description": "American clergyman, hymnist, illustrator, composer (1820-1891)",
+        "born": "1820-10-28",
+        "died": "1891-08-14",
+        "musicbrainzArtistId": "79680330-f206-4237-97e7-603fd7fd0f2d",
+        "musicbrainz": "https://musicbrainz.org/artist/79680330-f206-4237-97e7-603fd7fd0f2d",
+        "wikidataId": "Q6238833",
+        "wikidata": "https://www.wikidata.org/wiki/Q6238833",
+        "wikipedia": "https://en.wikipedia.org/wiki/John_Henry_Hopkins_Jr."
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "We Three Kings of Orient Are (mono)",
+        "artist": "The Beach Boys",
+        "url": "https://music.youtube.com/watch?v=klLq2dY3Eq0",
+        "musicbrainzRecordingId": "4e68d797-ab9b-4b76-9478-6be8208bb0a0",
+        "musicbrainz": "https://musicbrainz.org/recording/4e68d797-ab9b-4b76-9478-6be8208bb0a0"
+      },
+      {
+        "service": "Spotify",
+        "title": "We Three Kings",
+        "artist": "Pink Martini",
+        "url": "https://open.spotify.com/track/1mh1V6KeDKeylFsWAmXp36",
+        "musicbrainzRecordingId": "01a6eb04-7014-4c3a-b503-730f1980aac6",
+        "musicbrainz": "https://musicbrainz.org/recording/01a6eb04-7014-4c3a-b503-730f1980aac6"
+      },
+      {
+        "service": "Apple Music",
+        "title": "We Three Kings",
+        "artist": "Pink Martini",
+        "url": "https://music.apple.com/ca/song/1551591358",
+        "musicbrainzRecordingId": "01a6eb04-7014-4c3a-b503-730f1980aac6",
+        "musicbrainz": "https://musicbrainz.org/recording/01a6eb04-7014-4c3a-b503-730f1980aac6"
+      }
+    ]
+  },
+  "74": {
+    "work": {
+      "musicbrainzWorkId": "52b0dcab-a718-4020-9b5e-78e69168a7a0",
+      "musicbrainz": "https://musicbrainz.org/work/52b0dcab-a718-4020-9b5e-78e69168a7a0",
+      "wikidataId": "Q2325483",
+      "wikidata": "https://www.wikidata.org/wiki/Q2325483",
+      "wikipedia": "https://en.wikipedia.org/wiki/Angels_We_Have_Heard_on_High"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Angels We Have Heard on High (Gloria in Excelsis)",
+        "artist": "Bing Crosby with Paul Weston and His Orchestra, Norman Luboff Choir",
+        "url": "https://music.youtube.com/watch?v=sHEaem3ns0o",
+        "musicbrainzRecordingId": "1ded8ea2-cc5e-46de-bb20-9a200d67349d",
+        "musicbrainz": "https://musicbrainz.org/recording/1ded8ea2-cc5e-46de-bb20-9a200d67349d"
+      },
+      {
+        "service": "Spotify",
+        "title": "Angels We Have Heard on High",
+        "artist": "Lindsey Stirling",
+        "url": "https://open.spotify.com/track/1N3gN2u7XyYx9j81Ktq6zg",
+        "musicbrainzRecordingId": "f9be18a4-3ef1-487c-9c1a-d6ec56c52baa",
+        "musicbrainz": "https://musicbrainz.org/recording/f9be18a4-3ef1-487c-9c1a-d6ec56c52baa"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Angels We Have Heard on High",
+        "artist": "Lindsey Stirling",
+        "url": "https://music.apple.com/us/song/1440942137",
+        "musicbrainzRecordingId": "f9be18a4-3ef1-487c-9c1a-d6ec56c52baa",
+        "musicbrainz": "https://musicbrainz.org/recording/f9be18a4-3ef1-487c-9c1a-d6ec56c52baa"
+      }
+    ]
+  },
+  "75": {
+    "work": {
+      "musicbrainzWorkId": "3a7900a1-f4a9-3bf6-9f37-9ec2df823246",
+      "musicbrainz": "https://musicbrainz.org/work/3a7900a1-f4a9-3bf6-9f37-9ec2df823246",
+      "wikidataId": "Q40807",
+      "wikidata": "https://www.wikidata.org/wiki/Q40807",
+      "wikipedia": "https://en.wikipedia.org/wiki/God_Save_the_King"
+    },
+    "composers": [],
+    "examples": []
+  },
+  "76": {
+    "work": {
+      "musicbrainzWorkId": "5bb58a41-0a7f-3ae7-83c7-8ebf9a433c56",
+      "musicbrainz": "https://musicbrainz.org/work/5bb58a41-0a7f-3ae7-83c7-8ebf9a433c56",
+      "wikidataId": "Q41180",
+      "wikidata": "https://www.wikidata.org/wiki/Q41180",
+      "wikipedia": "https://en.wikipedia.org/wiki/La_Marseillaise"
+    },
+    "composers": [
+      {
+        "name": "Rouget de Lisle",
+        "description": "French army officer (1760-1836)",
+        "born": "1760-05-10",
+        "died": "1836-06-26",
+        "musicbrainzArtistId": "1b95a835-56d8-4df1-9dcb-b7e16e17cb74",
+        "musicbrainz": "https://musicbrainz.org/artist/1b95a835-56d8-4df1-9dcb-b7e16e17cb74",
+        "wikidataId": "Q207660",
+        "wikidata": "https://www.wikidata.org/wiki/Q207660",
+        "wikipedia": "https://en.wikipedia.org/wiki/Claude_Joseph_Rouget_de_Lisle"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "La Marseillaise",
+        "artist": "Candice Parise, Musique des Sapeurs-Pompiers de Paris, Chœur de l’armée française, Julien Voisin & Chœur de l’armée française",
+        "url": "https://www.youtube.com/watch?v=SRl7AzeWwOo",
+        "musicbrainzRecordingId": "ca2ea749-7cc0-41fc-a0af-7a793e161b24",
+        "musicbrainz": "https://musicbrainz.org/recording/ca2ea749-7cc0-41fc-a0af-7a793e161b24"
+      }
+    ]
+  },
+  "77": {
+    "work": {
+      "musicbrainzWorkId": "95790479-3937-334f-a175-ecb435fea09e",
+      "musicbrainz": "https://musicbrainz.org/work/95790479-3937-334f-a175-ecb435fea09e",
+      "wikidataId": "Q463167",
+      "wikidata": "https://www.wikidata.org/wiki/Q463167",
+      "wikipedia": "https://en.wikipedia.org/wiki/America_the_Beautiful"
+    },
+    "composers": [
+      {
+        "name": "Samuel A. Ward",
+        "description": "American organist and composer (1847–1903)",
+        "born": "1847-12-28",
+        "died": "1903-09-28",
+        "musicbrainzArtistId": "00f88a46-41d7-4e79-a6bb-7cab14a3ff39",
+        "musicbrainz": "https://musicbrainz.org/artist/00f88a46-41d7-4e79-a6bb-7cab14a3ff39",
+        "wikidataId": "Q2450043",
+        "wikidata": "https://www.wikidata.org/wiki/Q2450043",
+        "wikipedia": "https://en.wikipedia.org/wiki/Samuel_A._Ward"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "America the Beautiful",
+        "artist": "Elvis Presley",
+        "url": "https://music.youtube.com/watch?v=ty6xSfSa7FA",
+        "musicbrainzRecordingId": "6c2f4381-6642-4b3c-b3c5-2351ff770661",
+        "musicbrainz": "https://musicbrainz.org/recording/6c2f4381-6642-4b3c-b3c5-2351ff770661"
+      },
+      {
+        "service": "Spotify",
+        "title": "America the Beautiful",
+        "artist": "Ray Charles",
+        "url": "https://open.spotify.com/track/2BvFH6EYcioTtsTz8GE04l",
+        "musicbrainzRecordingId": "24871424-9269-4ef9-8569-5c7b110bc8bf",
+        "musicbrainz": "https://musicbrainz.org/recording/24871424-9269-4ef9-8569-5c7b110bc8bf"
+      },
+      {
+        "service": "Apple Music",
+        "title": "America the Beautiful",
+        "artist": "Ray Charles",
+        "url": "https://music.apple.com/fr/song/1569556012",
+        "musicbrainzRecordingId": "24871424-9269-4ef9-8569-5c7b110bc8bf",
+        "musicbrainz": "https://musicbrainz.org/recording/24871424-9269-4ef9-8569-5c7b110bc8bf"
+      }
+    ]
+  },
+  "78": {
+    "work": {
+      "musicbrainzWorkId": "92825287-3cc3-3dd4-8635-35fa457a45b8",
+      "musicbrainz": "https://musicbrainz.org/work/92825287-3cc3-3dd4-8635-35fa457a45b8",
+      "wikidataId": "Q44696",
+      "wikidata": "https://www.wikidata.org/wiki/Q44696",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Star-Spangled_Banner"
+    },
+    "composers": [
+      {
+        "name": "John Stafford Smith",
+        "description": "British composer, church organist, and early musicologist (1750–1836)",
+        "born": "1750-03-30",
+        "died": "1836-09-21",
+        "musicbrainzArtistId": "8559b6be-dc18-4df1-9a20-7e84487f4013",
+        "musicbrainz": "https://musicbrainz.org/artist/8559b6be-dc18-4df1-9a20-7e84487f4013",
+        "wikidataId": "Q563098",
+        "wikidata": "https://www.wikidata.org/wiki/Q563098",
+        "wikipedia": "https://en.wikipedia.org/wiki/John_Stafford_Smith"
+      }
+    ],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "The Star‐Spangled Banner",
+        "artist": "Ween",
+        "url": "https://open.spotify.com/track/48A1KZNUa6F42xAkRwreih",
+        "musicbrainzRecordingId": "5ddc2674-9005-4c9d-98c0-a00e46d350b6",
+        "musicbrainz": "https://musicbrainz.org/recording/5ddc2674-9005-4c9d-98c0-a00e46d350b6"
+      },
+      {
+        "service": "Apple Music",
+        "title": "The Star‐Spangled Banner",
+        "artist": "Ween",
+        "url": "https://music.apple.com/gb/song/6802914431",
+        "musicbrainzRecordingId": "5ddc2674-9005-4c9d-98c0-a00e46d350b6",
+        "musicbrainz": "https://musicbrainz.org/recording/5ddc2674-9005-4c9d-98c0-a00e46d350b6"
+      }
+    ]
+  },
+  "79": {
+    "work": {
+      "musicbrainzWorkId": "a91d2ae7-6b0d-452e-ad28-173ea1560b74",
+      "musicbrainz": "https://musicbrainz.org/work/a91d2ae7-6b0d-452e-ad28-173ea1560b74",
+      "wikidataId": "Q118018",
+      "wikidata": "https://www.wikidata.org/wiki/Q118018",
+      "wikipedia": "https://en.wikipedia.org/wiki/La_Cucaracha"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "La cucaracha",
+        "artist": "Grupo Nacional",
+        "url": "https://music.youtube.com/watch?v=cCXMIADBTEU",
+        "musicbrainzRecordingId": "8a9d4af1-4546-4f6c-83a9-67283b162aad",
+        "musicbrainz": "https://musicbrainz.org/recording/8a9d4af1-4546-4f6c-83a9-67283b162aad"
+      },
+      {
+        "service": "Spotify",
+        "title": "La cucaracha",
+        "artist": "Grupo Nacional",
+        "url": "https://open.spotify.com/track/65orjcB46ixRKxI2xUgVRd",
+        "musicbrainzRecordingId": "8a9d4af1-4546-4f6c-83a9-67283b162aad",
+        "musicbrainz": "https://musicbrainz.org/recording/8a9d4af1-4546-4f6c-83a9-67283b162aad"
+      },
+      {
+        "service": "Apple Music",
+        "title": "La cucaracha",
+        "artist": "Grupo Nacional",
+        "url": "https://music.apple.com/gb/song/1444639639",
+        "musicbrainzRecordingId": "8a9d4af1-4546-4f6c-83a9-67283b162aad",
+        "musicbrainz": "https://musicbrainz.org/recording/8a9d4af1-4546-4f6c-83a9-67283b162aad"
+      }
+    ]
+  },
+  "80": {
+    "work": {
+      "musicbrainzWorkId": "87e0dbaa-e5ac-4849-a3fc-44a3d6671f0a",
+      "musicbrainz": "https://musicbrainz.org/work/87e0dbaa-e5ac-4849-a3fc-44a3d6671f0a",
+      "wikidataId": "Q131718",
+      "wikidata": "https://www.wikidata.org/wiki/Q131718",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hava_Nagila"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Hava Nagila",
+        "artist": "Sovu Ba'machol",
+        "url": "https://open.spotify.com/track/5OGcxpjh5P26aqCVNJVHW3",
+        "musicbrainzRecordingId": "32bf3c54-9729-4ae3-9a9d-ce6beecd4c80",
+        "musicbrainz": "https://musicbrainz.org/recording/32bf3c54-9729-4ae3-9a9d-ce6beecd4c80"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Hava Nagila",
+        "artist": "Sovu Ba'machol",
+        "url": "https://music.apple.com/gb/song/1261891211",
+        "musicbrainzRecordingId": "32bf3c54-9729-4ae3-9a9d-ce6beecd4c80",
+        "musicbrainz": "https://musicbrainz.org/recording/32bf3c54-9729-4ae3-9a9d-ce6beecd4c80"
+      }
+    ]
+  },
+  "81": {
+    "work": {
+      "musicbrainzWorkId": "ef6478b8-3def-4f6d-953a-cee44bbe4e48",
+      "musicbrainz": "https://musicbrainz.org/work/ef6478b8-3def-4f6d-953a-cee44bbe4e48",
+      "wikidataId": "Q2451268",
+      "wikidata": "https://www.wikidata.org/wiki/Q2451268",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sakura_Sakura"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Sakura, Sakura (Japanese traditional)",
+        "artist": "Julian Lloyd Webber, Jayson Mariano Kouchak",
+        "url": "https://www.youtube.com/watch?v=QwDARAwN6Nw",
+        "musicbrainzRecordingId": "196fcd32-01df-4e16-b715-f440389da31f",
+        "musicbrainz": "https://musicbrainz.org/recording/196fcd32-01df-4e16-b715-f440389da31f"
+      },
+      {
+        "service": "Spotify",
+        "title": "Sakura",
+        "artist": "Barry Manilow",
+        "url": "https://open.spotify.com/track/5zhplZvCiSweL2Yt8M6BtT",
+        "musicbrainzRecordingId": "91d39841-e72a-40c0-bcf6-51348644311d",
+        "musicbrainz": "https://musicbrainz.org/recording/91d39841-e72a-40c0-bcf6-51348644311d"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Sakura",
+        "artist": "Barry Manilow",
+        "url": "https://music.apple.com/us/song/1808860267",
+        "musicbrainzRecordingId": "91d39841-e72a-40c0-bcf6-51348644311d",
+        "musicbrainz": "https://musicbrainz.org/recording/91d39841-e72a-40c0-bcf6-51348644311d"
+      }
+    ]
+  },
+  "82": {
+    "work": {
+      "musicbrainzWorkId": "b6a83935-ec6d-3942-bd83-1d3a4af9b5a3",
+      "musicbrainz": "https://musicbrainz.org/work/b6a83935-ec6d-3942-bd83-1d3a4af9b5a3",
+      "wikidataId": "Q991701",
+      "wikidata": "https://www.wikidata.org/wiki/Q991701",
+      "wikipedia": "https://en.wikipedia.org/wiki/Piano_Sonata_No._16_(Mozart)"
+    },
+    "composers": [
+      {
+        "name": "Wolfgang Amadeus Mozart",
+        "description": "Austrian composer of the Classical period (1756–1791)",
+        "born": "1756-01-27",
+        "died": "1791-12-05",
+        "musicbrainzArtistId": "b972f589-fb0e-474e-b64a-803b0364fa75",
+        "musicbrainz": "https://musicbrainz.org/artist/b972f589-fb0e-474e-b64a-803b0364fa75",
+        "wikidataId": "Q254",
+        "wikidata": "https://www.wikidata.org/wiki/Q254",
+        "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Sonaat C-duur, KV 545: I. Allegro",
+        "artist": "Luisa Lõhmus",
+        "url": "https://www.youtube.com/watch?v=8FNgxBJdX-8",
+        "musicbrainzRecordingId": "a946f42e-98ad-4505-96fd-d37d9877caa1",
+        "musicbrainz": "https://musicbrainz.org/recording/a946f42e-98ad-4505-96fd-d37d9877caa1"
+      },
+      {
+        "service": "Spotify",
+        "title": "Piano Sonata no. 16 in C major, K. 545 \"Facile\": I. Allegro",
+        "artist": "Jennifer Lim",
+        "url": "https://open.spotify.com/track/5ue2v6B6wYm0NZqJFaXOQo",
+        "musicbrainzRecordingId": "6fbb3711-e4af-4119-a9a0-8e8570f2195d",
+        "musicbrainz": "https://musicbrainz.org/recording/6fbb3711-e4af-4119-a9a0-8e8570f2195d"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Piano Sonata no. 16 in C major, K. 545 \"Facile\": I. Allegro",
+        "artist": "Jennifer Lim",
+        "url": "https://music.apple.com/us/song/1809293061",
+        "musicbrainzRecordingId": "6fbb3711-e4af-4119-a9a0-8e8570f2195d",
+        "musicbrainz": "https://musicbrainz.org/recording/6fbb3711-e4af-4119-a9a0-8e8570f2195d"
+      }
+    ]
+  },
+  "83": {
+    "work": {
+      "musicbrainzWorkId": "376e6064-9b87-4bdd-b906-ee5f4a94833b",
+      "musicbrainz": "https://musicbrainz.org/work/376e6064-9b87-4bdd-b906-ee5f4a94833b",
+      "wikidataId": "Q642537",
+      "wikidata": "https://www.wikidata.org/wiki/Q642537",
+      "wikipedia": "https://en.wikipedia.org/wiki/Korobeiniki"
+    },
+    "composers": [],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Коробейники on eight floppy drives",
+        "artist": "MrSolidSnake745",
+        "url": "https://www.youtube.com/watch?v=fE5AcQsmcbg",
+        "musicbrainzRecordingId": "de369569-914b-4a25-8441-3fc88ee685bc",
+        "musicbrainz": "https://musicbrainz.org/recording/de369569-914b-4a25-8441-3fc88ee685bc"
+      }
+    ]
+  },
+  "84": {
+    "work": {
+      "musicbrainzWorkId": "735d5be0-5fd4-391e-9141-891af8483e74",
+      "musicbrainz": "https://musicbrainz.org/work/735d5be0-5fd4-391e-9141-891af8483e74",
+      "wikidataId": "Q4376908",
+      "wikidata": "https://www.wikidata.org/wiki/Q4376908",
+      "wikipedia": "https://en.wikipedia.org/wiki/Prelude_and_Fugue_in_C_major,_BWV_846"
+    },
+    "composers": [
+      {
+        "name": "Johann Sebastian Bach",
+        "description": "German composer (1685–1750)",
+        "born": "1685-03-21",
+        "died": "1750-07-28",
+        "musicbrainzArtistId": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+        "musicbrainz": "https://musicbrainz.org/artist/24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+        "wikidataId": "Q1339",
+        "wikidata": "https://www.wikidata.org/wiki/Q1339",
+        "wikipedia": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach"
+      }
+    ],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Das Wohltemperierte Klavier: Book 1, BWV 846-869: Prelude in C major BWV 846",
+        "artist": "Vladimir Ashkenazy",
+        "url": "https://open.spotify.com/track/65dG7hwowZpBaHk3pTliYk",
+        "musicbrainzRecordingId": "fa5a1d55-1806-41b7-a86a-1d7a1055c380",
+        "musicbrainz": "https://musicbrainz.org/recording/fa5a1d55-1806-41b7-a86a-1d7a1055c380"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Das Wohltemperierte Klavier: Book 1, BWV 846-869: Prelude in C major BWV 846",
+        "artist": "Vladimir Ashkenazy",
+        "url": "https://music.apple.com/us/song/1452417746",
+        "musicbrainzRecordingId": "fa5a1d55-1806-41b7-a86a-1d7a1055c380",
+        "musicbrainz": "https://musicbrainz.org/recording/fa5a1d55-1806-41b7-a86a-1d7a1055c380"
+      }
+    ]
+  },
+  "85": {
+    "work": {
+      "musicbrainzWorkId": "937398a2-d307-3ccd-a390-78d1b73c6457",
+      "musicbrainz": "https://musicbrainz.org/work/937398a2-d307-3ccd-a390-78d1b73c6457",
+      "wikidataId": "Q6046246",
+      "wikidata": "https://www.wikidata.org/wiki/Q6046246",
+      "wikipedia": "https://en.wikipedia.org/wiki/William_Tell_Overture"
+    },
+    "composers": [
+      {
+        "name": "Gioachino Rossini",
+        "description": "Italian opera composer (1792–1868)",
+        "born": "1792-02-29",
+        "died": "1868-11-13",
+        "musicbrainzArtistId": "846be3c9-5f94-46ab-97b9-531335dd3658",
+        "musicbrainz": "https://musicbrainz.org/artist/846be3c9-5f94-46ab-97b9-531335dd3658",
+        "wikidataId": "Q9726",
+        "wikidata": "https://www.wikidata.org/wiki/Q9726",
+        "wikipedia": "https://en.wikipedia.org/wiki/Gioachino_Rossini"
+      }
+    ],
+    "examples": []
+  },
+  "86": {
+    "work": {
+      "musicbrainzWorkId": "6aabde58-948e-3120-a9a3-f43257f04b81",
+      "musicbrainz": "https://musicbrainz.org/work/6aabde58-948e-3120-a9a3-f43257f04b81",
+      "wikidataId": "Q956115",
+      "wikidata": "https://www.wikidata.org/wiki/Q956115",
+      "wikipedia": "https://en.wikipedia.org/wiki/In_the_Hall_of_the_Mountain_King"
+    },
+    "composers": [
+      {
+        "name": "Edvard Grieg",
+        "description": "Norwegian composer and pianist (1843–1907)",
+        "born": "1843-06-15",
+        "died": "1907-09-04",
+        "musicbrainzArtistId": "013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+        "musicbrainz": "https://musicbrainz.org/artist/013c8e5b-d72a-4cd3-8dee-6c64d6125823",
+        "wikidataId": "Q80621",
+        "wikidata": "https://www.wikidata.org/wiki/Q80621",
+        "wikipedia": "https://en.wikipedia.org/wiki/Edvard_Grieg"
+      }
+    ],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "In the Hall of the Mountain King",
+        "artist": "Trent Reznor and Atticus Ross",
+        "url": "https://open.spotify.com/track/0GO1QWs0YvDmmoTHUqitvf",
+        "musicbrainzRecordingId": "265ce1bf-5928-449a-a30c-88ec7866da2d",
+        "musicbrainz": "https://musicbrainz.org/recording/265ce1bf-5928-449a-a30c-88ec7866da2d"
+      },
+      {
+        "service": "Apple Music",
+        "title": "In the Hall of the Mountain King",
+        "artist": "Trent Reznor and Atticus Ross",
+        "url": "https://music.apple.com/gb/song/395740962",
+        "musicbrainzRecordingId": "265ce1bf-5928-449a-a30c-88ec7866da2d",
+        "musicbrainz": "https://musicbrainz.org/recording/265ce1bf-5928-449a-a30c-88ec7866da2d"
+      }
+    ]
+  },
+  "87": {
+    "work": {
+      "musicbrainzWorkId": "b6f9ecc3-24d1-38ed-b8a0-091f7cd0c6b2",
+      "musicbrainz": "https://musicbrainz.org/work/b6f9ecc3-24d1-38ed-b8a0-091f7cd0c6b2",
+      "wikidataId": "Q188709",
+      "wikidata": "https://www.wikidata.org/wiki/Q188709",
+      "wikipedia": "https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)"
+    },
+    "composers": [
+      {
+        "name": "Ludwig van Beethoven",
+        "description": "German composer (1770-1827)",
+        "born": "1770-12-16",
+        "died": "1827-03-26",
+        "musicbrainzArtistId": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+        "musicbrainz": "https://musicbrainz.org/artist/1f9df192-a621-4f54-8850-2c5373b7eac9",
+        "wikidataId": "Q255",
+        "wikidata": "https://www.wikidata.org/wiki/Q255",
+        "wikipedia": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+      }
+    ],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Symphony no. 5 in C minor, op. 67: I. Allegro con brio",
+        "artist": "Ankara Gençlik Senfoni Orkestrası, Barış Demirezer",
+        "url": "https://open.spotify.com/track/37VrZWRLVmQQbw5Unlgnvd",
+        "musicbrainzRecordingId": "906147fc-fa6a-4247-8ae3-9bf62bb3c586",
+        "musicbrainz": "https://musicbrainz.org/recording/906147fc-fa6a-4247-8ae3-9bf62bb3c586"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Symphony no. 5 in C minor, op. 67: I. Allegro con brio",
+        "artist": "Philharmonia Orchestra, Herbert von Karajan",
+        "url": "https://music.apple.com/gb/song/1859386947",
+        "musicbrainzRecordingId": "b8d43eb6-596c-44be-a970-7da71393f965",
+        "musicbrainz": "https://musicbrainz.org/recording/b8d43eb6-596c-44be-a970-7da71393f965"
+      }
+    ]
+  },
+  "88": {
+    "work": {
+      "musicbrainzWorkId": "8596e5aa-85e1-4f76-907f-ea02aee39ea3",
+      "musicbrainz": "https://musicbrainz.org/work/8596e5aa-85e1-4f76-907f-ea02aee39ea3",
+      "wikidataId": "Q11985",
+      "wikidata": "https://www.wikidata.org/wiki/Q11985",
+      "wikipedia": "https://en.wikipedia.org/wiki/Symphony_No._9_(Dvo%C5%99%C3%A1k)"
+    },
+    "composers": [
+      {
+        "name": "Antonín Dvořák",
+        "description": "Czech composer (1841–1904)",
+        "born": "1841-09-08",
+        "died": "1904-05-01",
+        "musicbrainzArtistId": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+        "musicbrainz": "https://musicbrainz.org/artist/819eaeb2-8dd8-48a5-ad07-0bcd137985ef",
+        "wikidataId": "Q7298",
+        "wikidata": "https://www.wikidata.org/wiki/Q7298",
+        "wikipedia": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Sümfoonia nr. 9 e-moll, op. 95 „Uuest maailmast”: II. Largo",
+        "artist": "EMTA sümfooniaorkester, Paul Mägi",
+        "url": "https://www.youtube.com/watch?v=n3Xq3FI5i-g",
+        "musicbrainzRecordingId": "16817971-17e8-4242-ba74-2394aef42163",
+        "musicbrainz": "https://musicbrainz.org/recording/16817971-17e8-4242-ba74-2394aef42163"
+      },
+      {
+        "service": "Spotify",
+        "title": "Symphony no. 9 in E minor, op. 95, B. 178 “From the New World”: II. Largo",
+        "artist": "Czech Philharmonic, Semyon Bychkov",
+        "url": "https://open.spotify.com/track/6CFVfykyFZta6hHTaIg9E2",
+        "musicbrainzRecordingId": "b414e997-fa02-4268-84a4-90d5769fbd3e",
+        "musicbrainz": "https://musicbrainz.org/recording/b414e997-fa02-4268-84a4-90d5769fbd3e"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Symphony no. 9 in E minor, op. 95, B. 178 “From the New World”: II. Largo",
+        "artist": "Czech Philharmonic, Semyon Bychkov",
+        "url": "https://music.apple.com/gb/song/1756997687",
+        "musicbrainzRecordingId": "b414e997-fa02-4268-84a4-90d5769fbd3e",
+        "musicbrainz": "https://musicbrainz.org/recording/b414e997-fa02-4268-84a4-90d5769fbd3e"
+      }
+    ]
+  },
+  "89": {
+    "work": {
+      "musicbrainzWorkId": "d5df21bd-ddc9-30d3-82c6-e0e5813d62cf",
+      "musicbrainz": "https://musicbrainz.org/work/d5df21bd-ddc9-30d3-82c6-e0e5813d62cf",
+      "wikidataId": "Q12025",
+      "wikidata": "https://www.wikidata.org/wiki/Q12025",
+      "wikipedia": "https://en.wikipedia.org/wiki/Eine_kleine_Nachtmusik"
+    },
+    "composers": [
+      {
+        "name": "Wolfgang Amadeus Mozart",
+        "description": "Austrian composer of the Classical period (1756–1791)",
+        "born": "1756-01-27",
+        "died": "1791-12-05",
+        "musicbrainzArtistId": "b972f589-fb0e-474e-b64a-803b0364fa75",
+        "musicbrainz": "https://musicbrainz.org/artist/b972f589-fb0e-474e-b64a-803b0364fa75",
+        "wikidataId": "Q254",
+        "wikidata": "https://www.wikidata.org/wiki/Q254",
+        "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+      }
+    ],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Serenade Nr. 13 für Streicher G-dur, KV 525 “Eine kleine Nachtmusik”: I. Allegro",
+        "artist": "Berliner Philharmoniker, Herbert von Karajan",
+        "url": "https://open.spotify.com/track/0mtg5He1fLZJzAbdeBovTe",
+        "musicbrainzRecordingId": "cb095218-8617-4187-a79b-67f06b488eb2",
+        "musicbrainz": "https://musicbrainz.org/recording/cb095218-8617-4187-a79b-67f06b488eb2"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Serenade Nr. 13 für Streicher G-dur, KV 525 “Eine kleine Nachtmusik”: I. Allegro",
+        "artist": "Berliner Philharmoniker, Herbert von Karajan",
+        "url": "https://music.apple.com/gb/song/1859386717",
+        "musicbrainzRecordingId": "cb095218-8617-4187-a79b-67f06b488eb2",
+        "musicbrainz": "https://musicbrainz.org/recording/cb095218-8617-4187-a79b-67f06b488eb2"
+      }
+    ]
+  },
+  "90": {
+    "work": {
+      "musicbrainzWorkId": "4bd80e7d-588e-370c-bba2-23e754d186c0",
+      "musicbrainz": "https://musicbrainz.org/work/4bd80e7d-588e-370c-bba2-23e754d186c0",
+      "wikidataId": "Q333280",
+      "wikidata": "https://www.wikidata.org/wiki/Q333280",
+      "wikipedia": "https://en.wikipedia.org/wiki/Minuets_in_G_major_and_G_minor"
+    },
+    "composers": [
+      {
+        "name": "Christian Petzold",
+        "description": "German composer and organist",
+        "born": "1677",
+        "died": "1733-06-02",
+        "musicbrainzArtistId": "435c4a1f-7e51-4279-98bd-5cbcf01c8526",
+        "musicbrainz": "https://musicbrainz.org/artist/435c4a1f-7e51-4279-98bd-5cbcf01c8526",
+        "wikidataId": "Q537804",
+        "wikidata": "https://www.wikidata.org/wiki/Q537804",
+        "wikipedia": "https://en.wikipedia.org/wiki/Christian_Petzold_(composer)"
+      }
+    ],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Anna Magdalena's Notebook: Menuet in G major, BWV Anh 114",
+        "artist": "János Sebestyén",
+        "url": "https://open.spotify.com/track/62CN1hWMMR8JoPvNy0C1uM",
+        "musicbrainzRecordingId": "74ddc793-af0d-43fb-93af-7059bf20b084",
+        "musicbrainz": "https://musicbrainz.org/recording/74ddc793-af0d-43fb-93af-7059bf20b084"
+      }
+    ]
+  },
+  "91": {
+    "work": {
+      "musicbrainzWorkId": "e31c17fc-01e4-3cbd-986d-0b867120dfdc",
+      "musicbrainz": "https://musicbrainz.org/work/e31c17fc-01e4-3cbd-986d-0b867120dfdc",
+      "wikidataId": "Q333280",
+      "wikidata": "https://www.wikidata.org/wiki/Q333280",
+      "wikipedia": "https://en.wikipedia.org/wiki/Minuets_in_G_major_and_G_minor"
+    },
+    "composers": [
+      {
+        "name": "Christian Petzold",
+        "description": "German composer and organist",
+        "born": "1677",
+        "died": "1733-06-02",
+        "musicbrainzArtistId": "435c4a1f-7e51-4279-98bd-5cbcf01c8526",
+        "musicbrainz": "https://musicbrainz.org/artist/435c4a1f-7e51-4279-98bd-5cbcf01c8526",
+        "wikidataId": "Q537804",
+        "wikidata": "https://www.wikidata.org/wiki/Q537804",
+        "wikipedia": "https://en.wikipedia.org/wiki/Christian_Petzold_(composer)"
+      }
+    ],
+    "examples": []
+  },
+  "92": {
+    "work": {
+      "musicbrainzWorkId": "5a75bea9-985d-4267-9a0a-2ace57e20716",
+      "musicbrainz": "https://musicbrainz.org/work/5a75bea9-985d-4267-9a0a-2ace57e20716",
+      "wikidataId": "Q1476098",
+      "wikidata": "https://www.wikidata.org/wiki/Q1476098",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bridal_Chorus"
+    },
+    "composers": [
+      {
+        "name": "Richard Wagner",
+        "description": "German composer (1813–1883)",
+        "born": "1813-05-22",
+        "died": "1883-02-13",
+        "musicbrainzArtistId": "eefd7c1e-abcf-4ccc-ba60-0fd435c9061f",
+        "musicbrainz": "https://musicbrainz.org/artist/eefd7c1e-abcf-4ccc-ba60-0fd435c9061f",
+        "wikidataId": "Q1511",
+        "wikidata": "https://www.wikidata.org/wiki/Q1511",
+        "wikipedia": "https://en.wikipedia.org/wiki/Richard_Wagner"
+      }
+    ],
+    "examples": []
+  },
+  "93": {
+    "work": {
+      "musicbrainzWorkId": "be06dc55-8bb6-4c6d-9bd7-c4444fbcf89c",
+      "musicbrainz": "https://musicbrainz.org/work/be06dc55-8bb6-4c6d-9bd7-c4444fbcf89c",
+      "wikidataId": "Q2635267",
+      "wikidata": "https://www.wikidata.org/wiki/Q2635267",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wedding_March_(Mendelssohn)"
+    },
+    "composers": [
+      {
+        "name": "Felix Mendelssohn",
+        "description": "German composer, pianist, organist and conductor of Jewish descent (1809-1847)",
+        "born": "1809-02-03",
+        "died": "1847-11-04",
+        "musicbrainzArtistId": "0e85eb79-1c05-44ba-827c-7b259a3d941a",
+        "musicbrainz": "https://musicbrainz.org/artist/0e85eb79-1c05-44ba-827c-7b259a3d941a",
+        "wikidataId": "Q46096",
+        "wikidata": "https://www.wikidata.org/wiki/Q46096",
+        "wikipedia": "https://en.wikipedia.org/wiki/Felix_Mendelssohn"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Hochzeitsmarsch",
+        "artist": "Orchester des Musikgymnasiums Belvedere, Joan Pagès Valls",
+        "url": "https://www.youtube.com/watch?v=fRgOCVarf0c",
+        "musicbrainzRecordingId": "e1533087-ac52-46cb-bb67-88aa23ca1f5f",
+        "musicbrainz": "https://musicbrainz.org/recording/e1533087-ac52-46cb-bb67-88aa23ca1f5f"
+      },
+      {
+        "service": "Spotify",
+        "title": "Wedding March, op. 61, no. 9 (From “A Mid Summers Night’s Dream”)",
+        "artist": "Camerata Academica, Alexander von Pitamic",
+        "url": "https://open.spotify.com/track/4RYRJrvd6Tt1Vn2726fgj4",
+        "musicbrainzRecordingId": "06f1f7b6-7cc8-45b2-84b3-1f92fd154091",
+        "musicbrainz": "https://musicbrainz.org/recording/06f1f7b6-7cc8-45b2-84b3-1f92fd154091"
+      }
+    ]
+  },
+  "94": {
+    "work": {
+      "musicbrainzWorkId": "3f62d0d8-8ccd-31ab-bfca-768a1ae5708d",
+      "musicbrainz": "https://musicbrainz.org/work/3f62d0d8-8ccd-31ab-bfca-768a1ae5708d",
+      "wikidataId": "Q12016",
+      "wikidata": "https://www.wikidata.org/wiki/Q12016",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)"
+    },
+    "composers": [
+      {
+        "name": "Antonio Vivaldi",
+        "description": "Italian composer and violinist (1678–1741)",
+        "born": "1678-03-04",
+        "died": "1741-07-28",
+        "musicbrainzArtistId": "ad79836d-9849-44df-8789-180bbc823f3c",
+        "musicbrainz": "https://musicbrainz.org/artist/ad79836d-9849-44df-8789-180bbc823f3c",
+        "wikidataId": "Q1340",
+        "wikidata": "https://www.wikidata.org/wiki/Q1340",
+        "wikipedia": "https://en.wikipedia.org/wiki/Antonio_Vivaldi"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Violin Concerto in E major “The Four Seasons: Spring”, op. 8 no. 1: I. Allegro",
+        "artist": "Anne‐Sophie Mutter, Wiener Philharmoniker, Herbert von Karajan",
+        "url": "https://www.youtube.com/watch?v=nWmyIWwRI8g",
+        "musicbrainzRecordingId": "3a9d2b03-8d23-4b1e-a6ae-3ad79c45f21e",
+        "musicbrainz": "https://musicbrainz.org/recording/3a9d2b03-8d23-4b1e-a6ae-3ad79c45f21e"
+      },
+      {
+        "service": "Spotify",
+        "title": "Violin Concerto in E major “The Four Seasons: Spring”, op. 8 no. 1: I. Allegro",
+        "artist": "Anne‐Sophie Mutter, Wiener Philharmoniker, Herbert von Karajan",
+        "url": "https://open.spotify.com/track/01jzf4G6nhhTX6aigYfUul",
+        "musicbrainzRecordingId": "3a9d2b03-8d23-4b1e-a6ae-3ad79c45f21e",
+        "musicbrainz": "https://musicbrainz.org/recording/3a9d2b03-8d23-4b1e-a6ae-3ad79c45f21e"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Violin Concerto in E major “The Four Seasons: Spring”, op. 8 no. 1: I. Allegro",
+        "artist": "Anne‐Sophie Mutter, Wiener Philharmoniker, Herbert von Karajan",
+        "url": "https://music.apple.com/gb/song/1859387183",
+        "musicbrainzRecordingId": "3a9d2b03-8d23-4b1e-a6ae-3ad79c45f21e",
+        "musicbrainz": "https://musicbrainz.org/recording/3a9d2b03-8d23-4b1e-a6ae-3ad79c45f21e"
+      }
+    ]
+  },
+  "95": {
+    "work": {
+      "musicbrainzWorkId": "1046e977-7e41-38e0-a817-fc183a51d961",
+      "musicbrainz": "https://musicbrainz.org/work/1046e977-7e41-38e0-a817-fc183a51d961",
+      "wikidataId": "Q908534",
+      "wikidata": "https://www.wikidata.org/wiki/Q908534",
+      "wikipedia": "https://en.wikipedia.org/wiki/Piano_Sonata_No._11_(Mozart)"
+    },
+    "composers": [
+      {
+        "name": "Wolfgang Amadeus Mozart",
+        "description": "Austrian composer of the Classical period (1756–1791)",
+        "born": "1756-01-27",
+        "died": "1791-12-05",
+        "musicbrainzArtistId": "b972f589-fb0e-474e-b64a-803b0364fa75",
+        "musicbrainz": "https://musicbrainz.org/artist/b972f589-fb0e-474e-b64a-803b0364fa75",
+        "wikidataId": "Q254",
+        "wikidata": "https://www.wikidata.org/wiki/Q254",
+        "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+      }
+    ],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Piano Sonata no. 11 in A major, K. 331 \"Alla turca\": I. Tema con variazione",
+        "artist": "Jennifer Lim",
+        "url": "https://open.spotify.com/track/3wJ5YdUok3eo8fmuhvokUz",
+        "musicbrainzRecordingId": "249a1874-098a-4fa9-a5a2-824e4569f836",
+        "musicbrainz": "https://musicbrainz.org/recording/249a1874-098a-4fa9-a5a2-824e4569f836"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Piano Sonata no. 11 in A major, K. 331 \"Alla turca\": I. Tema con variazione",
+        "artist": "Jennifer Lim",
+        "url": "https://music.apple.com/us/song/1809293073",
+        "musicbrainzRecordingId": "249a1874-098a-4fa9-a5a2-824e4569f836",
+        "musicbrainz": "https://musicbrainz.org/recording/249a1874-098a-4fa9-a5a2-824e4569f836"
+      }
+    ]
+  },
+  "96": {
+    "work": {
+      "musicbrainzWorkId": "05ad4550-a38e-3cda-972c-900b3d335724",
+      "musicbrainz": "https://musicbrainz.org/work/05ad4550-a38e-3cda-972c-900b3d335724",
+      "wikidataId": "Q692648",
+      "wikidata": "https://www.wikidata.org/wiki/Q692648",
+      "wikipedia": "https://en.wikipedia.org/wiki/Habanera_(aria)"
+    },
+    "composers": [
+      {
+        "name": "Georges Bizet",
+        "description": "French composer (1838–1875)",
+        "born": "1838-10-25",
+        "died": "1875-06-03",
+        "musicbrainzArtistId": "9bd20e6a-b41d-4983-a5b6-c0ff849fa235",
+        "musicbrainz": "https://musicbrainz.org/artist/9bd20e6a-b41d-4983-a5b6-c0ff849fa235",
+        "wikidataId": "Q56158",
+        "wikidata": "https://www.wikidata.org/wiki/Q56158",
+        "wikipedia": "https://en.wikipedia.org/wiki/Georges_Bizet"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Carmen: Habanera",
+        "artist": "Maria Callas, NDR Elbphilharmonie Orchester, Georges Prêtre",
+        "url": "https://www.youtube.com/watch?v=NDZa89LHKds",
+        "musicbrainzRecordingId": "fa745bf6-95b6-480a-b668-259dc04b50fd",
+        "musicbrainz": "https://musicbrainz.org/recording/fa745bf6-95b6-480a-b668-259dc04b50fd"
+      },
+      {
+        "service": "Spotify",
+        "title": "Carmen : Acte I. « L'amour est un oiseau rebelle »",
+        "artist": "Patrick Criswell, John McCarthy, Ambrosian Singers, Teresa Berganza, George Watson’s College Boys’ Chorus, London Symphony Orchestra, Claudio Abbado",
+        "url": "https://open.spotify.com/track/3FHiLDJkV3FfQhgaeYCDPc",
+        "musicbrainzRecordingId": "3a07b84a-d58d-49d8-8b12-bf6b1b36174f",
+        "musicbrainz": "https://musicbrainz.org/recording/3a07b84a-d58d-49d8-8b12-bf6b1b36174f"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Carmen : Acte I. No. 5. Habanera « L’amour est un oiseau rebelle » (Carmen, Cigarières, Jeunes gens, Dragons)",
+        "artist": "Angela Gheorghiu, Les Éléments, Orchestre national du Capitole de Toulouse, Michel Plasson",
+        "url": "https://music.apple.com/us/song/693830712",
+        "musicbrainzRecordingId": "21697390-cdf5-4b7f-aa47-1b0ac8388865",
+        "musicbrainz": "https://musicbrainz.org/recording/21697390-cdf5-4b7f-aa47-1b0ac8388865"
+      }
+    ]
+  },
+  "97": {
+    "work": {
+      "musicbrainzWorkId": "892625c7-8e72-3e98-823b-123dada6109c",
+      "musicbrainz": "https://musicbrainz.org/work/892625c7-8e72-3e98-823b-123dada6109c",
+      "wikidataId": "Q908534",
+      "wikidata": "https://www.wikidata.org/wiki/Q908534",
+      "wikipedia": "https://en.wikipedia.org/wiki/Piano_Sonata_No._11_(Mozart)"
+    },
+    "composers": [
+      {
+        "name": "Wolfgang Amadeus Mozart",
+        "description": "Austrian composer of the Classical period (1756–1791)",
+        "born": "1756-01-27",
+        "died": "1791-12-05",
+        "musicbrainzArtistId": "b972f589-fb0e-474e-b64a-803b0364fa75",
+        "musicbrainz": "https://musicbrainz.org/artist/b972f589-fb0e-474e-b64a-803b0364fa75",
+        "wikidataId": "Q254",
+        "wikidata": "https://www.wikidata.org/wiki/Q254",
+        "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+      }
+    ],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Sonata for Piano No. 11 in A major, K. 300i/331 \"Alla Turca\": III. Rondo alla Turca. Allegretto",
+        "artist": "Peter Schmalfuss",
+        "url": "https://open.spotify.com/track/4GhzLiuLfmLsuyJAl19eXc",
+        "musicbrainzRecordingId": "0b092270-0c29-4aae-956a-35c573b5c066",
+        "musicbrainz": "https://musicbrainz.org/recording/0b092270-0c29-4aae-956a-35c573b5c066"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Sonata in A major, K. 331: III. Rondo alla Turca. Allegretto",
+        "artist": "Jenő Jandó",
+        "url": "https://music.apple.com/gb/song/475517103",
+        "musicbrainzRecordingId": "6ab6720c-8360-4254-8ef9-9900145ba8e2",
+        "musicbrainz": "https://musicbrainz.org/recording/6ab6720c-8360-4254-8ef9-9900145ba8e2"
+      }
+    ]
+  },
+  "98": {
+    "work": {
+      "musicbrainzWorkId": "70729fa3-654b-4a0b-85ec-5c0ba3b3fb80",
+      "musicbrainz": "https://musicbrainz.org/work/70729fa3-654b-4a0b-85ec-5c0ba3b3fb80",
+      "wikidataId": "Q231390",
+      "wikidata": "https://www.wikidata.org/wiki/Q231390",
+      "wikipedia": "https://en.wikipedia.org/wiki/Symphony_No._40_(Mozart)"
+    },
+    "composers": [
+      {
+        "name": "Wolfgang Amadeus Mozart",
+        "description": "Austrian composer of the Classical period (1756–1791)",
+        "born": "1756-01-27",
+        "died": "1791-12-05",
+        "musicbrainzArtistId": "b972f589-fb0e-474e-b64a-803b0364fa75",
+        "musicbrainz": "https://musicbrainz.org/artist/b972f589-fb0e-474e-b64a-803b0364fa75",
+        "wikidataId": "Q254",
+        "wikidata": "https://www.wikidata.org/wiki/Q254",
+        "wikipedia": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Symphony no. 40 in G minor, K. 550: I. Molto allegro",
+        "artist": "Det Norske Kammerorkester",
+        "url": "https://www.youtube.com/watch?v=NxV9VytEm9c",
+        "musicbrainzRecordingId": "4372b701-4242-4bec-b474-c2e673e73ddc",
+        "musicbrainz": "https://musicbrainz.org/recording/4372b701-4242-4bec-b474-c2e673e73ddc"
+      },
+      {
+        "service": "Spotify",
+        "title": "Symphony no. 40 in G minor with clarinets, K. 550: I. Allegro molto",
+        "artist": "Berliner Philharmoniker, Herbert von Karajan",
+        "url": "https://open.spotify.com/track/0NxCM5csIKBJQU9Ux9Ja9Z",
+        "musicbrainzRecordingId": "39fba6b4-8999-4ad3-9687-16c59cf93652",
+        "musicbrainz": "https://musicbrainz.org/recording/39fba6b4-8999-4ad3-9687-16c59cf93652"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Symphony no. 40 in G minor with clarinets, K. 550: I. Allegro molto",
+        "artist": "Berliner Philharmoniker, Herbert von Karajan",
+        "url": "https://music.apple.com/gb/song/1859386714",
+        "musicbrainzRecordingId": "39fba6b4-8999-4ad3-9687-16c59cf93652",
+        "musicbrainz": "https://musicbrainz.org/recording/39fba6b4-8999-4ad3-9687-16c59cf93652"
+      }
+    ]
+  },
+  "99": {
+    "work": {
+      "musicbrainzWorkId": "3fa14686-8507-4f63-bf17-1b5f1f1a0088",
+      "musicbrainz": "https://musicbrainz.org/work/3fa14686-8507-4f63-bf17-1b5f1f1a0088",
+      "wikidataId": "Q689519",
+      "wikidata": "https://www.wikidata.org/wiki/Q689519",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pachelbel's_Canon"
+    },
+    "composers": [
+      {
+        "name": "Johann Pachelbel",
+        "description": "German composer, organist and teacher",
+        "born": "1653-09-01",
+        "died": "1706-03-03",
+        "musicbrainzArtistId": "2251b277-2dfb-4cf1-83f3-27e29f902440",
+        "musicbrainz": "https://musicbrainz.org/artist/2251b277-2dfb-4cf1-83f3-27e29f902440",
+        "wikidataId": "Q76485",
+        "wikidata": "https://www.wikidata.org/wiki/Q76485",
+        "wikipedia": "https://en.wikipedia.org/wiki/Johann_Pachelbel"
+      }
+    ],
+    "examples": [
+      {
+        "service": "YouTube",
+        "title": "Pachelbel Canon in D Major - Johann Pachelbel - Canon and Gigue for Three Violins and Basso Continuo in D major",
+        "artist": "Voices of Music",
+        "url": "https://www.youtube.com/watch?v=DWC3fcQYTmo",
+        "musicbrainzRecordingId": "3b68d9a9-51e1-4014-a960-ac5386ac2c64",
+        "musicbrainz": "https://musicbrainz.org/recording/3b68d9a9-51e1-4014-a960-ac5386ac2c64"
+      },
+      {
+        "service": "Spotify",
+        "title": "Canon in D",
+        "artist": "Orchestre de chambre Jean‐François Paillard, Jean‐François Paillard",
+        "url": "https://open.spotify.com/track/0NAZk4tev38aggzECb4Y93",
+        "musicbrainzRecordingId": "8667d017-1b55-4a7e-a5d8-dd384a69a8ee",
+        "musicbrainz": "https://musicbrainz.org/recording/8667d017-1b55-4a7e-a5d8-dd384a69a8ee"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Canon in D (Wedding Violin Cover)",
+        "artist": "Ana Done",
+        "url": "https://music.apple.com/gb/song/1727771662",
+        "musicbrainzRecordingId": "e69eaf21-73e8-4658-979c-26a4f8f91b7f",
+        "musicbrainz": "https://musicbrainz.org/recording/e69eaf21-73e8-4658-979c-26a4f8f91b7f"
+      }
+    ]
+  },
+  "100": {
+    "work": {
+      "musicbrainzWorkId": "aced4197-c0f2-3964-b0b3-d71288bf5b20",
+      "musicbrainz": "https://musicbrainz.org/work/aced4197-c0f2-3964-b0b3-d71288bf5b20",
+      "wikidataId": "Q11980",
+      "wikidata": "https://www.wikidata.org/wiki/Q11980",
+      "wikipedia": "https://en.wikipedia.org/wiki/F%C3%BCr_Elise"
+    },
+    "composers": [
+      {
+        "name": "Ludwig van Beethoven",
+        "description": "German composer (1770-1827)",
+        "born": "1770-12-16",
+        "died": "1827-03-26",
+        "musicbrainzArtistId": "1f9df192-a621-4f54-8850-2c5373b7eac9",
+        "musicbrainz": "https://musicbrainz.org/artist/1f9df192-a621-4f54-8850-2c5373b7eac9",
+        "wikidataId": "Q255",
+        "wikidata": "https://www.wikidata.org/wiki/Q255",
+        "wikipedia": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+      }
+    ],
+    "examples": [
+      {
+        "service": "Spotify",
+        "title": "Für Elise",
+        "artist": "[unknown]",
+        "url": "https://open.spotify.com/track/5Auqx5enmoUDDDRxhJ9je2",
+        "musicbrainzRecordingId": "ce5568c5-42d2-43a8-b318-8a6f257e19d0",
+        "musicbrainz": "https://musicbrainz.org/recording/ce5568c5-42d2-43a8-b318-8a6f257e19d0"
+      },
+      {
+        "service": "Apple Music",
+        "title": "Für Elise",
+        "artist": "[unknown]",
+        "url": "https://music.apple.com/gb/song/322568319",
+        "musicbrainzRecordingId": "ce5568c5-42d2-43a8-b318-8a6f257e19d0",
+        "musicbrainz": "https://musicbrainz.org/recording/ce5568c5-42d2-43a8-b318-8a6f257e19d0"
+      }
+    ]
+  }
+}
