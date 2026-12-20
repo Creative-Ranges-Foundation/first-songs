@@ -1,12 +1,12 @@
 # Score and image licences
 
-## CC0 1.0: 93 scores and 93 images
+## CC0 1.0: 94 scores and 94 images
 
 To the extent possible under law, Creative Ranges Foundation has waived all copyright and related rights in the scores and images listed below under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). You can copy, change, perform and sell them without asking or giving credit. The full text is in [LICENSES/CC0-1.0.txt](LICENSES/CC0-1.0.txt).
 
 This covers each listed MusicXML file and hero image, the series cover (`heroes/cover.png` and `heroes/cover.musicxml`), and the entries for the same songs in `tunes.txt`, `chords.txt`, `expression.txt`, `catalog.csv` and `catalog.json`. It applies to the Foundation's own work, such as the chords, dynamics, phrasing, adaptations and images. It does not license anyone else's rights. The tunes themselves are believed to be in the public domain, but copyright terms differ between countries.
 
-See the [source comparisons](#source-comparisons) for the five scores added in this review.
+See the [source comparisons](#source-comparisons) for the six scores reviewed individually.
 
 - 001 [Hot Cross Buns](musicxml/001-hot-cross-buns.musicxml), [image](heroes/001-hot-cross-buns.png)
 - 002 [Mary Had a Little Lamb](musicxml/002-mary-had-a-little-lamb.musicxml), [image](heroes/003-mary-had-a-little-lamb.png)
@@ -61,6 +61,7 @@ See the [source comparisons](#source-comparisons) for the five scores added in t
 - 055 [The British Grenadiers (opening)](musicxml/055-the-british-grenadiers-opening.musicxml), [image](heroes/055-the-british-grenadiers-opening.png)
 - 056 [Simple Gifts (opening)](musicxml/056-simple-gifts-opening.musicxml), [image](heroes/056-simple-gifts-opening.png)
 - 058 [Swing Low, Sweet Chariot (chorus)](musicxml/058-swing-low-sweet-chariot-chorus.musicxml), [image](heroes/058-swing-low-sweet-chariot-chorus.png)
+- 059 [Michael, Row the Boat Ashore (verse)](musicxml/059-michael-row-the-boat-ashore-verse.musicxml), [image](heroes/059-michael-row-the-boat-ashore-verse.png)
 - 060 [The Holly and the Ivy (opening)](musicxml/060-the-holly-and-the-ivy-opening.musicxml), [image](heroes/060-the-holly-and-the-ivy-opening.png)
 - 061 [Silent Night](musicxml/061-silent-night.musicxml), [image](heroes/061-silent-night.png)
 - 062 [Joy to the World](musicxml/062-joy-to-the-world.musicxml), [image](heroes/062-joy-to-the-world.png)
@@ -107,18 +108,18 @@ See the [source comparisons](#source-comparisons) for the five scores added in t
 - 052 [The Water Is Wide](musicxml/052-the-water-is-wide-opening.musicxml), [image](heroes/052-the-water-is-wide-opening.png): Matches the tune of “O Waly, Waly” in Cecil Sharp, [Folk Songs from Somerset, third series](https://archive.org/details/imslp-songs-from-somerset-sharp-cecil) (1906), no. 66, apart from a few note values that follow the familiar words.
 - 053 [Shenandoah](musicxml/053-shenandoah-opening.musicxml), [image](heroes/053-shenandoah-opening.png): Same pitches as the tune in R. R. Terry, [The Shanty Book, Part I](https://archive.org/details/theshantybookpar20774gut) (1921), except one note in the last phrase. Note values are adapted to 4/4.
 - 056 [Simple Gifts (opening)](musicxml/056-simple-gifts-opening.musicxml), [image](heroes/056-simple-gifts-opening.png): Matches the Shaker tune recorded by Mary Hazzard (shown in [Wikipedia, “Simple Gifts”](https://en.wikipedia.org/wiki/Simple_Gifts)), apart from small changes that fit the familiar words.
+- 059 [Michael, Row the Boat Ashore (verse)](musicxml/059-michael-row-the-boat-ashore-verse.musicxml), [image](heroes/059-michael-row-the-boat-ashore-verse.png): [Slave Songs of the United States, no. 31, p. 23 (1867)](https://upload.wikimedia.org/wikipedia/commons/0/0b/Slave_Songs_of_the_United_States_%28IA_slavesongsunite00allegoog%29.pdf#page=80) contains all 23 pitches in sequence. Reading the melody across the printed voices and transposing from E-flat to C gives `C E G E G A G E G A G` and `E G G E F E D C D E D C`. The study uses 4/4 and adjusts note lengths. [Tony Saletan’s account](https://www.musicanet.org/robokopp/usa/michaelr.htm) describes his later guitar accompaniment and replacement verses. Neither is included in this release.
 - 093 [Wedding March (theme)](musicxml/093-wedding-march-theme.musicxml), [image](heroes/093-wedding-march-theme.png): Bars 1 and 2 match the first violin in [Ein Sommernachtstraum](https://archive.org/details/einsommernachtst00mend) (Breitkopf & Härtel, 1848), no. 9. Bar 3 simplifies the trilled cadence.
 - 094 [Spring (The Four Seasons, opening)](musicxml/094-spring-the-four-seasons-opening.musicxml), [image](heroes/094-spring-the-four-seasons-opening.png): The opening matches the solo violin in the [1725 first edition, reproduced on page 7 by the Library of Congress](https://www.loc.gov/static/programs/national-recording-preservation-board/documents/The-Four-Seasons_Furuya.pdf#page=7). The study plays it an octave lower, keeps the quiet echo and stops before the next phrase.
 
-## Not licensed yet: 8 scores and their images
+## Not licensed yet: 7 scores and their images
 
 These scores and their hero images are not covered by CC0. `100-melodies.zip` includes these scores, so the archive as a whole is not CC0 either.
 
-- 005 [Bee, Bee, Bumblebee](musicxml/005-bee-bee-bumblebee.musicxml), [image](heroes/005-bee-bee-bumblebee.png): No early printed copy of this tune found.
-- 031 [A Tisket, A Tasket](musicxml/031-a-tisket-a-tasket.musicxml), [image](heroes/035-a-tisket-a-tasket.png): The rhyme dates from 1879, but this form of the tune has not been traced to an early printing. A well-known version dates from 1938.
-- 032 [The Wheels on the Bus (opening)](musicxml/032-the-wheels-on-the-bus-opening.musicxml), [image](heroes/015-the-wheels-on-the-bus-opening.png): The words were first published in 1937 without a tune. The source of this tune has not been traced.
-- 033 [Itsy Bitsy Spider](musicxml/033-itsy-bitsy-spider.musicxml), [image](heroes/036-itsy-bitsy-spider.png): The words were printed in 1910. This form of the tune has not been traced to a printing before 1948.
-- 046 [Scarborough Fair](musicxml/046-scarborough-fair-opening.musicxml), [image](heroes/044-scarborough-fair-opening.png): The familiar tune was collected by Ewan MacColl from Mark Anderson in 1947.
-- 057 [Kumbaya](musicxml/057-kumbaya.musicxml), [image](heroes/057-kumbaya.png): Recorded in 1926, but the familiar form spread in the 1950s and has not been traced to an early source.
-- 059 [Michael, Row the Boat Ashore (verse)](musicxml/059-michael-row-the-boat-ashore-verse.musicxml), [image](heroes/059-michael-row-the-boat-ashore-verse.png): Printed in 1867, but the familiar form follows a 1954 adaptation that was copyrighted in 1958.
-- 064 [We Wish You a Merry Christmas](musicxml/064-we-wish-you-a-merry-christmas.musicxml), [image](heroes/065-we-wish-you-a-merry-christmas.png): The familiar form comes from Arthur Warrell’s arrangement, published in 1935.
+- 005 [Bee, Bee, Bumblebee](musicxml/005-bee-bee-bumblebee.musicxml), [image](heroes/005-bee-bee-bumblebee.png): The [classroom source](https://kodalycat.weebly.com/uploads/2/9/4/1/2941805/bee_bee_bumblebee.pdf) identifies a traditional chant. It does not establish the origin of our eight-bar G–E–C setting.
+- 031 [A Tisket, A Tasket](musicxml/031-a-tisket-a-tasket.musicxml), [image](heroes/035-a-tisket-a-tasket.png): [Newell, p. 169](https://www.gutenberg.org/cache/epub/45762/pg45762-images.html#Page_169) and [Wolford, p. 59](https://archive.org/details/playpartyinindia00wolf/page/59/mode/1up) both give tunes with a narrower range and different openings from our version.
+- 032 [The Wheels on the Bus (opening)](musicxml/032-the-wheels-on-the-bus-opening.musicxml), [image](heroes/015-the-wheels-on-the-bus-opening.png): The 1937 poem had no printed tune. The related [Mulberry Bush in Newell, p. 86](https://www.gutenberg.org/cache/epub/45762/pg45762-images.html#Page_86) uses 6/8 and a different final phrase. It does not establish the full 4/4 melody here.
+- 033 [Itsy Bitsy Spider](musicxml/033-itsy-bitsy-spider.musicxml), [image](heroes/036-itsy-bitsy-spider.png): [Harbin, Parodology (1927), no. 110, p. 33](https://archive.org/details/1927-parodology/page/n33/mode/1up) prints a related 6/8 melody. Its second phrase starts on F and climbs to C. Ours starts on A and climbs through B-flat to C.
+- 046 [Scarborough Fair](musicxml/046-scarborough-fair-opening.musicxml), [image](heroes/044-scarborough-fair-opening.png): The [familiar tune](https://en.wikipedia.org/wiki/Scarborough_Fair_(ballad)) was collected from Mark Anderson in 1947. Kidson’s 1891 printing documents another version. No earlier match for our full Dorian melody was verified.
+- 057 [Kumbaya](musicxml/057-kumbaya.musicxml), [image](heroes/057-kumbaya.png): In [the Library of Congress transcription of H. Wylie’s 1926 recording](https://blogs.loc.gov/folklife/2018/02/kumbaya-history-of-an-old-song/), bars 17–24 repeat the tonic before jumping to the fifth. Our version rises through the third and also differs at the first cadence.
+- 064 [We Wish You a Merry Christmas](musicxml/064-we-wish-you-a-merry-christmas.musicxml), [image](heroes/065-we-wish-you-a-merry-christmas.png): The [University of Bristol](https://www.bristol.ac.uk/news/2017/december/we-wish-merry-christmas.html) documents Arthur Warrell’s 1935 arrangement. No earlier source confirming both the verse and refrain as played here was verified.
