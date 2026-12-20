@@ -1,6 +1,6 @@
 # First Songs: song backgrounds
 
-Generated from `background.json`. Sources for each statement are listed under the song.
+Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Generated from `background.json`. Sources for each statement are listed under the song.
 
 ## 1. Hot Cross Buns
 

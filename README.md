@@ -81,3 +81,9 @@ Open **About & listen** under the song title for references and examples. The of
 The `examples` array contains MusicBrainz recording IDs and direct service links from those recordings. Results are illustrative, may differ in arrangement or key, and availability varies by region. `searches` contains separately generated service searches only where an example is unavailable. Missing IDs are null. For Bee, Bee, Bumblebee the recording is identified separately from the missing work. MusicBrainz and Wikidata are not queried when you open the reader or regenerate scores.
 
 Run `node order.test.mjs` with the development server running to test sorting, persistence, export and navigation against an isolated order file.
+
+## Licence
+
+- **Code:** [MIT](LICENSE).
+- **Song histories** (`docs/background.json` and `docs/background.md`): [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit Creative Ranges Foundation and the sources listed with each song. Parts are adapted from Wikipedia.
+- **Scores and images** (`musicxml/`, `test-scores/`, `heroes/`, `100-melodies.zip` and the melody data in `tunes.txt`, `chords.txt`, `expression.txt`, `catalog.csv` and `catalog.json`): not covered by either licence. [sources.md](sources.md) lists the editions used for reference. Their terms differ and are still being reviewed.
